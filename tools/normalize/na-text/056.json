@@ -1,0 +1,333 @@
+{
+  "na_02_saine_a1_n_1_rework.png": {
+    "name": "合奏",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-5",
+    "damage": "3/0",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】サイネの切札が使用済ならば、\n相オーラ →1 ダスト\n【攻撃後】八相/境地―あなたのオーラが１以下またはあなたの集中力が２ならば、\nダスト →1 間合\n【攻撃後】トコヨの切札が使用済ならば、\nダスト →1 自オーラ\n（このカードはサイネとトコヨのカードである）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a1_n_3.png": {
+    "name": "氷の音",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n相オーラ →1 ダスト\nこのカードを対応で使用したならば、さらに\n相オーラ →1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a1_n_6.png": {
+    "name": "伴奏",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "4",
+    "effect": "【展開中】あなたの他のメガミの切札が１枚以上使用済ならば、各ターンの最初の相手の《攻撃》は-1/+0となる。\n【展開中】あなたのサイネの切札が１枚以上使用済ならば、各ターンにあなたが最初に使用する切札の消費は１少なくなる（0未満にはならない）。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a1_n_6_rework.png": {
+    "name": "伴奏",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開中】八相―相手が各ターンで初めて《攻撃》を行った時、あなたのオーラが１以下または他のメガミの切札が使用済ならば、その《攻撃》は対応不可を失い、-1/+0となる。\n【展開時/破棄時】サイネの切札が使用済ならば、このターン中あなたの切札の消費は１少なくなる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a1_s_2.png": {
+    "name": "二重奏：弾奏氷瞑",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "現在のフェイズを終了する。\n【使用済】あなたの他のメガミによる《攻撃》は+0/+1となる。\n【即再起】あなたが再構成以外でライフに１以上のダメージを受ける。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a1_s_2_rework.png": {
+    "name": "二重奏：弾奏氷瞑",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "【常時】八相―あなたのオーラが１以下ならば、このカードの消費は１少なくなる。\nこのターン中、あなたは《攻撃》を行えない。\n【使用済】あなたの他のメガミによる《攻撃》は+0/+1となる。\n【即再起】あなたが《攻撃》によりライフに１以上のダメージを受ける。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a1_s_2_s6_2.png": {
+    "name": "二重奏：弾奏氷瞑",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "終端\n相手を畏縮させる。あなたはカードを１枚引くか、集中力を１得る。\n【使用済】あなたの他のメガミによる《攻撃》は+0/+1となり、不可避を得る。\n【即再起】あなたが再構成以外でライフに１以上のダメージを受ける。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a2_n_2.png": {
+    "name": "裏斬り",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "1/3",
+    "effect": "対応不可（通常札）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a2_n_2_s8_2.png": {
+    "name": "裏斬り",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "3/1",
+    "effect": "対応不可（切札）\n【常時】この《攻撃》が行われた時、相手のオーラが１以下ならば、この《攻撃》のオーラへのダメージとライフへのダメージを入れ替える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a2_n_7.png": {
+    "name": "遺響壁",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "【展開中】あなたへのダメージを解決するに際し、このカードの上に置かれた桜花結晶をあなたのオーラにあるかのように扱う。\n【破棄時】このターンにあなたが次に行う《攻撃》は+0/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a2_n_7_s7_2.png": {
+    "name": "遺響壁",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "【展開中】あなたへのダメージを解決するに際し、このカードの上に置かれた桜花結晶をあなたのオーラにあるかのように扱う。\n【破棄時】八相―あなたのオーラが１以下かつ現在のターンがあなたのターンならば、攻撃「適正距離0-5、0/0、【攻撃後】相手のオーラに２ダメージを与え、このターンにあなたが次に行う《攻撃》は+0/+1となる」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a2_s_3.png": {
+    "name": "絶唱絶華",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n対応した《攻撃》の解決後に、その《攻撃》でオーラへのダメージが選ばれ、かつあなたのオーラが０ならば現在のフェイズを終了する。\n【再起】八相―あなたのオーラが０である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_a2_s_3_s6_2.png": {
+    "name": "絶唱絶華",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "2/-",
+    "cost": "1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n終端\n【攻撃後】対応した《攻撃》の解決後に、その《攻撃》でオーラへのダメージが選ばれ、かつあなたのオーラが０ならば現在のフェイズを終了する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_1.png": {
+    "name": "八方振り",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "2/1",
+    "effect": "【攻撃後】八相―あなたのオーラが０ならば、攻撃「適正距離4-5、2/1」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_1_s6_2.png": {
+    "name": "八方振り",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "2/1",
+    "effect": "【攻撃後】八相―あなたのオーラが１以下ならば、攻撃「適正距離4-5、2/1」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_2.png": {
+    "name": "薙斬り",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "3/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_3.png": {
+    "name": "返し刃",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "3-5",
+    "damage": "1/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】このカードを対応で使用したならば、攻撃「適正距離3-5、2/1、対応不可」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_3_s3.png": {
+    "name": "石突",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "2/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】八相―あなたのオーラが０ならば、\nダスト →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_3_s6_2.png": {
+    "name": "石突",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "2/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】八相―あなたのオーラが１以下ならば、\nダスト →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_4.png": {
+    "name": "見切り",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "【常時】八相―あなたのオーラが０ならば、このカードを《対応》を持つかのように相手の《攻撃》に割り込んで使用できる。\n間合 ↔1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_4_s6_2.png": {
+    "name": "見切り",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "【常時】八相―あなたのオーラが１以下ならば、このカードを《対応》を持つかのように相手の《攻撃》に割り込んで使用できる。\n間合 ↔1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_5.png": {
+    "name": "圏域",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開時】\nダスト →1 間合\n【展開中】達人の間合は２大きくなる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_5_s5.png": {
+    "name": "圏域",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "【展開中】この付与札の上の桜花結晶がダストへと送られるならば、それは代わりに間合へと移動する。\n【展開中】達人の間合は１大きくなる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_6.png": {
+    "name": "衝音晶",
+    "type": "付与/対応",
+    "category": "通常札",
+    "capacity": "1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【展開時】対応した《攻撃》は-1/+0となる。\n【破棄時】攻撃「適正距離0-10、1/-、対応不可」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_6_s3.png": {
+    "name": "衝音晶",
+    "type": "付与/対応",
+    "category": "通常札",
+    "capacity": "1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【展開時】対応した《攻撃》は-1/+0となる。\n【破棄時】攻撃「適正距離0-10、1/-、対応不可」を行い、\nダスト →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_n_7.png": {
+    "name": "無音壁",
+    "type": "付与/全力",
+    "category": "通常札",
+    "capacity": "5",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】あなたへのダメージを解決するに際し、このカードの上に置かれた桜花結晶をあなたのオーラにあるかのように扱う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_1.png": {
+    "name": "律動弧戟",
+    "type": "行動",
+    "category": "切札",
+    "cost": "5",
+    "effect": "攻撃「適正距離3-4、1/1」を行う。\n攻撃「適正距離4-5、1/1」を行う。\n攻撃「適正距離3-5、2/2」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_1_s2.png": {
+    "name": "律動弧戟",
+    "type": "行動",
+    "category": "切札",
+    "cost": "6",
+    "effect": "攻撃「適正距離3-4、1/1」を行う。\n攻撃「適正距離4-5、1/1」を行う。\n攻撃「適正距離3-5、2/2」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_2.png": {
+    "name": "響鳴共振",
+    "type": "行動",
+    "category": "切札",
+    "cost": "1",
+    "effect": "相手のオーラが５以上ならば、\n相オーラ →3 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_2_s2.png": {
+    "name": "響鳴共振",
+    "type": "行動",
+    "category": "切札",
+    "cost": "8",
+    "effect": "【常時】このカードの消費は相手のオーラの数だけ少なくなる。\n相オーラ →2 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_3.png": {
+    "name": "音無砕氷",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n対応した《攻撃》は-1/-1となる。\n【再起】あなたのオーラが０である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_3_s2.png": {
+    "name": "音無砕氷",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "1/1",
+    "cost": "2",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】対応した《攻撃》は-1/-1となる。\n【再起】八相―あなたのオーラが０である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_3_s6_2.png": {
+    "name": "音無砕氷",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "1/1",
+    "cost": "2",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】対応した《攻撃》は-1/-1となる。\n【再起】八相―あなたのオーラが１以下である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_4.png": {
+    "name": "氷雨細音の果ての果て",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "1-5",
+    "damage": "5/5",
+    "cost": "4",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】このカードは切札に対する対応でしか使用できない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_02_saine_o_s_4_s2.png": {
+    "name": "氷雨細音の果ての果て",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "1-5",
+    "damage": "5/5",
+    "cost": "5",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】このカードは切札に対する対応でしか使用できない。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

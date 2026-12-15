@@ -1,0 +1,7491 @@
+[
+  {
+    "list": null,
+    "order": 0,
+    "anchor": "r01",
+    "subject": "基本動作について",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-R01-001@r001",
+      "NA-FAQ-R01-002@r001",
+      "NA-FAQ-R01-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 1,
+    "anchor": "r02",
+    "subject": "カードについて",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-R02-001@r001",
+      "NA-FAQ-R02-002@r001",
+      "NA-FAQ-R02-003@r001",
+      "NA-FAQ-R02-004@r001",
+      "NA-FAQ-R02-005@r001",
+      "NA-FAQ-R02-006@r001",
+      "NA-FAQ-R02-007@r001",
+      "NA-FAQ-R02-008@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 2,
+    "anchor": "r03",
+    "subject": "《攻撃》、《対応》について",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-R03-001@r001",
+      "NA-FAQ-R03-002@r001",
+      "NA-FAQ-R03-003@r001",
+      "NA-FAQ-R03-004@r001",
+      "NA-FAQ-R03-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 3,
+    "anchor": "r04",
+    "subject": "《付与》について",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-R04-001@r001",
+      "NA-FAQ-R04-002@r001",
+      "NA-FAQ-R04-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 4,
+    "anchor": "r05",
+    "subject": "開始フェイズについて",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-R05-001@r001",
+      "NA-FAQ-R05-002@r001",
+      "NA-FAQ-R05-003@r001",
+      "NA-FAQ-R05-004@r001",
+      "NA-FAQ-R05-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 5,
+    "anchor": "r06",
+    "subject": "その他",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-R06-001@r001",
+      "NA-FAQ-R06-002@r001",
+      "NA-FAQ-R06-003@r001",
+      "NA-FAQ-R06-004@r001",
+      "NA-FAQ-R06-005@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-006@r001",
+    "order": 6,
+    "anchor": "k01",
+    "subject": "畏縮",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K01-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-007@r001",
+    "order": 7,
+    "anchor": "k02",
+    "subject": "隙",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K02-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-008@r001",
+    "order": 8,
+    "anchor": "k03",
+    "subject": "超克",
+    "card_anchor": null,
+    "links": [],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-009@r001",
+    "order": 9,
+    "anchor": "k04",
+    "subject": "距離拡大(近X)・距離拡大(遠X)",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K04-001@r001",
+      "NA-FAQ-K04-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-010@r001",
+    "order": 10,
+    "anchor": "k05",
+    "subject": "距離縮小(近X)・距離縮小(遠X)",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K05-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-011@r001",
+    "order": 11,
+    "anchor": "k06",
+    "subject": "対応不可",
+    "card_anchor": null,
+    "links": [],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-012@r001",
+    "order": 12,
+    "anchor": "k07",
+    "subject": "対応不可（〇〇）",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K07-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-013@r001",
+    "order": 13,
+    "anchor": "k08",
+    "subject": "対応不可を失う",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K08-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-014@r001",
+    "order": 14,
+    "anchor": "k09",
+    "subject": "不可避",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K09-001@r001",
+      "NA-FAQ-K09-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-015@r001",
+    "order": 15,
+    "anchor": "k10",
+    "subject": "打ち消されない",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K10-001@r001",
+      "NA-FAQ-K10-002@r001",
+      "NA-FAQ-K10-003@r001",
+      "NA-FAQ-K10-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-016@r001",
+    "order": 16,
+    "anchor": "k11",
+    "subject": "終端",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K11-001@r001",
+      "NA-FAQ-K11-002@r001",
+      "NA-FAQ-K11-003@r001",
+      "NA-FAQ-K11-004@r001",
+      "NA-FAQ-K11-005@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-017@r001",
+    "order": 17,
+    "anchor": "k12",
+    "subject": "全力化",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K12-001@r001",
+      "NA-FAQ-K12-002@r001",
+      "NA-FAQ-K12-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-018@r001",
+    "order": 18,
+    "anchor": "k13",
+    "subject": "この効果が重複したら相殺する",
+    "card_anchor": null,
+    "links": [],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-019@r001",
+    "order": 19,
+    "anchor": "k14",
+    "subject": "追加コスト",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K14-001@r001",
+      "NA-FAQ-K14-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-020@r001",
+    "order": 20,
+    "anchor": "k15",
+    "subject": "カードを使用する効果",
+    "card_anchor": null,
+    "links": [
+      {
+        "anchor": "k16",
+        "label": "対応でカードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-K15-001@r001",
+      "NA-FAQ-K15-002@r001",
+      "NA-FAQ-K15-003@r001",
+      "NA-FAQ-K15-004@r001",
+      "NA-FAQ-K15-005@r001",
+      "NA-FAQ-K15-006@r001",
+      "NA-FAQ-K15-007@r001",
+      "NA-FAQ-K15-008@r001",
+      "NA-FAQ-K15-009@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-021@r001",
+    "order": 21,
+    "anchor": "k16",
+    "subject": "対応でカードを使用する効果",
+    "card_anchor": null,
+    "links": [
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-K16-001@r001",
+      "NA-FAQ-K16-002@r001",
+      "NA-FAQ-K16-003@r001",
+      "NA-FAQ-K16-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-022@r001",
+    "order": 22,
+    "anchor": "k17",
+    "subject": "間合制限(X-Y)",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-K17-001@r001",
+      "NA-FAQ-K17-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 23,
+    "anchor": "m01n1",
+    "subject": "「斬」",
+    "card_anchor": "m01n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01N1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 24,
+    "anchor": "m01n2",
+    "subject": "「一閃」",
+    "card_anchor": "m01n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01N2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 25,
+    "anchor": "m01n3",
+    "subject": "「柄打ち」",
+    "card_anchor": "m01n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01N3-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 26,
+    "anchor": "m01n4",
+    "subject": "「居合」",
+    "card_anchor": "m01n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01N4-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-027@r001",
+    "order": 27,
+    "anchor": "m01n5",
+    "subject": "「体捌き」",
+    "card_anchor": "m01n5",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(遠X)へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-028@r001",
+    "order": 28,
+    "anchor": "m01n6",
+    "subject": "「圧気」",
+    "card_anchor": "m01n6",
+    "links": [
+      {
+        "anchor": "k02",
+        "label": "隙へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M01N6-001@r001",
+      "NA-FAQ-M01N6-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-029@r001",
+    "order": 29,
+    "anchor": "m01n7",
+    "subject": "「気炎万丈」",
+    "card_anchor": "m01n7",
+    "links": [
+      {
+        "anchor": "k03",
+        "label": "超克へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M01N7-001@r001",
+      "NA-FAQ-M01N7-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 30,
+    "anchor": "m01s1",
+    "subject": "「月影落」",
+    "card_anchor": "m01s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01S1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-031@r001",
+    "order": 31,
+    "anchor": "m01s2",
+    "subject": "「浦波嵐」",
+    "card_anchor": "m01s2",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M01S2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 32,
+    "anchor": "m01s3",
+    "subject": "「浮舟宿」",
+    "card_anchor": "m01s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01S3-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 33,
+    "anchor": "m01s4",
+    "subject": "「天音揺波の底力」",
+    "card_anchor": "m01s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01S4-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-034@r001",
+    "order": 34,
+    "anchor": "m01a1n1",
+    "subject": "「乱打」",
+    "card_anchor": "m01a1n1",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M01A1N1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-035@r001",
+    "order": 35,
+    "anchor": "m01a1n6",
+    "subject": "「癇癪玉」",
+    "card_anchor": "m01a1n6",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可"
+      },
+      {
+        "anchor": "k01",
+        "label": "畏縮"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M01A1N6-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 36,
+    "anchor": "m01a1s2",
+    "subject": "「不完全浦波嵐」",
+    "card_anchor": "m01a1s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01A1S2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 37,
+    "anchor": "m01a2n3",
+    "subject": "「問答」",
+    "card_anchor": "m01a2n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01A2N3-001@r001",
+      "NA-FAQ-M01A2N3-002@r001",
+      "NA-FAQ-M01A2N3-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 38,
+    "anchor": "m01a2n7",
+    "subject": "「阿吽」",
+    "card_anchor": "m01a2n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M01A2N7-001@r001",
+      "NA-FAQ-M01A2N7-002@r001",
+      "NA-FAQ-M01A2N7-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-039@r001",
+    "order": 39,
+    "anchor": "m01a2s1",
+    "subject": "「神座渡」",
+    "card_anchor": "m01a2s1",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M01A2S1-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 40,
+    "anchor": "m02n1",
+    "subject": "「八方振り」",
+    "card_anchor": "m02n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02N1-001@r001",
+      "NA-FAQ-M02N1-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 41,
+    "anchor": "m02n2",
+    "subject": "「薙斬り」",
+    "card_anchor": "m02n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02N2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 42,
+    "anchor": "m02n3",
+    "subject": "「石突」",
+    "card_anchor": "m02n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02N3-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 43,
+    "anchor": "m02n4",
+    "subject": "「見切り」",
+    "card_anchor": "m02n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02N4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 44,
+    "anchor": "m02n5",
+    "subject": "「圏域」",
+    "card_anchor": "m02n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02N5-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-045@r001",
+    "order": 45,
+    "anchor": "m02n6",
+    "subject": "「衝音晶」",
+    "card_anchor": "m02n6",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M02N6-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 46,
+    "anchor": "m02n7",
+    "subject": "「無音壁」",
+    "card_anchor": "m02n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02N7-001@r001",
+      "NA-FAQ-M02N7-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 47,
+    "anchor": "m02s1",
+    "subject": "「律動弧戟」",
+    "card_anchor": "m02s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02S1-001@r001",
+      "NA-FAQ-M02S1-002@r001",
+      "NA-FAQ-M02S1-003@r001",
+      "NA-FAQ-M02S1-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 48,
+    "anchor": "m02s2",
+    "subject": "「響鳴共振」",
+    "card_anchor": "m02s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02S2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 49,
+    "anchor": "m02s3",
+    "subject": "「音無砕氷」",
+    "card_anchor": "m02s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02S3-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 50,
+    "anchor": "m02s4",
+    "subject": "「氷雨細音の果ての果て」",
+    "card_anchor": "m02s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02S4-001@r001",
+      "NA-FAQ-M02S4-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 51,
+    "anchor": "m02a1n3",
+    "subject": "「合奏」",
+    "card_anchor": "m02a1n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02A1N3-001@r001",
+      "NA-FAQ-M02A1N3-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 52,
+    "anchor": "m02a1n6",
+    "subject": "「伴奏」",
+    "card_anchor": "m02a1n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02A1N6-001@r001",
+      "NA-FAQ-M02A1N6-002@r001",
+      "NA-FAQ-M02A1N6-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 53,
+    "anchor": "m02a1s2",
+    "subject": "「二重奏：弾奏氷瞑」",
+    "card_anchor": "m02a1s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M02A1S2-001@r001",
+      "NA-FAQ-M02A1S2-002@r001",
+      "NA-FAQ-M02A1S2-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-054@r001",
+    "order": 54,
+    "anchor": "m02a2n2",
+    "subject": "「裏斬り」",
+    "card_anchor": "m02a2n2",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M02A2N2-001@r001",
+      "NA-FAQ-M02A2N2-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-055@r001",
+    "order": 55,
+    "anchor": "m02a2n7",
+    "subject": "「遺響壁」",
+    "card_anchor": "m02a2n7",
+    "links": [
+      {
+        "anchor": "m02s7",
+        "label": "「無音壁」へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M02A2N7-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-056@r001",
+    "order": 56,
+    "anchor": "m02a2s3",
+    "subject": "「絶唱絶華」",
+    "card_anchor": "m02a2s3",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M02A2S3-001@r001",
+      "NA-FAQ-M02A2S3-002@r001",
+      "NA-FAQ-M02A2S3-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 57,
+    "anchor": "m03sp",
+    "subject": "連火全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03SP-001@r001",
+      "NA-FAQ-M03SP-002@r001",
+      "NA-FAQ-M03SP-003@r001",
+      "NA-FAQ-M03SP-004@r001",
+      "NA-FAQ-M03SP-005@r001",
+      "NA-FAQ-M03SP-006@r001",
+      "NA-FAQ-M03SP-007@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 58,
+    "anchor": "m03n1",
+    "subject": "「シュート」",
+    "card_anchor": "m03n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03N1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-059@r001",
+    "order": 59,
+    "anchor": "m03n2",
+    "subject": "「ラピッドファイア」",
+    "card_anchor": "m03n2",
+    "links": [
+      {
+        "anchor": "m03sp",
+        "label": "連火全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 60,
+    "anchor": "m03n3",
+    "subject": "「マグナムカノン」",
+    "card_anchor": "m03n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03N3-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 61,
+    "anchor": "m03n4",
+    "subject": "「フルバースト」",
+    "card_anchor": "m03n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03N4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 62,
+    "anchor": "m03n5",
+    "subject": "「バックステップ」",
+    "card_anchor": "m03n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03N5-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-063@r001",
+    "order": 63,
+    "anchor": "m03n6",
+    "subject": "「バックドラフト」",
+    "card_anchor": "m03n6",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m03sp",
+        "label": "連火全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M03N6-001@r001",
+      "NA-FAQ-M03N6-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 64,
+    "anchor": "m03n7",
+    "subject": "「スモーク」",
+    "card_anchor": "m03n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03N7-001@r001",
+      "NA-FAQ-M03N7-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 65,
+    "anchor": "m03s1",
+    "subject": "「レッドバレット」",
+    "card_anchor": "m03s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03S1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-066@r001",
+    "order": 66,
+    "anchor": "m03s2",
+    "subject": "「クリムゾンゼロ」",
+    "card_anchor": "m03s2",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 67,
+    "anchor": "m03s3",
+    "subject": "「スカーレットイマジン」",
+    "card_anchor": "m03s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03S3-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-068@r001",
+    "order": 68,
+    "anchor": "m03s4",
+    "subject": "「ヴァーミリオンフィールド」",
+    "card_anchor": "m03s4",
+    "links": [
+      {
+        "anchor": "m03sp",
+        "label": "連火全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-069@r001",
+    "order": 69,
+    "anchor": "m03a1n3",
+    "subject": "「火炎流」",
+    "card_anchor": "m03a1n3",
+    "links": [
+      {
+        "anchor": "m03sp",
+        "label": "連火全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 70,
+    "anchor": "m03a1n5",
+    "subject": "「殺意」",
+    "card_anchor": "m03a1n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M03A1N5-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-071@r001",
+    "order": 71,
+    "anchor": "m03a1s2",
+    "subject": "「炎天・紅緋弥香」",
+    "card_anchor": "m03a1s2",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M03A1S2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 72,
+    "anchor": "m04n1",
+    "subject": "「梳流し」",
+    "card_anchor": "m04n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04N1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 73,
+    "anchor": "m04n2",
+    "subject": "「雅打ち」",
+    "card_anchor": "m04n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04N2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 74,
+    "anchor": "m04n3",
+    "subject": "「跳ね兎」",
+    "card_anchor": "m04n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04N3-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 75,
+    "anchor": "m04n4",
+    "subject": "「詩舞」",
+    "card_anchor": "m04n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04N4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 76,
+    "anchor": "m04n5",
+    "subject": "「要返し」",
+    "card_anchor": "m04n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04N5-001@r001",
+      "NA-FAQ-M04N5-002@r001",
+      "NA-FAQ-M04N5-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 77,
+    "anchor": "m04n6",
+    "subject": "「風舞台」",
+    "card_anchor": "m04n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04N6-001@r001",
+      "NA-FAQ-M04N6-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-078@r001",
+    "order": 78,
+    "anchor": "m04n7",
+    "subject": "「晴舞台」",
+    "card_anchor": "m04n7",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M04N7-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 79,
+    "anchor": "m04s1",
+    "subject": "「久遠ノ花」",
+    "card_anchor": "m04s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04S1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 80,
+    "anchor": "m04s2",
+    "subject": "「千歳ノ鳥」",
+    "card_anchor": "m04s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04S2-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-081@r001",
+    "order": 81,
+    "anchor": "m04s3",
+    "subject": "「無窮ノ風」",
+    "card_anchor": "m04s3",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M04S3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-082@r001",
+    "order": 82,
+    "anchor": "m04s4",
+    "subject": "「常世ノ月」",
+    "card_anchor": "m04s4",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M04S4-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-083@r001",
+    "order": 83,
+    "anchor": "m04a1n1",
+    "subject": "「奏流し」",
+    "card_anchor": "m04a1n1",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M04A1N1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-084@r001",
+    "order": 84,
+    "anchor": "m04a1n5",
+    "subject": "「合奏」",
+    "card_anchor": "m04a1n5",
+    "links": [
+      {
+        "anchor": "m02a1n3",
+        "label": "サイネの「合奏」へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 85,
+    "anchor": "m04a1s2",
+    "subject": "「二重奏：吹弾陽明」",
+    "card_anchor": "m04a1s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04A1S2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 86,
+    "anchor": "m04a2n2",
+    "subject": "「畏掠め」",
+    "card_anchor": "m04a2n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04A2N2-001@r001",
+      "NA-FAQ-M04A2N2-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 87,
+    "anchor": "m04a2s2",
+    "subject": "「悠久ノ雪」",
+    "card_anchor": "m04a2s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04A2S2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 88,
+    "anchor": "m04a2s3",
+    "subject": "「徒寄ノ八重桜」",
+    "card_anchor": "m04a2s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M04A2S3-001@r001",
+      "NA-FAQ-M04A2S3-002@r001",
+      "NA-FAQ-M04A2S3-003@r001",
+      "NA-FAQ-M04A2S3-004@r001",
+      "NA-FAQ-M04A2S3-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 89,
+    "anchor": "m05sp",
+    "subject": "設置全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05SP-001@r001",
+      "NA-FAQ-M05SP-002@r001",
+      "NA-FAQ-M05SP-003@r001",
+      "NA-FAQ-M05SP-004@r001",
+      "NA-FAQ-M05SP-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 90,
+    "anchor": "m05a2sp",
+    "subject": "デジ設置全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05A2SP-001@r001",
+      "NA-FAQ-M05A2SP-002@r001",
+      "NA-FAQ-M05A2SP-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-091@r001",
+    "order": 91,
+    "anchor": "m05n1",
+    "subject": "「鋼糸」",
+    "card_anchor": "m05n1",
+    "links": [
+      {
+        "anchor": "m05sp",
+        "label": "設置全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-092@r001",
+    "order": 92,
+    "anchor": "m05n2",
+    "subject": "「影菱」",
+    "card_anchor": "m05n2",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      },
+      {
+        "anchor": "m05sp",
+        "label": "設置全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M05N2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 93,
+    "anchor": "m05n3",
+    "subject": "「斬撃乱舞」",
+    "card_anchor": "m05n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05N3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-094@r001",
+    "order": 94,
+    "anchor": "m05n4",
+    "subject": "「忍歩」",
+    "card_anchor": "m05n4",
+    "links": [
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      },
+      {
+        "anchor": "m05sp",
+        "label": "設置全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-095@r001",
+    "order": 95,
+    "anchor": "m05n5",
+    "subject": "「誘導」",
+    "card_anchor": "m05n5",
+    "links": [
+      {
+        "anchor": "m05sp",
+        "label": "設置全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M05N5-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-096@r001",
+    "order": 96,
+    "anchor": "m05n6",
+    "subject": "「分身の術」",
+    "card_anchor": "m05n6",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可"
+      },
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M05N6-001@r001",
+      "NA-FAQ-M05N6-002@r001",
+      "NA-FAQ-M05N6-003@r001",
+      "NA-FAQ-M05N6-004@r001",
+      "NA-FAQ-M05N6-005@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-097@r001",
+    "order": 97,
+    "anchor": "m05n7",
+    "subject": "「生体活性」",
+    "card_anchor": "m05n7",
+    "links": [
+      {
+        "anchor": "k02",
+        "label": "隙へのFAQ"
+      },
+      {
+        "anchor": "m05sp",
+        "label": "設置全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M05N7-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 98,
+    "anchor": "m05s1",
+    "subject": "「熊介」",
+    "card_anchor": "m05s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05S1-001@r001",
+      "NA-FAQ-M05S1-002@r001",
+      "NA-FAQ-M05S1-003@r001",
+      "NA-FAQ-M05S1-004@r001",
+      "NA-FAQ-M05S1-005@r001",
+      "NA-FAQ-M05S1-006@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-099@r001",
+    "order": 99,
+    "anchor": "m05s2",
+    "subject": "「鳶影」",
+    "card_anchor": "m05s2",
+    "links": [
+      {
+        "anchor": "k16",
+        "label": "対応でカードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-100@r001",
+    "order": 100,
+    "anchor": "m05s3",
+    "subject": "「虚魚」",
+    "card_anchor": "m05s3",
+    "links": [
+      {
+        "anchor": "m05sp",
+        "label": "設置全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M05S3-001@r001",
+      "NA-FAQ-M05S3-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 101,
+    "anchor": "m05s4",
+    "subject": "「壬蔓」",
+    "card_anchor": "m05s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05S4-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 102,
+    "anchor": "m05a1n2",
+    "subject": "「手裏剣」",
+    "card_anchor": "m05a1n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05A1N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-103@r001",
+    "order": 103,
+    "anchor": "m05a1n3",
+    "subject": "「不意打ち」",
+    "card_anchor": "m05a1n3",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可(〇〇)へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 104,
+    "anchor": "m05a1s4ex1",
+    "subject": "「最後の結晶」",
+    "card_anchor": "m05a1s4ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05A1S4EX1-001@r001",
+      "NA-FAQ-M05A1S4EX1-002@r001",
+      "NA-FAQ-M05A1S4EX1-003@r001",
+      "NA-FAQ-M05A1S4EX1-004@r001",
+      "NA-FAQ-M05A1S4EX1-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 105,
+    "anchor": "m05a1s4",
+    "subject": "「神代枝」",
+    "card_anchor": "m05a1s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05A1S4-001@r001",
+      "NA-FAQ-M05A1S4-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-106@r001",
+    "order": 106,
+    "anchor": "m05a2n1",
+    "subject": "「ホロ苦無」",
+    "card_anchor": "m05a2n1",
+    "links": [
+      {
+        "anchor": "m05sp",
+        "label": "設置全般へのFAQ"
+      },
+      {
+        "anchor": "m05a2sp",
+        "label": "デジ設置全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M05A2N1-001@r001",
+      "NA-FAQ-M05A2N1-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 107,
+    "anchor": "m05a2s1",
+    "subject": "「ギガ介」",
+    "card_anchor": "m05a2s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05A2S1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 108,
+    "anchor": "m05a2s3",
+    "subject": "「朧文書：電子神渉」",
+    "card_anchor": "m05a2s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M05A2S3-001@r001",
+      "NA-FAQ-M05A2S3-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 109,
+    "anchor": "m06sp",
+    "subject": "変貌全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M06SP-001@r001",
+      "NA-FAQ-M06SP-002@r001",
+      "NA-FAQ-M06SP-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-110@r001",
+    "order": 110,
+    "anchor": "m06n1",
+    "subject": "「しこみばり/ふくみばり」",
+    "card_anchor": "m06n1",
+    "links": [
+      {
+        "anchor": "m06sp",
+        "label": "変貌全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-111@r001",
+    "order": 111,
+    "anchor": "m06n2",
+    "subject": "「しこみび/ねこだまし」",
+    "card_anchor": "m06n2",
+    "links": [
+      {
+        "anchor": "m06sp",
+        "label": "変貌全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-112@r001",
+    "order": 112,
+    "anchor": "m06n3",
+    "subject": "「ふりはらい/たぐりよせ」",
+    "card_anchor": "m06n3",
+    "links": [
+      {
+        "anchor": "m06sp",
+        "label": "変貌全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 113,
+    "anchor": "m06n4",
+    "subject": "「ふりまわし/つきさし」",
+    "card_anchor": "m06n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M06N4-NOTES@r001",
+      "NA-FAQ-M06N4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 114,
+    "anchor": "m06n5",
+    "subject": "「かさまわし」",
+    "card_anchor": "m06n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M06N5-001@r001",
+      "NA-FAQ-M06N5-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-115@r001",
+    "order": 115,
+    "anchor": "m06n6",
+    "subject": "「ひきあし/もぐりこみ」",
+    "card_anchor": "m06n6",
+    "links": [
+      {
+        "anchor": "m06sp",
+        "label": "変貌全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 116,
+    "anchor": "m06n7",
+    "subject": "「えんむすび」",
+    "card_anchor": "m06n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M06N7-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-117@r001",
+    "order": 117,
+    "anchor": "m06s1",
+    "subject": "「はらりゆき」",
+    "card_anchor": "m06s1",
+    "links": [
+      {
+        "anchor": "m06sp",
+        "label": "変貌全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M06S1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-118@r001",
+    "order": 118,
+    "anchor": "m06s2",
+    "subject": "「ゆらりび」",
+    "card_anchor": "m06s2",
+    "links": [
+      {
+        "anchor": "m06sp",
+        "label": "変貌全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M06S2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 119,
+    "anchor": "m06s3",
+    "subject": "「どろりうら」",
+    "card_anchor": "m06s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M06S3-001@r001",
+      "NA-FAQ-M06S3-002@r001",
+      "NA-FAQ-M06S3-003@r001",
+      "NA-FAQ-M06S3-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 120,
+    "anchor": "m06s4",
+    "subject": "「くるりみ」",
+    "card_anchor": "m06s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M06S4-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 121,
+    "anchor": "m06a1n2",
+    "subject": "「ちからぞえ/おどしつけ」",
+    "card_anchor": "m06a1n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M06A1N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-122@r001",
+    "order": 122,
+    "anchor": "m06a1n4",
+    "subject": "「よこいと/たていと」",
+    "card_anchor": "m06a1n4",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(近X)・距離拡大(遠X)へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M06A1N4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 123,
+    "anchor": "m06a1s2",
+    "subject": "「ひらりおり」",
+    "card_anchor": "m06a1s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M06A1S2-001@r001",
+      "NA-FAQ-M06A1S2-002@r001",
+      "NA-FAQ-M06A1S2-003@r001",
+      "NA-FAQ-M06A1S2-004@r001",
+      "NA-FAQ-M06A1S2-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 124,
+    "anchor": "m07sp",
+    "subject": "計略全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M07SP-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 125,
+    "anchor": "m07n1",
+    "subject": "「立論」",
+    "card_anchor": "m07n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M07N1-001@r001",
+      "NA-FAQ-M07N1-002@r001",
+      "NA-FAQ-M07N1-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 126,
+    "anchor": "m07n2",
+    "subject": "「反論」",
+    "card_anchor": "m07n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M07N2-001@r001",
+      "NA-FAQ-M07N2-002@r001",
+      "NA-FAQ-M07N2-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-127@r001",
+    "order": 127,
+    "anchor": "m07n3",
+    "subject": "「詭弁」",
+    "card_anchor": "m07n3",
+    "links": [
+      {
+        "anchor": "m07sp",
+        "label": "計略全般へのFAQ"
+      },
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M07N3-001@r001",
+      "NA-FAQ-M07N3-002@r001",
+      "NA-FAQ-M07N3-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-128@r001",
+    "order": 128,
+    "anchor": "m07n4",
+    "subject": "「引用」",
+    "card_anchor": "m07n4",
+    "links": [
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M07N4-001@r001",
+      "NA-FAQ-M07N4-002@r001",
+      "NA-FAQ-M07N4-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-129@r001",
+    "order": 129,
+    "anchor": "m07n5",
+    "subject": "「煽動」",
+    "card_anchor": "m07n5",
+    "links": [
+      {
+        "anchor": "m07sp",
+        "label": "計略全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-130@r001",
+    "order": 130,
+    "anchor": "m07n6",
+    "subject": "「壮語」",
+    "card_anchor": "m07n6",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m07sp",
+        "label": "計略全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M07N6-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 131,
+    "anchor": "m07n7",
+    "subject": "「論破」",
+    "card_anchor": "m07n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M07N7-001@r001",
+      "NA-FAQ-M07N7-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 132,
+    "anchor": "m07s1",
+    "subject": "「完全論破」",
+    "card_anchor": "m07s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M07S1-001@r001",
+      "NA-FAQ-M07S1-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-133@r001",
+    "order": 133,
+    "anchor": "m07s2",
+    "subject": "「皆式理解」",
+    "card_anchor": "m07s2",
+    "links": [
+      {
+        "anchor": "m07sp",
+        "label": "計略全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M07S2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 134,
+    "anchor": "m07s3",
+    "subject": "「天地反駁」",
+    "card_anchor": "m07s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M07S3-001@r001",
+      "NA-FAQ-M07S3-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 135,
+    "anchor": "m07s4",
+    "subject": "「森羅判証」",
+    "card_anchor": "m07s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M07S4-001@r001",
+      "NA-FAQ-M07S4-002@r001",
+      "NA-FAQ-M07S4-003@r001",
+      "NA-FAQ-M07S4-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-136@r001",
+    "order": 136,
+    "anchor": "m07a1n2",
+    "subject": "「真言」",
+    "card_anchor": "m07a1n2",
+    "links": [
+      {
+        "anchor": "m07sp",
+        "label": "計略全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-137@r001",
+    "order": 137,
+    "anchor": "m07a1n7",
+    "subject": "「使徒」",
+    "card_anchor": "m07a1n7",
+    "links": [
+      {
+        "anchor": "k09",
+        "label": "不可避へのFAQ"
+      },
+      {
+        "anchor": "m07sp",
+        "label": "計略全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M07A1N7-001@r001",
+      "NA-FAQ-M07A1N7-002@r001",
+      "NA-FAQ-M07A1N7-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-138@r001",
+    "order": 138,
+    "anchor": "m07a1s2",
+    "subject": "「全知経典」",
+    "card_anchor": "m07a1s2",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      },
+      {
+        "anchor": "m07sp",
+        "label": "計略全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M07A1S2-001@r001",
+      "NA-FAQ-M07A1S2-002@r001",
+      "NA-FAQ-M07A1S2-003@r001",
+      "NA-FAQ-M07A1S2-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-139@r001",
+    "order": 139,
+    "anchor": "m08sp",
+    "subject": "遠心全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M08SP-001@r001",
+      "NA-FAQ-M08SP-002@r001",
+      "NA-FAQ-M08SP-003@r001",
+      "NA-FAQ-M08SP-004@r001",
+      "NA-FAQ-M08SP-005@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-140@r001",
+    "order": 140,
+    "anchor": "m08n1",
+    "subject": "「遠心撃」",
+    "card_anchor": "m08n1",
+    "links": [
+      {
+        "anchor": "m08sp",
+        "label": "遠心全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M08N1-001@r001",
+      "NA-FAQ-M08N1-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 141,
+    "anchor": "m08n2",
+    "subject": "「砂風塵」",
+    "card_anchor": "m08n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M08N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-142@r001",
+    "order": 142,
+    "anchor": "m08n3",
+    "subject": "「大地砕き」",
+    "card_anchor": "m08n3",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可"
+      },
+      {
+        "anchor": "k01",
+        "label": "畏縮"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 143,
+    "anchor": "m08n4",
+    "subject": "「超反動」",
+    "card_anchor": "m08n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M08N4-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-144@r001",
+    "order": 144,
+    "anchor": "m08n5",
+    "subject": "「円舞錬」",
+    "card_anchor": "m08n5",
+    "links": [
+      {
+        "anchor": "m08sp",
+        "label": "遠心全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-145@r001",
+    "order": 145,
+    "anchor": "m08n6",
+    "subject": "「鐘鳴らし」",
+    "card_anchor": "m08n6",
+    "links": [
+      {
+        "anchor": "m08sp",
+        "label": "遠心全般へのFAQ"
+      },
+      {
+        "anchor": "k06",
+        "label": "対応不可"
+      },
+      {
+        "anchor": "k04",
+        "label": "距離拡大(遠X)"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M08N6-001@r001",
+      "NA-FAQ-M08N6-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 146,
+    "anchor": "m08n7",
+    "subject": "「引力場」",
+    "card_anchor": "m08n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M08N7-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-147@r001",
+    "order": 147,
+    "anchor": "m08s1",
+    "subject": "「大天空クラッシュ」",
+    "card_anchor": "m08s1",
+    "links": [
+      {
+        "anchor": "k03",
+        "label": "超克へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M08S1-001@r001",
+      "NA-FAQ-M08S1-002@r001",
+      "NA-FAQ-M08S1-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 148,
+    "anchor": "m08s2",
+    "subject": "「大破鐘メガロベル」",
+    "card_anchor": "m08s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M08S2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 149,
+    "anchor": "m08s3",
+    "subject": "「大重力アトラクト」",
+    "card_anchor": "m08s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M08S3-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-150@r001",
+    "order": 150,
+    "anchor": "m08s4",
+    "subject": "「大山脈リスペクト」",
+    "card_anchor": "m08s4",
+    "links": [
+      {
+        "anchor": "m08sp",
+        "label": "遠心全般へのFAQ"
+      },
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M08S4-001@r001",
+      "NA-FAQ-M08S4-002@r001",
+      "NA-FAQ-M08S4-003@r001",
+      "NA-FAQ-M08S4-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 151,
+    "anchor": "m08a1n1",
+    "subject": "「炉火」",
+    "card_anchor": "m08a1n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M08A1N1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 152,
+    "anchor": "m08a1n2",
+    "subject": "「旋回起」",
+    "card_anchor": "m08a1n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M08A1N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-153@r001",
+    "order": 153,
+    "anchor": "m08a1s1ex1",
+    "subject": "「錬成攻撃」",
+    "card_anchor": "m08a1s1ex1",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(遠X)"
+      },
+      {
+        "anchor": "k10",
+        "label": "打ち消されない"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M08A1S1EX1-001@r001",
+      "NA-FAQ-M08A1S1EX1-002@r001",
+      "NA-FAQ-M08A1S1EX1-003@r001",
+      "NA-FAQ-M08A1S1EX1-004@r001",
+      "NA-FAQ-M08A1S1EX1-005@r001",
+      "NA-FAQ-M08A1S1EX1-006@r001",
+      "NA-FAQ-M08A1S1EX1-007@r001",
+      "NA-FAQ-M08A1S1EX1-008@r001",
+      "NA-FAQ-M08A1S1EX1-009@r001",
+      "NA-FAQ-M08A1S1EX1-010@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-154@r001",
+    "order": 154,
+    "anchor": "m08a1s1",
+    "subject": "「大錬成マテリアル」",
+    "card_anchor": "m08a1s1",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M08A1S1-001@r001",
+      "NA-FAQ-M08A1S1-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 155,
+    "anchor": "m09sp",
+    "subject": "毒袋全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09SP-001@r001",
+      "NA-FAQ-M09SP-002@r001",
+      "NA-FAQ-M09SP-003@r001",
+      "NA-FAQ-M09SP-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 156,
+    "anchor": "m09n1",
+    "subject": "「飛苦無」",
+    "card_anchor": "m09n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09N1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-157@r001",
+    "order": 157,
+    "anchor": "m09n2",
+    "subject": "「毒針」",
+    "card_anchor": "m09n2",
+    "links": [
+      {
+        "anchor": "m09sp",
+        "label": "毒袋全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M09N2-001@r001",
+      "NA-FAQ-M09N2-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 158,
+    "anchor": "m09n3",
+    "subject": "「遁術」",
+    "card_anchor": "m09n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09N3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-159@r001",
+    "order": 159,
+    "anchor": "m09n4",
+    "subject": "「暗器」",
+    "card_anchor": "m09n4",
+    "links": [
+      {
+        "anchor": "k12",
+        "label": "全力化へのFAQ"
+      },
+      {
+        "anchor": "m09sp",
+        "label": "毒袋全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M09N4-001@r001",
+      "NA-FAQ-M09N4-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-160@r001",
+    "order": 160,
+    "anchor": "m09n5",
+    "subject": "「毒霧」",
+    "card_anchor": "m09n5",
+    "links": [
+      {
+        "anchor": "m09sp",
+        "label": "毒袋全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-161@r001",
+    "order": 161,
+    "anchor": "m09n6",
+    "subject": "「抜き足」",
+    "card_anchor": "m09n6",
+    "links": [
+      {
+        "anchor": "k02",
+        "label": "隙へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M09N6-001@r001",
+      "NA-FAQ-M09N6-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 162,
+    "anchor": "m09n7",
+    "subject": "「泥濘」",
+    "card_anchor": "m09n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09N7-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-163@r001",
+    "order": 163,
+    "anchor": "m09s1",
+    "subject": "「滅灯の魂毒」",
+    "card_anchor": "m09s1",
+    "links": [
+      {
+        "anchor": "m09sp",
+        "label": "毒袋全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 164,
+    "anchor": "m09s2",
+    "subject": "「叛旗の纏毒」",
+    "card_anchor": "m09s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09S2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 165,
+    "anchor": "m09s3",
+    "subject": "「流転の霞毒」",
+    "card_anchor": "m09s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09S3-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 166,
+    "anchor": "m09s4",
+    "subject": "「闇昏千影の生きる道」",
+    "card_anchor": "m09s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09S4-001@r001",
+      "NA-FAQ-M09S4-002@r001",
+      "NA-FAQ-M09S4-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-167@r001",
+    "order": 167,
+    "anchor": "m09a1n5",
+    "subject": "「仕掛け番傘」",
+    "card_anchor": "m09a1n5",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(近X)・距離拡大(遠X)"
+      },
+      {
+        "anchor": "k09",
+        "label": "不可避"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M09A1N5-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 168,
+    "anchor": "m09a1n6",
+    "subject": "「奮迅」",
+    "card_anchor": "m09a1n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09A1N6-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-169@r001",
+    "order": 169,
+    "anchor": "m09a1s4",
+    "subject": "「残滓の絆毒」",
+    "card_anchor": "m09a1s4",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可(〇〇)へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M09A1S4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 170,
+    "anchor": "m09p1",
+    "subject": "「麻痺毒」",
+    "card_anchor": "m09p1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09P1-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 171,
+    "anchor": "m09p2",
+    "subject": "「幻覚毒」",
+    "card_anchor": "m09p2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09P2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 172,
+    "anchor": "m09p3",
+    "subject": "「弛緩毒」",
+    "card_anchor": "m09p3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09P3-001@r001",
+      "NA-FAQ-M09P3-002@r001",
+      "NA-FAQ-M09P3-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 173,
+    "anchor": "m09p4",
+    "subject": "「滅灯毒」",
+    "card_anchor": "m09p4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M09P4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 174,
+    "anchor": "m10sp",
+    "subject": "機巧全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M10SP-001@r001",
+      "NA-FAQ-M10SP-002@r001",
+      "NA-FAQ-M10SP-003@r001",
+      "NA-FAQ-M10SP-004@r001",
+      "NA-FAQ-M10SP-005@r001",
+      "NA-FAQ-M10SP-006@r001",
+      "NA-FAQ-M10SP-007@r001",
+      "NA-FAQ-M10SP-008@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-175@r001",
+    "order": 175,
+    "anchor": "m10n1",
+    "subject": "「えれきてる」",
+    "card_anchor": "m10n1",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-176@r001",
+    "order": 176,
+    "anchor": "m10n2",
+    "subject": "「あくせらー」",
+    "card_anchor": "m10n2",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      },
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10N2-001@r001",
+      "NA-FAQ-M10N2-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 177,
+    "anchor": "m10n3",
+    "subject": "「くるるーん」",
+    "card_anchor": "m10n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M10N3-001@r001",
+      "NA-FAQ-M10N3-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-178@r001",
+    "order": 178,
+    "anchor": "m10n4",
+    "subject": "「とるねーど」",
+    "card_anchor": "m10n4",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10N4-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-179@r001",
+    "order": 179,
+    "anchor": "m10n5",
+    "subject": "「りげいなー」",
+    "card_anchor": "m10n5",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      },
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10N5-001@r001",
+      "NA-FAQ-M10N5-002@r001",
+      "NA-FAQ-M10N5-003@r001",
+      "NA-FAQ-M10N5-004@r001",
+      "NA-FAQ-M10N5-005@r001",
+      "NA-FAQ-M10N5-006@r001",
+      "NA-FAQ-M10N5-007@r001",
+      "NA-FAQ-M10N5-008@r001",
+      "NA-FAQ-M10N5-009@r001",
+      "NA-FAQ-M10N5-010@r001",
+      "NA-FAQ-M10N5-011@r001",
+      "NA-FAQ-M10N5-012@r001",
+      "NA-FAQ-M10N5-013@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 180,
+    "anchor": "m10n6",
+    "subject": "「もじゅるー」",
+    "card_anchor": "m10n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M10N6-001@r001",
+      "NA-FAQ-M10N6-002@r001",
+      "NA-FAQ-M10N6-003@r001",
+      "NA-FAQ-M10N6-004@r001",
+      "NA-FAQ-M10N6-005@r001",
+      "NA-FAQ-M10N6-006@r001",
+      "NA-FAQ-M10N6-007@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-181@r001",
+    "order": 181,
+    "anchor": "m10n7",
+    "subject": "「りふれくた」",
+    "card_anchor": "m10n7",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10N7-001@r001",
+      "NA-FAQ-M10N7-002@r001",
+      "NA-FAQ-M10N7-003@r001",
+      "NA-FAQ-M10N7-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 182,
+    "anchor": "m10s1",
+    "subject": "「どれーんでびる」",
+    "card_anchor": "m10s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M10S1-001@r001",
+      "NA-FAQ-M10S1-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-183@r001",
+    "order": 183,
+    "anchor": "m10s2",
+    "subject": "「びっぐごーれむ」",
+    "card_anchor": "m10s2",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10S2-001@r001",
+      "NA-FAQ-M10S2-002@r001",
+      "NA-FAQ-M10S2-003@r001",
+      "NA-FAQ-M10S2-004@r001",
+      "NA-FAQ-M10S2-005@r001",
+      "NA-FAQ-M10S2-006@r001",
+      "NA-FAQ-M10S2-007@r001",
+      "NA-FAQ-M10S2-008@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 184,
+    "anchor": "m10s3ex1",
+    "subject": "「でゅーぷりぎあ」",
+    "card_anchor": "m10s3ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M10S3EX1-001@r001",
+      "NA-FAQ-M10S3EX1-002@r001",
+      "NA-FAQ-M10S3EX1-003@r001",
+      "NA-FAQ-M10S3EX1-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-185@r001",
+    "order": 185,
+    "anchor": "m10s3",
+    "subject": "「いんだすとりあ」",
+    "card_anchor": "m10s3",
+    "links": [
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10S3-001@r001",
+      "NA-FAQ-M10S3-002@r001",
+      "NA-FAQ-M10S3-003@r001",
+      "NA-FAQ-M10S3-004@r001",
+      "NA-FAQ-M10S3-005@r001",
+      "NA-FAQ-M10S3-006@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-186@r001",
+    "order": 186,
+    "anchor": "m10s4",
+    "subject": "「神渉装置：枢式」",
+    "card_anchor": "m10s4",
+    "links": [
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      },
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10S4-001@r001",
+      "NA-FAQ-M10S4-002@r001",
+      "NA-FAQ-M10S4-003@r001",
+      "NA-FAQ-M10S4-004@r001",
+      "NA-FAQ-M10S4-005@r001",
+      "NA-FAQ-M10S4-006@r001",
+      "NA-FAQ-M10S4-007@r001",
+      "NA-FAQ-M10S4-008@r001",
+      "NA-FAQ-M10S4-009@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-187@r001",
+    "order": 187,
+    "anchor": "m10a1n1",
+    "subject": "「あならいず」",
+    "card_anchor": "m10a1n1",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10A1N1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-188@r001",
+    "order": 188,
+    "anchor": "m10a1n3",
+    "subject": "「だうじんぐ」",
+    "card_anchor": "m10a1n3",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      },
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10A1N3-001@r001",
+      "NA-FAQ-M10A1N3-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 189,
+    "anchor": "m10a1s3ex1",
+    "subject": "「ぐらんがりばー」",
+    "card_anchor": "m10a1s3ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M10A1S3EX1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-190@r001",
+    "order": 190,
+    "anchor": "m10a1s3",
+    "subject": "「らすとりさーち」",
+    "card_anchor": "m10a1s3",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10A1S3-001@r001",
+      "NA-FAQ-M10A1S3-002@r001",
+      "NA-FAQ-M10A1S3-003@r001",
+      "NA-FAQ-M10A1S3-004@r001",
+      "NA-FAQ-M10A1S3-005@r001",
+      "NA-FAQ-M10A1S3-006@r001",
+      "NA-FAQ-M10A1S3-007@r001",
+      "NA-FAQ-M10A1S3-008@r001",
+      "NA-FAQ-M10A1S3-009@r001",
+      "NA-FAQ-M10A1S3-010@r001",
+      "NA-FAQ-M10A1S3-011@r001",
+      "NA-FAQ-M10A1S3-012@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-191@r001",
+    "order": 191,
+    "anchor": "m10a2n1",
+    "subject": "「ぶらすたー」",
+    "card_anchor": "m10a2n1",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）へのFAQ"
+      },
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-192@r001",
+    "order": 192,
+    "anchor": "m10a2n2",
+    "subject": "「れーるがん」",
+    "card_anchor": "m10a2n2",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端"
+      },
+      {
+        "anchor": "k10",
+        "label": "打ち消されない"
+      },
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10A2N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-193@r001",
+    "order": 193,
+    "anchor": "m10a2s4",
+    "subject": "「こねくとだいぶ」",
+    "card_anchor": "m10a2s4",
+    "links": [
+      {
+        "anchor": "m10sp",
+        "label": "機巧全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M10A2S4-001@r001",
+      "NA-FAQ-M10A2S4-002@r001",
+      "NA-FAQ-M10A2S4-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-194@r001",
+    "order": 194,
+    "anchor": "m11sp",
+    "subject": "造花結晶・騎動全般へのFAQ",
+    "card_anchor": null,
+    "links": [
+      {
+        "anchor": "k14",
+        "label": "追加コストへのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11SP-001@r001",
+      "NA-FAQ-M11SP-002@r001",
+      "NA-FAQ-M11SP-003@r001",
+      "NA-FAQ-M11SP-004@r001",
+      "NA-FAQ-M11SP-005@r001",
+      "NA-FAQ-M11SP-006@r001",
+      "NA-FAQ-M11SP-007@r001",
+      "NA-FAQ-M11SP-008@r001",
+      "NA-FAQ-M11SP-009@r001",
+      "NA-FAQ-M11SP-010@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-195@r001",
+    "order": 195,
+    "anchor": "m11n1",
+    "subject": "「Burning Steam」",
+    "card_anchor": "m11n1",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-196@r001",
+    "order": 196,
+    "anchor": "m11n2",
+    "subject": "「Waving Edge」",
+    "card_anchor": "m11n2",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-197@r001",
+    "order": 197,
+    "anchor": "m11n3",
+    "subject": "「Shield Charge」",
+    "card_anchor": "m11n3",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11N3-001@r001",
+      "NA-FAQ-M11N3-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-198@r001",
+    "order": 198,
+    "anchor": "m11n4",
+    "subject": "「Steam Cannon」",
+    "card_anchor": "m11n4",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(近X)・距離拡大(遠X)へのFAQ"
+      },
+      {
+        "anchor": "k12",
+        "label": "全力化へのFAQ"
+      },
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11N4-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-199@r001",
+    "order": 199,
+    "anchor": "m11n5",
+    "subject": "「Stunt」",
+    "card_anchor": "m11n5",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11N5-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-200@r001",
+    "order": 200,
+    "anchor": "m11n6",
+    "subject": "「Roaring」",
+    "card_anchor": "m11n6",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      },
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11N6-001@r001",
+      "NA-FAQ-M11N6-002@r001",
+      "NA-FAQ-M11N6-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-201@r001",
+    "order": 201,
+    "anchor": "m11n7",
+    "subject": "「Turbo Switch」",
+    "card_anchor": "m11n7",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-202@r001",
+    "order": 202,
+    "anchor": "m11s1",
+    "subject": "「Alpha-Edge」",
+    "card_anchor": "m11s1",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-203@r001",
+    "order": 203,
+    "anchor": "m11s2",
+    "subject": "「Omega-Burst」",
+    "card_anchor": "m11s2",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-204@r001",
+    "order": 204,
+    "anchor": "m11s3",
+    "subject": "「Thallya&#x27;s Masterpiece」",
+    "card_anchor": "m11s3",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11S3-001@r001",
+      "NA-FAQ-M11S3-002@r001",
+      "NA-FAQ-M11S3-003@r001",
+      "NA-FAQ-M11S3-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-205@r001",
+    "order": 205,
+    "anchor": "m11s4",
+    "subject": "「Julia&#x27;s BlackBox」",
+    "card_anchor": "m11s4",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11S4-001@r001",
+      "NA-FAQ-M11S4-002@r001",
+      "NA-FAQ-M11S4-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-206@r001",
+    "order": 206,
+    "anchor": "m11a1n5",
+    "subject": "「Quick Change」",
+    "card_anchor": "m11a1n5",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11A1N5-001@r001",
+      "NA-FAQ-M11A1N5-002@r001",
+      "NA-FAQ-M11A1N5-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-207@r001",
+    "order": 207,
+    "anchor": "m11a1s1",
+    "subject": "「BlackBox NEO」",
+    "card_anchor": "m11a1s1",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      },
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11A1S1-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 208,
+    "anchor": "m11a1s2",
+    "subject": "「OMNIS-Blaster」",
+    "card_anchor": "m11a1s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M11A1S2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-209@r001",
+    "order": 209,
+    "anchor": "m11tf1",
+    "subject": "「Form:YAKSHA」",
+    "card_anchor": "m11tf1",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11TF1-001@r001",
+      "NA-FAQ-M11TF1-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 210,
+    "anchor": "m11tf2",
+    "subject": "「Form:NAGA」",
+    "card_anchor": "m11tf2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M11TF2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 211,
+    "anchor": "m11tf3",
+    "subject": "「Form:GARUDA」",
+    "card_anchor": "m11tf3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M11TF3-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 212,
+    "anchor": "m11a1tf1",
+    "subject": "「Form:KINNARI」",
+    "card_anchor": "m11a1tf1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M11A1TF1-001@r001",
+      "NA-FAQ-M11A1TF1-002@r001",
+      "NA-FAQ-M11A1TF1-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-213@r001",
+    "order": 213,
+    "anchor": "m11a1tf3",
+    "subject": "「Form:ASURA」",
+    "card_anchor": "m11a1tf3",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11A1TF3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-214@r001",
+    "order": 214,
+    "anchor": "m11a1tf4",
+    "subject": "「Form:DEVA」",
+    "card_anchor": "m11a1tf4",
+    "links": [
+      {
+        "anchor": "m11sp",
+        "label": "造花結晶・騎動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M11A1TF4-001@r001",
+      "NA-FAQ-M11A1TF4-002@r001",
+      "NA-FAQ-M11A1TF4-003@r001",
+      "NA-FAQ-M11A1TF4-004@r001",
+      "NA-FAQ-M11A1TF4-005@r001",
+      "NA-FAQ-M11A1TF4-006@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 215,
+    "anchor": "m12sp",
+    "subject": "風雷全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M12SP-001@r001",
+      "NA-FAQ-M12SP-002@r001",
+      "NA-FAQ-M12SP-003@r001",
+      "NA-FAQ-M12SP-004@r001",
+      "NA-FAQ-M12SP-005@r001",
+      "NA-FAQ-M12SP-006@r001",
+      "NA-FAQ-M12SP-007@r001",
+      "NA-FAQ-M12SP-008@r001",
+      "NA-FAQ-M12SP-009@r001",
+      "NA-FAQ-M12SP-010@r001",
+      "NA-FAQ-M12SP-011@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 216,
+    "anchor": "m12n1",
+    "subject": "「獣爪」",
+    "card_anchor": "m12n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M12N1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-217@r001",
+    "order": 217,
+    "anchor": "m12n2",
+    "subject": "「風雷撃」",
+    "card_anchor": "m12n2",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M12N2-001@r001",
+      "NA-FAQ-M12N2-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 218,
+    "anchor": "m12n3",
+    "subject": "「流転爪」",
+    "card_anchor": "m12n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M12N3-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 219,
+    "anchor": "m12n4",
+    "subject": "「風走り」",
+    "card_anchor": "m12n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M12N4-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-220@r001",
+    "order": 220,
+    "anchor": "m12n5",
+    "subject": "「風雷の知恵」",
+    "card_anchor": "m12n5",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-221@r001",
+    "order": 221,
+    "anchor": "m12n6",
+    "subject": "「呼び声」",
+    "card_anchor": "m12n6",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 222,
+    "anchor": "m12n7",
+    "subject": "「空駆け」",
+    "card_anchor": "m12n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M12N7-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-223@r001",
+    "order": 223,
+    "anchor": "m12s1",
+    "subject": "「雷螺風神爪」",
+    "card_anchor": "m12s1",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-224@r001",
+    "order": 224,
+    "anchor": "m12s2",
+    "subject": "「天雷召喚陣」",
+    "card_anchor": "m12s2",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 225,
+    "anchor": "m12s3ex1",
+    "subject": "「風魔旋風」",
+    "card_anchor": "m12s3ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M12S3EX1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 226,
+    "anchor": "m12s3ex2",
+    "subject": "「風魔纏廻」",
+    "card_anchor": "m12s3ex2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M12S3EX2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 227,
+    "anchor": "m12s3ex3",
+    "subject": "「風魔天狗道」",
+    "card_anchor": "m12s3ex3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M12S3EX3-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-228@r001",
+    "order": 228,
+    "anchor": "m12s3",
+    "subject": "「風魔招来孔」",
+    "card_anchor": "m12s3",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-229@r001",
+    "order": 229,
+    "anchor": "m12s4",
+    "subject": "「円環輪廻旋」",
+    "card_anchor": "m12s4",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M12S4-001@r001",
+      "NA-FAQ-M12S4-002@r001",
+      "NA-FAQ-M12S4-003@r001",
+      "NA-FAQ-M12S4-004@r001",
+      "NA-FAQ-M12S4-005@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-230@r001",
+    "order": 230,
+    "anchor": "m12a1n2",
+    "subject": "「暴風」",
+    "card_anchor": "m12a1n2",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-231@r001",
+    "order": 231,
+    "anchor": "m12a1n6",
+    "subject": "「大嵐」",
+    "card_anchor": "m12a1n6",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      },
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M12A1N6-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-232@r001",
+    "order": 232,
+    "anchor": "m12a1s3",
+    "subject": "「陣風祭天儀」",
+    "card_anchor": "m12a1s3",
+    "links": [
+      {
+        "anchor": "m12sp",
+        "label": "風雷全般へのFAQ"
+      },
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M12A1S3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-233@r001",
+    "order": 233,
+    "anchor": "m13n1",
+    "subject": "「円月」",
+    "card_anchor": "m13n1",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(近X)へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M13N1-001@r001",
+      "NA-FAQ-M13N1-002@r001",
+      "NA-FAQ-M13N1-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 234,
+    "anchor": "m13n2",
+    "subject": "「黒き波動」",
+    "card_anchor": "m13n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13N2-001@r001",
+      "NA-FAQ-M13N2-002@r001",
+      "NA-FAQ-M13N2-003@r001",
+      "NA-FAQ-M13N2-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 235,
+    "anchor": "m13n3",
+    "subject": "「刈取り」",
+    "card_anchor": "m13n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13N3-001@r001",
+      "NA-FAQ-M13N3-002@r001",
+      "NA-FAQ-M13N3-003@r001",
+      "NA-FAQ-M13N3-004@r001",
+      "NA-FAQ-M13N3-005@r001",
+      "NA-FAQ-M13N3-006@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-236@r001",
+    "order": 236,
+    "anchor": "m13n4",
+    "subject": "「重圧」",
+    "card_anchor": "m13n4",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M13N4-001@r001",
+      "NA-FAQ-M13N4-002@r001",
+      "NA-FAQ-M13N4-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 237,
+    "anchor": "m13n5",
+    "subject": "「影の翅」",
+    "card_anchor": "m13n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13N5-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 238,
+    "anchor": "m13n6",
+    "subject": "「影の壁」",
+    "card_anchor": "m13n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13N6-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 239,
+    "anchor": "m13n7",
+    "subject": "「遺灰呪」",
+    "card_anchor": "m13n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13N7-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 240,
+    "anchor": "m13s1",
+    "subject": "「灰滅」",
+    "card_anchor": "m13s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13S1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 241,
+    "anchor": "m13s2",
+    "subject": "「虚偽」",
+    "card_anchor": "m13s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13S2-001@r001",
+      "NA-FAQ-M13S2-002@r001",
+      "NA-FAQ-M13S2-003@r001",
+      "NA-FAQ-M13S2-004@r001",
+      "NA-FAQ-M13S2-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 242,
+    "anchor": "m13s3",
+    "subject": "「終末」",
+    "card_anchor": "m13s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13S3-001@r001",
+      "NA-FAQ-M13S3-002@r001",
+      "NA-FAQ-M13S3-003@r001",
+      "NA-FAQ-M13S3-004@r001",
+      "NA-FAQ-M13S3-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 243,
+    "anchor": "m13s4",
+    "subject": "「魔食」",
+    "card_anchor": "m13s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13S4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 244,
+    "anchor": "m13a1n2",
+    "subject": "「蝕みの塵」",
+    "card_anchor": "m13a1n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13A1N2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 245,
+    "anchor": "m13a1s1ex1",
+    "subject": "「望我」",
+    "card_anchor": "m13a1s1ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13A1S1EX1-001@r001",
+      "NA-FAQ-M13A1S1EX1-002@r001",
+      "NA-FAQ-M13A1S1EX1-003@r001",
+      "NA-FAQ-M13A1S1EX1-004@r001",
+      "NA-FAQ-M13A1S1EX1-005@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-246@r001",
+    "order": 246,
+    "anchor": "m13a1s1ex2",
+    "subject": "「万象乖ク殲滅ノ影」",
+    "card_anchor": "m13a1s1ex2",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 247,
+    "anchor": "m13a1s1ex3",
+    "subject": "「我ヲ亡クシテ静寂ヲ往ク」",
+    "card_anchor": "m13a1s1ex3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M13A1S1EX3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-248@r001",
+    "order": 248,
+    "anchor": "m13a1s1ex4",
+    "subject": "「終焉、来タレ」",
+    "card_anchor": "m13a1s1ex4",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-249@r001",
+    "order": 249,
+    "anchor": "m13a1s1",
+    "subject": "「残響装置：枢式」",
+    "card_anchor": "m13a1s1",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M13A1S1-001@r001",
+      "NA-FAQ-M13A1S1-002@r001",
+      "NA-FAQ-M13A1S1-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 250,
+    "anchor": "m14sp",
+    "subject": "開花全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14SP-001@r001",
+      "NA-FAQ-M14SP-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-251@r001",
+    "order": 251,
+    "anchor": "m14n1ex1",
+    "subject": "「守護霊式」",
+    "card_anchor": "m14n1ex1",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M14N1EX1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-252@r001",
+    "order": 252,
+    "anchor": "m14n1ex2",
+    "subject": "「突撃霊式」",
+    "card_anchor": "m14n1ex2",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）へのFAQ"
+      },
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M14N1EX2-001@r001",
+      "NA-FAQ-M14N1EX2-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-253@r001",
+    "order": 253,
+    "anchor": "m14n1ex3",
+    "subject": "「神霊ヲウカ」",
+    "card_anchor": "m14n1ex3",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-254@r001",
+    "order": 254,
+    "anchor": "m14n1",
+    "subject": "「精霊式」",
+    "card_anchor": "m14n1",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      },
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 255,
+    "anchor": "m14n2",
+    "subject": "「桜吹雪」",
+    "card_anchor": "m14n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14N2-001@r001",
+      "NA-FAQ-M14N2-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 256,
+    "anchor": "m14n3",
+    "subject": "「義旗共振」",
+    "card_anchor": "m14n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14N3-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-257@r001",
+    "order": 257,
+    "anchor": "m14n4ex1",
+    "subject": "「再生」",
+    "card_anchor": "m14n4ex1",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-258@r001",
+    "order": 258,
+    "anchor": "m14n4",
+    "subject": "「桜の翅」",
+    "card_anchor": "m14n4",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 259,
+    "anchor": "m14n5ex1",
+    "subject": "「仄かなる輝き」",
+    "card_anchor": "m14n5ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14N5EX1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-260@r001",
+    "order": 260,
+    "anchor": "m14n5",
+    "subject": "「桜花のお守り」",
+    "card_anchor": "m14n5",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M14N5-001@r001",
+      "NA-FAQ-M14N5-002@r001",
+      "NA-FAQ-M14N5-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-261@r001",
+    "order": 261,
+    "anchor": "m14n6",
+    "subject": "「指揮」",
+    "card_anchor": "m14n6",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-262@r001",
+    "order": 262,
+    "anchor": "m14n7",
+    "subject": "「追い風」",
+    "card_anchor": "m14n7",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(遠X)へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-263@r001",
+    "order": 263,
+    "anchor": "m14s1ex1",
+    "subject": "「両手に華を」",
+    "card_anchor": "m14s1ex1",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M14S1EX1-001@r001",
+      "NA-FAQ-M14S1EX1-002@r001",
+      "NA-FAQ-M14S1EX1-003@r001",
+      "NA-FAQ-M14S1EX1-004@r001",
+      "NA-FAQ-M14S1EX1-005@r001",
+      "NA-FAQ-M14S1EX1-006@r001",
+      "NA-FAQ-M14S1EX1-007@r001",
+      "NA-FAQ-M14S1EX1-008@r001",
+      "NA-FAQ-M14S1EX1-009@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-264@r001",
+    "order": 264,
+    "anchor": "m14s1ex2",
+    "subject": "「そして新たな幕開けを」",
+    "card_anchor": "m14s1ex2",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M14S1EX2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-265@r001",
+    "order": 265,
+    "anchor": "m14s1",
+    "subject": "「胸に想いを」",
+    "card_anchor": "m14s1",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M14S1-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 266,
+    "anchor": "m14s2",
+    "subject": "「この旗の名の下に」",
+    "card_anchor": "m14s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14S2-001@r001",
+      "NA-FAQ-M14S2-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 267,
+    "anchor": "m14s3",
+    "subject": "「四季はまた廻り来る」",
+    "card_anchor": "m14s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14S3-001@r001",
+      "NA-FAQ-M14S3-002@r001",
+      "NA-FAQ-M14S3-003@r001",
+      "NA-FAQ-M14S3-004@r001",
+      "NA-FAQ-M14S3-005@r001",
+      "NA-FAQ-M14S3-006@r001",
+      "NA-FAQ-M14S3-007@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 268,
+    "anchor": "m14s4",
+    "subject": "「満天の花道で」",
+    "card_anchor": "m14s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14S4-001@r001",
+      "NA-FAQ-M14S4-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-269@r001",
+    "order": 269,
+    "anchor": "m14a1n1ex1",
+    "subject": "「影の両手」",
+    "card_anchor": "m14a1n1ex1",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-270@r001",
+    "order": 270,
+    "anchor": "m14a1n1",
+    "subject": "「桜の双剣」",
+    "card_anchor": "m14a1n1",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-271@r001",
+    "order": 271,
+    "anchor": "m14a1s1ex1",
+    "subject": "「標をたどり」",
+    "card_anchor": "m14a1s1ex1",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-272@r001",
+    "order": 272,
+    "anchor": "m14a1s1ex2",
+    "subject": "「影面見向き」",
+    "card_anchor": "m14a1s1ex2",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-273@r001",
+    "order": 273,
+    "anchor": "m14a1s1ex3",
+    "subject": "「桜花眩く輝かん」",
+    "card_anchor": "m14a1s1ex3",
+    "links": [
+      {
+        "anchor": "k03",
+        "label": "超克へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 274,
+    "anchor": "m14a1s1ex4",
+    "subject": "「ふたり震える手を取ろう」",
+    "card_anchor": "m14a1s1ex4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14A1S1EX4-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 275,
+    "anchor": "m14a1s1ex5",
+    "subject": "「旧き虚路を歩みゆく」",
+    "card_anchor": "m14a1s1ex5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M14A1S1EX5-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-276@r001",
+    "order": 276,
+    "anchor": "m14a1s1",
+    "subject": "「ひとり目覚めて」",
+    "card_anchor": "m14a1s1",
+    "links": [
+      {
+        "anchor": "m14sp",
+        "label": "開花全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 277,
+    "anchor": "m15sp",
+    "subject": "凍結全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M15SP-001@r001",
+      "NA-FAQ-M15SP-002@r001",
+      "NA-FAQ-M15SP-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-278@r001",
+    "order": 278,
+    "anchor": "m15n1",
+    "subject": "「雪刃」",
+    "card_anchor": "m15n1",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 279,
+    "anchor": "m15n2",
+    "subject": "「旋回刃」",
+    "card_anchor": "m15n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M15N2-001@r001",
+      "NA-FAQ-M15N2-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-280@r001",
+    "order": 280,
+    "anchor": "m15n3",
+    "subject": "「剣の舞」",
+    "card_anchor": "m15n3",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-281@r001",
+    "order": 281,
+    "anchor": "m15n4",
+    "subject": "「雪渡り」",
+    "card_anchor": "m15n4",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-282@r001",
+    "order": 282,
+    "anchor": "m15n5",
+    "subject": "「絶対零度」",
+    "card_anchor": "m15n5",
+    "links": [
+      {
+        "anchor": "k12",
+        "label": "全力化へのFAQ"
+      },
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M15N5-001@r001",
+      "NA-FAQ-M15N5-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-283@r001",
+    "order": 283,
+    "anchor": "m15n6",
+    "subject": "「かじかみ」",
+    "card_anchor": "m15n6",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M15N6-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-284@r001",
+    "order": 284,
+    "anchor": "m15n7",
+    "subject": "「霜の茨」",
+    "card_anchor": "m15n7",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M15N7-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-285@r001",
+    "order": 285,
+    "anchor": "m15s1",
+    "subject": "「コンルルヤンペ」",
+    "card_anchor": "m15s1",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-286@r001",
+    "order": 286,
+    "anchor": "m15s2",
+    "subject": "「レタルレラ」",
+    "card_anchor": "m15s2",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-287@r001",
+    "order": 287,
+    "anchor": "m15s3",
+    "subject": "「ウパシトゥム」",
+    "card_anchor": "m15s3",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-288@r001",
+    "order": 288,
+    "anchor": "m15s4",
+    "subject": "「ポルチャルトー」",
+    "card_anchor": "m15s4",
+    "links": [
+      {
+        "anchor": "m15sp",
+        "label": "凍結全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M15S4-001@r001",
+      "NA-FAQ-M15S4-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 289,
+    "anchor": "m16sp",
+    "subject": "鏡映全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16SP-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-290@r001",
+    "order": 290,
+    "anchor": "m16n1",
+    "subject": "「星の爪」",
+    "card_anchor": "m16n1",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-291@r001",
+    "order": 291,
+    "anchor": "m16n2",
+    "subject": "「昏い咢」",
+    "card_anchor": "m16n2",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮"
+      },
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）"
+      },
+      {
+        "anchor": "m16sp",
+        "label": "鏡映全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 292,
+    "anchor": "m16n3",
+    "subject": "「鏡の悪魔」",
+    "card_anchor": "m16n3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16N3-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 293,
+    "anchor": "m16n4",
+    "subject": "「幻影歩法」",
+    "card_anchor": "m16n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16N4-001@r001",
+      "NA-FAQ-M16N4-002@r001",
+      "NA-FAQ-M16N4-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 294,
+    "anchor": "m16n5",
+    "subject": "「意志」",
+    "card_anchor": "m16n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16N5-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 295,
+    "anchor": "m16n6",
+    "subject": "「契約」",
+    "card_anchor": "m16n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16N6-001@r001",
+      "NA-FAQ-M16N6-002@r001",
+      "NA-FAQ-M16N6-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-296@r001",
+    "order": 296,
+    "anchor": "m16n7",
+    "subject": "「寄花」",
+    "card_anchor": "m16n7",
+    "links": [
+      {
+        "anchor": "k02",
+        "label": "隙へのFAQ"
+      },
+      {
+        "anchor": "m16sp",
+        "label": "鏡映全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M16N7-001@r001",
+      "NA-FAQ-M16N7-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 297,
+    "anchor": "m16s1",
+    "subject": "「双葉鏡の祟り神」",
+    "card_anchor": "m16s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16S1-001@r001",
+      "NA-FAQ-M16S1-002@r001",
+      "NA-FAQ-M16S1-003@r001",
+      "NA-FAQ-M16S1-004@r001",
+      "NA-FAQ-M16S1-005@r001",
+      "NA-FAQ-M16S1-006@r001",
+      "NA-FAQ-M16S1-007@r001",
+      "NA-FAQ-M16S1-008@r001",
+      "NA-FAQ-M16S1-009@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-298@r001",
+    "order": 298,
+    "anchor": "m16s2",
+    "subject": "「四葉鏡のわらべ唄」",
+    "card_anchor": "m16s2",
+    "links": [
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M16S2-001@r001",
+      "NA-FAQ-M16S2-002@r001",
+      "NA-FAQ-M16S2-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-299@r001",
+    "order": 299,
+    "anchor": "m16s3",
+    "subject": "「六葉鏡の星の海」",
+    "card_anchor": "m16s3",
+    "links": [
+      {
+        "anchor": "k03",
+        "label": "超克"
+      },
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）"
+      },
+      {
+        "anchor": "m16sp",
+        "label": "鏡映全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-300@r001",
+    "order": 300,
+    "anchor": "m16s4",
+    "subject": "「八葉鏡の向こう側」",
+    "card_anchor": "m16s4",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M16S4-001@r001",
+      "NA-FAQ-M16S4-002@r001",
+      "NA-FAQ-M16S4-003@r001",
+      "NA-FAQ-M16S4-004@r001",
+      "NA-FAQ-M16S4-005@r001",
+      "NA-FAQ-M16S4-006@r001",
+      "NA-FAQ-M16S4-007@r001",
+      "NA-FAQ-M16S4-008@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 301,
+    "anchor": "m16a1n1ex1",
+    "subject": "「星辰の鉤爪」",
+    "card_anchor": "m16a1n1ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16A1N1EX1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-302@r001",
+    "order": 302,
+    "anchor": "m16a1n2ex1",
+    "subject": "「深淵の大口」",
+    "card_anchor": "m16a1n2ex1",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      },
+      {
+        "anchor": "m16sp",
+        "label": "鏡映全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 303,
+    "anchor": "m16a1n3ex1",
+    "subject": "「本当の怪物」",
+    "card_anchor": "m16a1n3ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16A1N3EX1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 304,
+    "anchor": "m16a1n4ex1",
+    "subject": "「幻影連携」",
+    "card_anchor": "m16a1n4ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16A1N4EX1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-305@r001",
+    "order": 305,
+    "anchor": "m16a1n5ex1",
+    "subject": "「決意」",
+    "card_anchor": "m16a1n5ex1",
+    "links": [
+      {
+        "anchor": "m16sp",
+        "label": "鏡映全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 306,
+    "anchor": "m16a1n6ex1",
+    "subject": "「盟約」",
+    "card_anchor": "m16a1n6ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16A1N6EX1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 307,
+    "anchor": "m16a1n7ex1",
+    "subject": "「徒寄花」",
+    "card_anchor": "m16a1n7ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16A1N7EX1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-308@r001",
+    "order": 308,
+    "anchor": "m16a1s4",
+    "subject": "「八葉鏡の徒桜」",
+    "card_anchor": "m16a1s4",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端"
+      },
+      {
+        "anchor": "k17",
+        "label": "間合制限(X-Y)"
+      },
+      {
+        "anchor": "k01",
+        "label": "畏縮"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 309,
+    "anchor": "m16aa1n7ex1",
+    "subject": "「色づく世界」",
+    "card_anchor": "m16aa1n7ex1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16AA1N7EX1-001@r001",
+      "NA-FAQ-M16AA1N7EX1-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 310,
+    "anchor": "m16aa1n7ex2",
+    "subject": "「彼女にとっての桜降る代」",
+    "card_anchor": "m16aa1n7ex2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16AA1N7EX2-001@r001",
+      "NA-FAQ-M16AA1N7EX2-002@r001",
+      "NA-FAQ-M16AA1N7EX2-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 311,
+    "anchor": "m16aa1n7",
+    "subject": "「見知らぬ世界」",
+    "card_anchor": "m16aa1n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16AA1N7-001@r001",
+      "NA-FAQ-M16AA1N7-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 312,
+    "anchor": "m16aa1s4",
+    "subject": "「彼女にとっての自我と決意」",
+    "card_anchor": "m16aa1s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M16AA1S4-001@r001",
+      "NA-FAQ-M16AA1S4-002@r001",
+      "NA-FAQ-M16AA1S4-003@r001",
+      "NA-FAQ-M16AA1S4-004@r001",
+      "NA-FAQ-M16AA1S4-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 313,
+    "anchor": "m17sp",
+    "subject": "航海全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M17SP-001@r001",
+      "NA-FAQ-M17SP-002@r001",
+      "NA-FAQ-M17SP-003@r001",
+      "NA-FAQ-M17SP-004@r001",
+      "NA-FAQ-M17SP-005@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 314,
+    "anchor": "m17sp2",
+    "subject": "潜水全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M17SP2-001@r001",
+      "NA-FAQ-M17SP2-002@r001",
+      "NA-FAQ-M17SP2-003@r001",
+      "NA-FAQ-M17SP2-004@r001",
+      "NA-FAQ-M17SP2-005@r001",
+      "NA-FAQ-M17SP2-006@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-315@r001",
+    "order": 315,
+    "anchor": "m17n1",
+    "subject": "「水雷球」",
+    "card_anchor": "m17n1",
+    "links": [
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-316@r001",
+    "order": 316,
+    "anchor": "m17n2",
+    "subject": "「水流」",
+    "card_anchor": "m17n2",
+    "links": [
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      },
+      {
+        "anchor": "k12",
+        "label": "全力化"
+      },
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M17N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-317@r001",
+    "order": 317,
+    "anchor": "m17n3",
+    "subject": "「強酸」",
+    "card_anchor": "m17n3",
+    "links": [
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 318,
+    "anchor": "m17n4",
+    "subject": "「海嘯」",
+    "card_anchor": "m17n4",
+    "links": [
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M17N4-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-319@r001",
+    "order": 319,
+    "anchor": "m17n5",
+    "subject": "「準備万端」",
+    "card_anchor": "m17n5",
+    "links": [
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-320@r001",
+    "order": 320,
+    "anchor": "m17n6",
+    "subject": "「羅針盤」",
+    "card_anchor": "m17n6",
+    "links": [
+      {
+        "anchor": "k13",
+        "label": "この効果が重複したら相殺する についてのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M17N6-001@r001",
+      "NA-FAQ-M17N6-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-321@r001",
+    "order": 321,
+    "anchor": "m17n7",
+    "subject": "「波呼び」",
+    "card_anchor": "m17n7",
+    "links": [
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-322@r001",
+    "order": 322,
+    "anchor": "m17s1",
+    "subject": "「イサナ海域」",
+    "card_anchor": "m17s1",
+    "links": [
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 323,
+    "anchor": "m17s2",
+    "subject": "「オヨギビ砲火」",
+    "card_anchor": "m17s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M17S2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-324@r001",
+    "order": 324,
+    "anchor": "m17s3",
+    "subject": "「カラハリ灯台」",
+    "card_anchor": "m17s3",
+    "links": [
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      },
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M17S3-001@r001",
+      "NA-FAQ-M17S3-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-325@r001",
+    "order": 325,
+    "anchor": "m17s4",
+    "subject": "「ミオビキ航路」",
+    "card_anchor": "m17s4",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M17S4-001@r001",
+      "NA-FAQ-M17S4-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-326@r001",
+    "order": 326,
+    "anchor": "m17a1n4",
+    "subject": "「潜雷」",
+    "card_anchor": "m17a1n4",
+    "links": [
+      {
+        "anchor": "k02",
+        "label": "隙"
+      },
+      {
+        "anchor": "k06",
+        "label": "対応不可"
+      },
+      {
+        "anchor": "m17sp2",
+        "label": "潜水全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 327,
+    "anchor": "m17a1s1",
+    "subject": "「サギリ海域」",
+    "card_anchor": "m17a1s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M17A1S1-001@r001",
+      "NA-FAQ-M17A1S1-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-328@r001",
+    "order": 328,
+    "anchor": "m17a1s4",
+    "subject": "「ワダナカ航路」",
+    "card_anchor": "m17a1s4",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m17sp",
+        "label": "航海全般へのFAQ"
+      },
+      {
+        "anchor": "m17sp2",
+        "label": "潜水全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 329,
+    "anchor": "m18sp",
+    "subject": "統率全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M18SP-001@r001",
+      "NA-FAQ-M18SP-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 330,
+    "anchor": "m18sp2",
+    "subject": "不動全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M18SP2-001@r001",
+      "NA-FAQ-M18SP2-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-331@r001",
+    "order": 331,
+    "anchor": "m18n1",
+    "subject": "「陣頭」",
+    "card_anchor": "m18n1",
+    "links": [
+      {
+        "anchor": "m18sp",
+        "label": "統率全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-332@r001",
+    "order": 332,
+    "anchor": "m18n2",
+    "subject": "「反攻」",
+    "card_anchor": "m18n2",
+    "links": [
+      {
+        "anchor": "k12",
+        "label": "全力化へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-333@r001",
+    "order": 333,
+    "anchor": "m18n3",
+    "subject": "「撃ち落とし」",
+    "card_anchor": "m18n3",
+    "links": [
+      {
+        "anchor": "m18sp2",
+        "label": "不動全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-334@r001",
+    "order": 334,
+    "anchor": "m18n4",
+    "subject": "「号令」",
+    "card_anchor": "m18n4",
+    "links": [
+      {
+        "anchor": "m18sp",
+        "label": "統率全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-335@r001",
+    "order": 335,
+    "anchor": "m18n5",
+    "subject": "「防壁」",
+    "card_anchor": "m18n5",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18N5-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-336@r001",
+    "order": 336,
+    "anchor": "m18n6",
+    "subject": "「制圧前進」",
+    "card_anchor": "m18n6",
+    "links": [
+      {
+        "anchor": "m18sp",
+        "label": "統率全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18N6-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-337@r001",
+    "order": 337,
+    "anchor": "m18n7",
+    "subject": "「戦場」",
+    "card_anchor": "m18n7",
+    "links": [
+      {
+        "anchor": "m18sp2",
+        "label": "不動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18N7-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-338@r001",
+    "order": 338,
+    "anchor": "m18s1",
+    "subject": "「天主八龍閣」",
+    "card_anchor": "m18s1",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18S1-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 339,
+    "anchor": "m18s2",
+    "subject": "「三重膝丸櫓」",
+    "card_anchor": "m18s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M18S2-001@r001",
+      "NA-FAQ-M18S2-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-340@r001",
+    "order": 340,
+    "anchor": "m18s3ex1",
+    "subject": "「闘神」",
+    "card_anchor": "m18s3ex1",
+    "links": [
+      {
+        "anchor": "m18sp2",
+        "label": "不動全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18S3EX1-001@r001",
+      "NA-FAQ-M18S3EX1-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-341@r001",
+    "order": 341,
+    "anchor": "m18s3",
+    "subject": "「大手楯無門」",
+    "card_anchor": "m18s3",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      },
+      {
+        "anchor": "m18sp",
+        "label": "統率全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18S3-001@r001",
+      "NA-FAQ-M18S3-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-342@r001",
+    "order": 342,
+    "anchor": "m18s4",
+    "subject": "「山城水津城の鬨の声」",
+    "card_anchor": "m18s4",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18S4-001@r001",
+      "NA-FAQ-M18S4-002@r001",
+      "NA-FAQ-M18S4-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-343@r001",
+    "order": 343,
+    "anchor": "m18t1",
+    "subject": "「槍兵」",
+    "card_anchor": "m18t1",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18T1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-344@r001",
+    "order": 344,
+    "anchor": "m18t2",
+    "subject": "「盾兵」",
+    "card_anchor": "m18t2",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M18T2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-345@r001",
+    "order": 345,
+    "anchor": "m18t3",
+    "subject": "「騎兵」",
+    "card_anchor": "m18t3",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端"
+      },
+      {
+        "anchor": "k08",
+        "label": "対応不可を失う"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 346,
+    "anchor": "m19sp",
+    "subject": "異桜全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M19SP-001@r001",
+      "NA-FAQ-M19SP-002@r001",
+      "NA-FAQ-M19SP-003@r001",
+      "NA-FAQ-M19SP-004@r001",
+      "NA-FAQ-M19SP-005@r001",
+      "NA-FAQ-M19SP-006@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-347@r001",
+    "order": 347,
+    "anchor": "m19n1",
+    "subject": "「空閃」",
+    "card_anchor": "m19n1",
+    "links": [
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M19N1-001@r001",
+      "NA-FAQ-M19N1-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-348@r001",
+    "order": 348,
+    "anchor": "m19n2",
+    "subject": "「打擲」",
+    "card_anchor": "m19n2",
+    "links": [
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-349@r001",
+    "order": 349,
+    "anchor": "m19n3",
+    "subject": "「殻打ち」",
+    "card_anchor": "m19n3",
+    "links": [
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M19N3-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 350,
+    "anchor": "m19n4",
+    "subject": "「棹穿ち」",
+    "card_anchor": "m19n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M19N4-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-351@r001",
+    "order": 351,
+    "anchor": "m19n5",
+    "subject": "「葦」",
+    "card_anchor": "m19n5",
+    "links": [
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-352@r001",
+    "order": 352,
+    "anchor": "m19n6",
+    "subject": "「鳳仙花」",
+    "card_anchor": "m19n6",
+    "links": [
+      {
+        "anchor": "k02",
+        "label": "隙"
+      },
+      {
+        "anchor": "k01",
+        "label": "畏縮"
+      },
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M19N6-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-353@r001",
+    "order": 353,
+    "anchor": "m19n7",
+    "subject": "「野茨」",
+    "card_anchor": "m19n7",
+    "links": [
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M19N7-001@r001",
+      "NA-FAQ-M19N7-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-354@r001",
+    "order": 354,
+    "anchor": "m19s1",
+    "subject": "「因果律の根」",
+    "card_anchor": "m19s1",
+    "links": [
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M19S1-001@r001",
+      "NA-FAQ-M19S1-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-355@r001",
+    "order": 355,
+    "anchor": "m19s2",
+    "subject": "「可能性の枝」",
+    "card_anchor": "m19s2",
+    "links": [
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M19S2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-356@r001",
+    "order": 356,
+    "anchor": "m19s3",
+    "subject": "「結末の果実」",
+    "card_anchor": "m19s3",
+    "links": [
+      {
+        "anchor": "k09",
+        "label": "不可避"
+      },
+      {
+        "anchor": "k10",
+        "label": "打ち消されない"
+      },
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M19S3-001@r001",
+      "NA-FAQ-M19S3-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-357@r001",
+    "order": 357,
+    "anchor": "m19s4",
+    "subject": "「瀧河希の掌」",
+    "card_anchor": "m19s4",
+    "links": [
+      {
+        "anchor": "m19sp",
+        "label": "異桜全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M19S4-001@r001",
+      "NA-FAQ-M19S4-002@r001",
+      "NA-FAQ-M19S4-003@r001",
+      "NA-FAQ-M19S4-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 358,
+    "anchor": "m20sp",
+    "subject": "神語全般のFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M20SP-001@r001",
+      "NA-FAQ-M20SP-002@r001",
+      "NA-FAQ-M20SP-003@r001",
+      "NA-FAQ-M20SP-004@r001",
+      "NA-FAQ-M20SP-005@r001",
+      "NA-FAQ-M20SP-006@r001",
+      "NA-FAQ-M20SP-007@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-359@r001",
+    "order": 359,
+    "anchor": "m20n1",
+    "subject": "「空想」",
+    "card_anchor": "m20n1",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-360@r001",
+    "order": 360,
+    "anchor": "m20n2",
+    "subject": "「脚本化」",
+    "card_anchor": "m20n2",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-361@r001",
+    "order": 361,
+    "anchor": "m20n3",
+    "subject": "「演出化」",
+    "card_anchor": "m20n3",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-362@r001",
+    "order": 362,
+    "anchor": "m20n4",
+    "subject": "「断行」",
+    "card_anchor": "m20n4",
+    "links": [
+      {
+        "anchor": "k12",
+        "label": "全力化"
+      },
+      {
+        "anchor": "k01",
+        "label": "畏縮"
+      },
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20N4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 363,
+    "anchor": "m20n5",
+    "subject": "「残光」",
+    "card_anchor": "m20n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M20N5-001@r001",
+      "NA-FAQ-M20N5-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-364@r001",
+    "order": 364,
+    "anchor": "m20n6",
+    "subject": "「即興」",
+    "card_anchor": "m20n6",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      },
+      {
+        "anchor": "k16",
+        "label": "対応でカードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20N6-001@r001",
+      "NA-FAQ-M20N6-002@r001",
+      "NA-FAQ-M20N6-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-365@r001",
+    "order": 365,
+    "anchor": "m20n7",
+    "subject": "「封殺」",
+    "card_anchor": "m20n7",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20N7-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-366@r001",
+    "order": 366,
+    "anchor": "m20s1",
+    "subject": "「たまゆらふみ」",
+    "card_anchor": "m20s1",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20S1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-367@r001",
+    "order": 367,
+    "anchor": "m20s2",
+    "subject": "「ほかげきらぼし」",
+    "card_anchor": "m20s2",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 368,
+    "anchor": "m20s3",
+    "subject": "「あたらよちよに」",
+    "card_anchor": "m20s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M20S3-001@r001",
+      "NA-FAQ-M20S3-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 369,
+    "anchor": "m20s4",
+    "subject": "「はらからのあまつそら」",
+    "card_anchor": "m20s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M20S4-001@r001",
+      "NA-FAQ-M20S4-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-370@r001",
+    "order": 370,
+    "anchor": "m20p1",
+    "subject": "「殺陣」",
+    "card_anchor": "m20p1",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20P1-001@r001",
+      "NA-FAQ-M20P1-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-371@r001",
+    "order": 371,
+    "anchor": "m20p2",
+    "subject": "「桜飛沫」",
+    "card_anchor": "m20p2",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20P2-001@r001",
+      "NA-FAQ-M20P2-002@r001",
+      "NA-FAQ-M20P2-003@r001",
+      "NA-FAQ-M20P2-004@r001",
+      "NA-FAQ-M20P2-005@r001",
+      "NA-FAQ-M20P2-006@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-372@r001",
+    "order": 372,
+    "anchor": "m20p3",
+    "subject": "「鼓動」",
+    "card_anchor": "m20p3",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20P3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-373@r001",
+    "order": 373,
+    "anchor": "m20p4",
+    "subject": "「明転」",
+    "card_anchor": "m20p4",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20P4-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-374@r001",
+    "order": 374,
+    "anchor": "m20p5",
+    "subject": "「粒立て」",
+    "card_anchor": "m20p5",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M20P5-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-375@r001",
+    "order": 375,
+    "anchor": "m20p6",
+    "subject": "「位置取り」",
+    "card_anchor": "m20p6",
+    "links": [
+      {
+        "anchor": "m20sp",
+        "label": "神語全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 376,
+    "anchor": "m21sp",
+    "subject": "禁忌全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M21SP-001@r001",
+      "NA-FAQ-M21SP-002@r001",
+      "NA-FAQ-M21SP-003@r001",
+      "NA-FAQ-M21SP-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-377@r001",
+    "order": 377,
+    "anchor": "m21n1",
+    "subject": "「紅刃」",
+    "card_anchor": "m21n1",
+    "links": [
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-378@r001",
+    "order": 378,
+    "anchor": "m21n2",
+    "subject": "「散華刃」",
+    "card_anchor": "m21n2",
+    "links": [
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M21N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-379@r001",
+    "order": 379,
+    "anchor": "m21n3",
+    "subject": "「四剣乱刃」",
+    "card_anchor": "m21n3",
+    "links": [
+      {
+        "anchor": "k12",
+        "label": "全力化へのFAQ"
+      },
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-380@r001",
+    "order": 380,
+    "anchor": "m21n4",
+    "subject": "「斬り払い」",
+    "card_anchor": "m21n4",
+    "links": [
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M21N4-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-381@r001",
+    "order": 381,
+    "anchor": "m21n5",
+    "subject": "「棘縫い」",
+    "card_anchor": "m21n5",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M21N5-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 382,
+    "anchor": "m21n6",
+    "subject": "「血晶乱流」",
+    "card_anchor": "m21n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M21N6-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-383@r001",
+    "order": 383,
+    "anchor": "m21n7",
+    "subject": "「血飛沫」",
+    "card_anchor": "m21n7",
+    "links": [
+      {
+        "anchor": "k02",
+        "label": "隙"
+      },
+      {
+        "anchor": "k09",
+        "label": "不可避"
+      },
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M21N7-001@r001",
+      "NA-FAQ-M21N7-002@r001",
+      "NA-FAQ-M21N7-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-384@r001",
+    "order": 384,
+    "anchor": "m21s1ex1",
+    "subject": "「暁」",
+    "card_anchor": "m21s1ex1",
+    "links": [
+      {
+        "anchor": "k03",
+        "label": "超克"
+      },
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）"
+      },
+      {
+        "anchor": "m17s3",
+        "label": "「カラハリ灯台」へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M21S1EX1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-385@r001",
+    "order": 385,
+    "anchor": "m21s1",
+    "subject": "「灯」",
+    "card_anchor": "m21s1",
+    "links": [
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-386@r001",
+    "order": 386,
+    "anchor": "m21s2",
+    "subject": "「阡」",
+    "card_anchor": "m21s2",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可（〇〇）へのFAQ"
+      },
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M21S2-001@r001",
+      "NA-FAQ-M21S2-002@r001",
+      "NA-FAQ-M21S2-003@r001",
+      "NA-FAQ-M21S2-004@r001",
+      "NA-FAQ-M21S2-005@r001",
+      "NA-FAQ-M21S2-006@r001",
+      "NA-FAQ-M21S2-007@r001",
+      "NA-FAQ-M21S2-008@r001",
+      "NA-FAQ-M21S2-009@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-387@r001",
+    "order": 387,
+    "anchor": "m21s3",
+    "subject": "「尸」",
+    "card_anchor": "m21s3",
+    "links": [
+      {
+        "anchor": "k14",
+        "label": "追加コストへのFAQ"
+      },
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M21S3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-388@r001",
+    "order": 388,
+    "anchor": "m21s4",
+    "subject": "「理」",
+    "card_anchor": "m21s4",
+    "links": [
+      {
+        "anchor": "m21sp",
+        "label": "禁忌全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M21S4-001@r001",
+      "NA-FAQ-M21S4-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-389@r001",
+    "order": 389,
+    "anchor": "m22sp",
+    "subject": "偽証全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M22SP-001@r001",
+      "NA-FAQ-M22SP-002@r001",
+      "NA-FAQ-M22SP-003@r001",
+      "NA-FAQ-M22SP-004@r001",
+      "NA-FAQ-M22SP-005@r001",
+      "NA-FAQ-M22SP-006@r001",
+      "NA-FAQ-M22SP-007@r001",
+      "NA-FAQ-M22SP-008@r001",
+      "NA-FAQ-M22SP-009@r001",
+      "NA-FAQ-M22SP-010@r001",
+      "NA-FAQ-M22SP-011@r001",
+      "NA-FAQ-M22SP-012@r001",
+      "NA-FAQ-M22SP-013@r001",
+      "NA-FAQ-M22SP-014@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 390,
+    "anchor": "m22sp2",
+    "subject": "剣舞全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M22SP2-001@r001",
+      "NA-FAQ-M22SP2-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-391@r001",
+    "order": 391,
+    "anchor": "m22sp3",
+    "subject": "回帰全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M22SP3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-392@r001",
+    "order": 392,
+    "anchor": "m22n1",
+    "subject": "「嘘突き」",
+    "card_anchor": "m22n1",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M22N1-001@r001",
+      "NA-FAQ-M22N1-002@r001",
+      "NA-FAQ-M22N1-003@r001",
+      "NA-FAQ-M22N1-004@r001",
+      "NA-FAQ-M22N1-005@r001",
+      "NA-FAQ-M22N1-006@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-393@r001",
+    "order": 393,
+    "anchor": "m22n2",
+    "subject": "「都度討ち」",
+    "card_anchor": "m22n2",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-394@r001",
+    "order": 394,
+    "anchor": "m22n3",
+    "subject": "「玄塗り」",
+    "card_anchor": "m22n3",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-395@r001",
+    "order": 395,
+    "anchor": "m22n4",
+    "subject": "「煽り殺陣」",
+    "card_anchor": "m22n4",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-396@r001",
+    "order": 396,
+    "anchor": "m22n5",
+    "subject": "「雲喰い」",
+    "card_anchor": "m22n5",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-397@r001",
+    "order": 397,
+    "anchor": "m22n6",
+    "subject": "「魚吊り」",
+    "card_anchor": "m22n6",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 398,
+    "anchor": "m22n7",
+    "subject": "「惹き騙り」",
+    "card_anchor": "m22n7",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M22N7-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-399@r001",
+    "order": 399,
+    "anchor": "m22s1",
+    "subject": "「ルルララリ」",
+    "card_anchor": "m22s1",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-400@r001",
+    "order": 400,
+    "anchor": "m22s2",
+    "subject": "「ラナラロミレリラ」",
+    "card_anchor": "m22s2",
+    "links": [
+      {
+        "anchor": "k16",
+        "label": "対応でカードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M22S2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-401@r001",
+    "order": 401,
+    "anchor": "m22s3",
+    "subject": "「オリレテラレル」",
+    "card_anchor": "m22s3",
+    "links": [
+      {
+        "anchor": "k16",
+        "label": "対応でカードを使用する効果へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M22S3-001@r001",
+      "NA-FAQ-M22S3-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-402@r001",
+    "order": 402,
+    "anchor": "m22s4ex1",
+    "subject": "「刻まれし衣」",
+    "card_anchor": "m22s4ex1",
+    "links": [
+      {
+        "anchor": "m04s1",
+        "label": "「久遠ノ花」"
+      },
+      {
+        "anchor": "m07s1",
+        "label": "「完全論破」"
+      },
+      {
+        "anchor": "m13a1s1ex1",
+        "label": "「望我」"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M22S4EX1-001@r001",
+      "NA-FAQ-M22S4EX1-002@r001",
+      "NA-FAQ-M22S4EX1-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-403@r001",
+    "order": 403,
+    "anchor": "m22s4ex2",
+    "subject": "「御剱桐子の巫女神楽」",
+    "card_anchor": "m22s4ex2",
+    "links": [
+      {
+        "anchor": "m22sp2",
+        "label": "剣舞全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-404@r001",
+    "order": 404,
+    "anchor": "m22s4",
+    "subject": "「夜山恋離のなれの果て」",
+    "card_anchor": "m22s4",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-405@r001",
+    "order": 405,
+    "anchor": "m22a1n2",
+    "subject": "「欺瞞の霧」",
+    "card_anchor": "m22a1n2",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M22A1N2-001@r001",
+      "NA-FAQ-M22A1N2-002@r001",
+      "NA-FAQ-M22A1N2-003@r001",
+      "NA-FAQ-M22A1N2-004@r001",
+      "NA-FAQ-M22A1N2-005@r001",
+      "NA-FAQ-M22A1N2-006@r001",
+      "NA-FAQ-M22A1N2-007@r001",
+      "NA-FAQ-M22A1N2-008@r001",
+      "NA-FAQ-M22A1N2-009@r001",
+      "NA-FAQ-M22A1N2-010@r001",
+      "NA-FAQ-M22A1N2-011@r001",
+      "NA-FAQ-M22A1N2-012@r001",
+      "NA-FAQ-M22A1N2-013@r001",
+      "NA-FAQ-M22A1N2-014@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-406@r001",
+    "order": 406,
+    "anchor": "m22a1n6ex1",
+    "subject": "「偽りの武器」",
+    "card_anchor": "m22a1n6ex1",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      },
+      {
+        "anchor": "m22sp3",
+        "label": "回帰全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M22A1N6EX1-001@r001",
+      "NA-FAQ-M22A1N6EX1-002@r001",
+      "NA-FAQ-M22A1N6EX1-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-407@r001",
+    "order": 407,
+    "anchor": "m22a1n6ex2",
+    "subject": "「刃の本質」",
+    "card_anchor": "m22a1n6ex2",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      },
+      {
+        "anchor": "m22sp3",
+        "label": "回帰全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M22A1N6EX2-001@r001",
+      "NA-FAQ-M22A1N6EX2-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-408@r001",
+    "order": 408,
+    "anchor": "m22a1n6ex3",
+    "subject": "「最初の桜鈴」",
+    "card_anchor": "m22a1n6ex3",
+    "links": [
+      {
+        "anchor": "m22sp",
+        "label": "偽証全般へのFAQ"
+      },
+      {
+        "anchor": "m22sp3",
+        "label": "回帰全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M22A1N6EX3-001@r001",
+      "NA-FAQ-M22A1N6EX3-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 409,
+    "anchor": "m22a1n6",
+    "subject": "「神授」",
+    "card_anchor": "m22a1n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M22A1N6-001@r001",
+      "NA-FAQ-M22A1N6-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 410,
+    "anchor": "m22a1s1",
+    "subject": "「ロルレロラルロ」",
+    "card_anchor": "m22a1s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M22A1S1-001@r001",
+      "NA-FAQ-M22A1S1-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 411,
+    "anchor": "m23sp",
+    "subject": "相場全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M23SP-001@r001",
+      "NA-FAQ-M23SP-002@r001",
+      "NA-FAQ-M23SP-003@r001",
+      "NA-FAQ-M23SP-004@r001",
+      "NA-FAQ-M23SP-005@r001",
+      "NA-FAQ-M23SP-006@r001",
+      "NA-FAQ-M23SP-007@r001",
+      "NA-FAQ-M23SP-008@r001",
+      "NA-FAQ-M23SP-009@r001",
+      "NA-FAQ-M23SP-010@r001",
+      "NA-FAQ-M23SP-011@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-412@r001",
+    "order": 412,
+    "anchor": "m23n1",
+    "subject": "「算盤玉」",
+    "card_anchor": "m23n1",
+    "links": [
+      {
+        "anchor": "m23sp",
+        "label": "相場全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-413@r001",
+    "order": 413,
+    "anchor": "m23n2",
+    "subject": "「恫喝」",
+    "card_anchor": "m23n2",
+    "links": [
+      {
+        "anchor": "m23sp",
+        "label": "相場全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M23N2-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-414@r001",
+    "order": 414,
+    "anchor": "m23n3",
+    "subject": "「交易」",
+    "card_anchor": "m23n3",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 415,
+    "anchor": "m23n4",
+    "subject": "「投機」",
+    "card_anchor": "m23n4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M23N4-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 416,
+    "anchor": "m23n5",
+    "subject": "「算法」",
+    "card_anchor": "m23n5",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M23N5-001@r001",
+      "NA-FAQ-M23N5-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-417@r001",
+    "order": 417,
+    "anchor": "m23n6",
+    "subject": "「盤狂わせ」",
+    "card_anchor": "m23n6",
+    "links": [
+      {
+        "anchor": "k17",
+        "label": "間合制限へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-418@r001",
+    "order": 418,
+    "anchor": "m23n7",
+    "subject": "「直接金融」",
+    "card_anchor": "m23n7",
+    "links": [
+      {
+        "anchor": "k02",
+        "label": "隙"
+      },
+      {
+        "anchor": "k17",
+        "label": "間合制限"
+      },
+      {
+        "anchor": "m23sp",
+        "label": "相場全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M23N7-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 419,
+    "anchor": "m23s1",
+    "subject": "「開方冥式切取法」",
+    "card_anchor": "m23s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M23S1-001@r001",
+      "NA-FAQ-M23S1-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 420,
+    "anchor": "m23s2",
+    "subject": "「大衍算顆手打表」",
+    "card_anchor": "m23s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M23S2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 421,
+    "anchor": "m23s3",
+    "subject": "「衰垜逐肘守料術」",
+    "card_anchor": "m23s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M23S3-001@r001",
+      "NA-FAQ-M23S3-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-422@r001",
+    "order": 422,
+    "anchor": "m23s4",
+    "subject": "「源上安岐那の御明算」",
+    "card_anchor": "m23s4",
+    "links": [
+      {
+        "anchor": "k17",
+        "label": "間合制限へのFAQ"
+      },
+      {
+        "anchor": "m23sp",
+        "label": "相場全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M23S4-001@r001",
+      "NA-FAQ-M23S4-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-423@r001",
+    "order": 423,
+    "anchor": "m24sp",
+    "subject": "裂傷全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M24SP-001@r001",
+      "NA-FAQ-M24SP-002@r001",
+      "NA-FAQ-M24SP-003@r001",
+      "NA-FAQ-M24SP-004@r001",
+      "NA-FAQ-M24SP-005@r001",
+      "NA-FAQ-M24SP-006@r001",
+      "NA-FAQ-M24SP-007@r001",
+      "NA-FAQ-M24SP-008@r001",
+      "NA-FAQ-M24SP-009@r001",
+      "NA-FAQ-M24SP-010@r001",
+      "NA-FAQ-M24SP-011@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 424,
+    "anchor": "m24n1",
+    "subject": "「鋸斬り」",
+    "card_anchor": "m24n1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M24N1-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-425@r001",
+    "order": 425,
+    "anchor": "m24n2",
+    "subject": "「刻み刃」",
+    "card_anchor": "m24n2",
+    "links": [
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M24N2-001@r001",
+      "NA-FAQ-M24N2-002@r001",
+      "NA-FAQ-M24N2-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-426@r001",
+    "order": 426,
+    "anchor": "m24n3",
+    "subject": "「反乱撃」",
+    "card_anchor": "m24n3",
+    "links": [
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-427@r001",
+    "order": 427,
+    "anchor": "m24n4",
+    "subject": "「徹底抗戦」",
+    "card_anchor": "m24n4",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      },
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-428@r001",
+    "order": 428,
+    "anchor": "m24n5",
+    "subject": "「茨道」",
+    "card_anchor": "m24n5",
+    "links": [
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-429@r001",
+    "order": 429,
+    "anchor": "m24n6",
+    "subject": "「金屑纏い」",
+    "card_anchor": "m24n6",
+    "links": [
+      {
+        "anchor": "k17",
+        "label": "間合制限へのFAQ"
+      },
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-430@r001",
+    "order": 430,
+    "anchor": "m24n7",
+    "subject": "「黒き絆」",
+    "card_anchor": "m24n7",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M24N7-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-431@r001",
+    "order": 431,
+    "anchor": "m24s1",
+    "subject": "「ハドマギリ」",
+    "card_anchor": "m24s1",
+    "links": [
+      {
+        "anchor": "k07",
+        "label": "対応不可(〇〇)へのFAQ"
+      },
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M24S1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-432@r001",
+    "order": 432,
+    "anchor": "m24s2",
+    "subject": "「ウバラザキ」",
+    "card_anchor": "m24s2",
+    "links": [
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M24S2-001@r001",
+      "NA-FAQ-M24S2-002@r001",
+      "NA-FAQ-M24S2-003@r001",
+      "NA-FAQ-M24S2-004@r001",
+      "NA-FAQ-M24S2-005@r001",
+      "NA-FAQ-M24S2-006@r001",
+      "NA-FAQ-M24S2-007@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-433@r001",
+    "order": 433,
+    "anchor": "m24s3",
+    "subject": "「アブダグイ」",
+    "card_anchor": "m24s3",
+    "links": [
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M24S3-001@r001",
+      "NA-FAQ-M24S3-002@r001",
+      "NA-FAQ-M24S3-003@r001",
+      "NA-FAQ-M24S3-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-434@r001",
+    "order": 434,
+    "anchor": "m24s4",
+    "subject": "「桑畑志水の死に所」",
+    "card_anchor": "m24s4",
+    "links": [
+      {
+        "anchor": "m24sp",
+        "label": "裂傷全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M24S4-001@r001",
+      "NA-FAQ-M24S4-002@r001",
+      "NA-FAQ-M24S4-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 435,
+    "anchor": "m25sp",
+    "subject": "照準・追尾全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M25SP-001@r001",
+      "NA-FAQ-M25SP-002@r001",
+      "NA-FAQ-M25SP-003@r001",
+      "NA-FAQ-M25SP-004@r001",
+      "NA-FAQ-M25SP-005@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-436@r001",
+    "order": 436,
+    "anchor": "m25n1",
+    "subject": "「弓流し」",
+    "card_anchor": "m25n1",
+    "links": [
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-437@r001",
+    "order": 437,
+    "anchor": "m25n2",
+    "subject": "「狙い蹴り」",
+    "card_anchor": "m25n2",
+    "links": [
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-438@r001",
+    "order": 438,
+    "anchor": "m25n3",
+    "subject": "「風孔」",
+    "card_anchor": "m25n3",
+    "links": [
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-439@r001",
+    "order": 439,
+    "anchor": "m25n4",
+    "subject": "「甲矢乙矢」",
+    "card_anchor": "m25n4",
+    "links": [
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-440@r001",
+    "order": 440,
+    "anchor": "m25n5",
+    "subject": "「精密化」",
+    "card_anchor": "m25n5",
+    "links": [
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-441@r001",
+    "order": 441,
+    "anchor": "m25n6",
+    "subject": "「追尾撃」",
+    "card_anchor": "m25n6",
+    "links": [
+      {
+        "anchor": "k15",
+        "label": "カードを使用する効果へのFAQ"
+      },
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M25N6-001@r001",
+      "NA-FAQ-M25N6-002@r001",
+      "NA-FAQ-M25N6-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-442@r001",
+    "order": 442,
+    "anchor": "m25n7",
+    "subject": "「空の翼」",
+    "card_anchor": "m25n7",
+    "links": [
+      {
+        "anchor": "k11",
+        "label": "終端"
+      },
+      {
+        "anchor": "k17",
+        "label": "間合制限"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-443@r001",
+    "order": 443,
+    "anchor": "m25s1",
+    "subject": "「ミハテヌハテ」",
+    "card_anchor": "m25s1",
+    "links": [
+      {
+        "anchor": "k06",
+        "label": "対応不可へのFAQ"
+      },
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M25S1-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-444@r001",
+    "order": 444,
+    "anchor": "m25s2",
+    "subject": "「ツクモノクモ」",
+    "card_anchor": "m25s2",
+    "links": [
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M25S2-001@r001",
+      "NA-FAQ-M25S2-002@r001",
+      "NA-FAQ-M25S2-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-445@r001",
+    "order": 445,
+    "anchor": "m25s3",
+    "subject": "「カカゲルカゲ」",
+    "card_anchor": "m25s3",
+    "links": [
+      {
+        "anchor": "m25sp",
+        "label": "照準・追尾全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M25S3-001@r001",
+      "NA-FAQ-M25S3-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 446,
+    "anchor": "m25s4",
+    "subject": "「ミソラノソラ」",
+    "card_anchor": "m25s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M25S4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 447,
+    "anchor": "m26sp",
+    "subject": "共鳴全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26SP-001@r001",
+      "NA-FAQ-M26SP-002@r001",
+      "NA-FAQ-M26SP-003@r001",
+      "NA-FAQ-M26SP-004@r001",
+      "NA-FAQ-M26SP-005@r001",
+      "NA-FAQ-M26SP-006@r001",
+      "NA-FAQ-M26SP-007@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-448@r001",
+    "order": 448,
+    "anchor": "m26sp2",
+    "subject": "ロスト全般へのFAQ",
+    "card_anchor": null,
+    "links": [],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-449@r001",
+    "order": 449,
+    "anchor": "m26n1",
+    "subject": "「槍振るい」",
+    "card_anchor": "m26n1",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-450@r001",
+    "order": 450,
+    "anchor": "m26n5",
+    "subject": "「雨露霜雪」",
+    "card_anchor": "m26n5",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M26N5-001@r001",
+      "NA-FAQ-M26N5-002@r001",
+      "NA-FAQ-M26N5-003@r001",
+      "NA-FAQ-M26N5-004@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-451@r001",
+    "order": 451,
+    "anchor": "m26n7",
+    "subject": "「変転」",
+    "card_anchor": "m26n7",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-452@r001",
+    "order": 452,
+    "anchor": "m26s4",
+    "subject": "「イニルノルニル・アザナエル」",
+    "card_anchor": "m26s4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26S4-001@r001",
+      "NA-FAQ-M26S4-002@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-453@r001",
+    "order": 453,
+    "anchor": "m26o1n2",
+    "subject": "「呪詛」",
+    "card_anchor": "m26o1n2",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(遠X)へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-454@r001",
+    "order": 454,
+    "anchor": "m26o1n3",
+    "subject": "「祖槍」",
+    "card_anchor": "m26o1n3",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M26O1N3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-455@r001",
+    "order": 455,
+    "anchor": "m26o1n4",
+    "subject": "「悔恨」",
+    "card_anchor": "m26o1n4",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 456,
+    "anchor": "m26o1n6",
+    "subject": "「憂き意志」",
+    "card_anchor": "m26o1n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1N6-001@r001",
+      "NA-FAQ-M26O1N6-002@r001",
+      "NA-FAQ-M26O1N6-003@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-457@r001",
+    "order": 457,
+    "anchor": "m26o1s1",
+    "subject": "「スピエル・サラバエル」",
+    "card_anchor": "m26o1s1",
+    "links": [
+      {
+        "anchor": "k04",
+        "label": "距離拡大(近X)・(遠X)へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 458,
+    "anchor": "m26o1s2",
+    "subject": "「イヤルカス・シラマカス」",
+    "card_anchor": "m26o1s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1S2-001@r001",
+      "NA-FAQ-M26O1S2-002@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 459,
+    "anchor": "m26o1s3",
+    "subject": "「イム・クレナズム」",
+    "card_anchor": "m26o1s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1S3-001@r001",
+      "NA-FAQ-M26O1S3-002@r001",
+      "NA-FAQ-M26O1S3-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 460,
+    "anchor": "m26o2n2",
+    "subject": "「刃砕き」",
+    "card_anchor": "m26o2n2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2N2-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-461@r001",
+    "order": 461,
+    "anchor": "m26o2n3",
+    "subject": "「鳴槍」",
+    "card_anchor": "m26o2n3",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M26O2N3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-462@r001",
+    "order": 462,
+    "anchor": "m26o2n4",
+    "subject": "「当惑」",
+    "card_anchor": "m26o2n4",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 463,
+    "anchor": "m26o2n6",
+    "subject": "「脆き意志」",
+    "card_anchor": "m26o2n6",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2N6-001@r001",
+      "NA-FAQ-M26O2N6-002@r001",
+      "NA-FAQ-M26O2N6-003@r001",
+      "NA-FAQ-M26O2N6-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 464,
+    "anchor": "m26o2s1",
+    "subject": "「スピエル・ウレエル」",
+    "card_anchor": "m26o2s1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2S1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 465,
+    "anchor": "m26o2s2",
+    "subject": "「スナハイド・ドウズレド」",
+    "card_anchor": "m26o2s2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2S2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 466,
+    "anchor": "m26o2s3",
+    "subject": "「シキリス・ホリス」",
+    "card_anchor": "m26o2s3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2S3-NOTES@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-467@r001",
+    "order": 467,
+    "anchor": "m26o3n2",
+    "subject": "「星空包み」",
+    "card_anchor": "m26o3n2",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-468@r001",
+    "order": 468,
+    "anchor": "m26o3n3",
+    "subject": "「怪槍」",
+    "card_anchor": "m26o3n3",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M26O3N3-001@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-469@r001",
+    "order": 469,
+    "anchor": "m26o3n4",
+    "subject": "「諦観」",
+    "card_anchor": "m26o3n4",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-470@r001",
+    "order": 470,
+    "anchor": "m26o3n6",
+    "subject": "「儚き意志」",
+    "card_anchor": "m26o3n6",
+    "links": [
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-471@r001",
+    "order": 471,
+    "anchor": "m26o3s1",
+    "subject": "「スピエル・ナガラエル」",
+    "card_anchor": "m26o3s1",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-472@r001",
+    "order": 472,
+    "anchor": "m26o3s2",
+    "subject": "「アイリアス・アルアス」",
+    "card_anchor": "m26o3s2",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-473@r001",
+    "order": 473,
+    "anchor": "m26o3s3",
+    "subject": "「クレーニャ・アンニャ」",
+    "card_anchor": "m26o3s3",
+    "links": [
+      {
+        "anchor": "k09",
+        "label": "不可避へのFAQ"
+      },
+      {
+        "anchor": "m26sp",
+        "label": "共鳴全般へのFAQ"
+      },
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": [
+      "NA-FAQ-M26O3S3-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 474,
+    "anchor": "m26o1f1",
+    "subject": "「かえりみ」",
+    "card_anchor": "m26o1f1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1F1-001@r001",
+      "NA-FAQ-M26O1F1-002@r001",
+      "NA-FAQ-M26O1F1-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 475,
+    "anchor": "m26o1f1",
+    "subject": "「糾えるかえりみ」",
+    "card_anchor": "m26o1f1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1F1-004@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 476,
+    "anchor": "m26o1f2",
+    "subject": "「くやみ」",
+    "card_anchor": "m26o1f2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1F2-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 477,
+    "anchor": "m26o1f2",
+    "subject": "「糾えるくやみ」",
+    "card_anchor": "m26o1f2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1F2-002@r001",
+      "NA-FAQ-M26O1F2-003@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 478,
+    "anchor": "m26o1f3",
+    "subject": "「うらみ」",
+    "card_anchor": "m26o1f3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1F3-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 479,
+    "anchor": "m26o1f3",
+    "subject": "「糾えるうらみ」",
+    "card_anchor": "m26o1f3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1F3-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 480,
+    "anchor": "m26o1f4",
+    "subject": "「まどろみ」",
+    "card_anchor": "m26o1f4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1F4-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 481,
+    "anchor": "m26o1f4",
+    "subject": "「糾えるまどろみ」",
+    "card_anchor": "m26o1f4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O1F4-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 482,
+    "anchor": "m26o2f1",
+    "subject": "「とまどい」",
+    "card_anchor": "m26o2f1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2F1-001@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 483,
+    "anchor": "m26o2f1",
+    "subject": "「糾えるとまどい」",
+    "card_anchor": "m26o2f1",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2F1-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 484,
+    "anchor": "m26o2f2",
+    "subject": "「うつろい」",
+    "card_anchor": "m26o2f2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2F2-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 485,
+    "anchor": "m26o2f2",
+    "subject": "「糾えるうつろい」",
+    "card_anchor": "m26o2f2",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2F2-NOTES-da2fd93a8eb3@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-486@r001",
+    "order": 486,
+    "anchor": "m26o2f3",
+    "subject": "「ちりまがい」",
+    "card_anchor": "m26o2f3",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": null,
+    "order": 487,
+    "anchor": "m26o2f3",
+    "subject": "「糾えるちりまがい」",
+    "card_anchor": "m26o2f3",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2F3-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 488,
+    "anchor": "m26o2f4",
+    "subject": "「あがない」",
+    "card_anchor": "m26o2f4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2F4-NOTES@r001"
+    ]
+  },
+  {
+    "list": null,
+    "order": 489,
+    "anchor": "m26o2f4",
+    "subject": "「糾えるあがない」",
+    "card_anchor": "m26o2f4",
+    "links": [],
+    "keys": [
+      "NA-FAQ-M26O2F4-NOTES-88943ba9ea8f@r001"
+    ]
+  },
+  {
+    "list": "NA-FAQ-LIST-490@r001",
+    "order": 490,
+    "anchor": "m26o3f1",
+    "subject": "「あこがれ」",
+    "card_anchor": "m26o3f1",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-491@r001",
+    "order": 491,
+    "anchor": "m26o3f1",
+    "subject": "「糾えるあこがれ」",
+    "card_anchor": "m26o3f1",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-492@r001",
+    "order": 492,
+    "anchor": "m26o3f2",
+    "subject": "「うなだれ」",
+    "card_anchor": "m26o3f2",
+    "links": [
+      {
+        "anchor": "k01",
+        "label": "畏縮へのFAQ"
+      },
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-493@r001",
+    "order": 493,
+    "anchor": "m26o3f2",
+    "subject": "「糾えるうなだれ」",
+    "card_anchor": "m26o3f2",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-494@r001",
+    "order": 494,
+    "anchor": "m26o3f3",
+    "subject": "「のがれ」",
+    "card_anchor": "m26o3f3",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-495@r001",
+    "order": 495,
+    "anchor": "m26o3f3",
+    "subject": "「糾えるのがれ」",
+    "card_anchor": "m26o3f3",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-496@r001",
+    "order": 496,
+    "anchor": "m26o3f4",
+    "subject": "「かすれ」",
+    "card_anchor": "m26o3f4",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  },
+  {
+    "list": "NA-FAQ-LIST-497@r001",
+    "order": 497,
+    "anchor": "m26o3f4",
+    "subject": "「糾えるかすれ」",
+    "card_anchor": "m26o3f4",
+    "links": [
+      {
+        "anchor": "m26sp2",
+        "label": "ロスト全般へのFAQ"
+      }
+    ],
+    "keys": []
+  }
+]

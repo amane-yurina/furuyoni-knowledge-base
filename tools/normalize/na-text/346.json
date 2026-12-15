@@ -1,0 +1,352 @@
+{
+  "na_14_honoka_a1_n_1.png": {
+    "name": "桜の双剣",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-6",
+    "damage": "2/1",
+    "effect": "【攻撃後】ダスト →1 自オーラ\n【攻撃後】この「桜の双剣」を追加札の「影の両手」と交換する。そうした場合、その「影の両手」を山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_a1_n_1_ex1.png": {
+    "name": "影の両手",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "1/0",
+    "effect": "【攻撃後】相手がオーラへのダメージを選んだならば、相手の手札を見てその中から１枚を選び、それを捨て札にする。相手がライフへのダメージを選んだならば、\n相フレア →2 ダスト\n【攻撃後】この「影の両手」を追加札の「桜の双剣」と交換する。そうした場合、その「桜の双剣」を山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-A1-N-1"
+  },
+  "na_14_honoka_a1_s_1.png": {
+    "name": "ひとり目覚めて",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "相オーラ →1 自オーラ\n開花―ダストに応じてこの「ひとり目覚めて」を以下のカードと交換し、それを山札の底に置く。\n5以下…「標をたどり」\n6以上…「影面見向き」",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_a1_s_1_ex1.png": {
+    "name": "標をたどり",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "異なる基本動作を合計２回まで行う。\n開花―ダストに応じてこの「標をたどり」を以下のカードと交換し、それを未使用に戻す。\n０………「桜花眩く輝かん」\n1以上…「ふたり震える手を取ろう」",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-A1-S-1"
+  },
+  "na_14_honoka_a1_s_1_ex2.png": {
+    "name": "影面見向き",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "相手は相手のフレア、ライフのいずれかから桜花結晶を１つダストへ移動させる。\n開花―ダストに応じてこの「影面見向き」を以下のカードと交換し、それを未使用に戻す。\n12以上…「旧き虚路を歩みゆく」\n11以下…「ふたり震える手を取ろう」",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-A1-S-1"
+  },
+  "na_14_honoka_a1_s_1_ex3.png": {
+    "name": "桜花眩く輝かん",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "1-9",
+    "damage": "X/2",
+    "cost": "1",
+    "effect": "超克\n【常時】Xはこのカードの上の桜花結晶の数に等しい。\n【攻撃後】このカードの上にダストから１つ桜花結晶を置く。\n【再起】桜花結晶がちょうど５つある領域が１つ以上ある。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-A1-S-1-Ex1"
+  },
+  "na_14_honoka_a1_s_1_ex3_s6_2.png": {
+    "name": "桜花眩く輝かん",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-5",
+    "damage": "X/2",
+    "cost": "1",
+    "effect": "超克\n【常時】Xはこのカードの上の桜花結晶の数に等しい。\n【攻撃後】このカードの上にダストから１つ桜花結晶を置く。\n【再起】桜花結晶がちょうど５つある領域が１つ以上ある。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-A1-S-1-Ex1"
+  },
+  "na_14_honoka_a1_s_1_ex4.png": {
+    "name": "ふたり震える手を取ろう",
+    "type": "行動",
+    "category": "切札",
+    "cost": "5",
+    "effect": "相オーラ →5 自オーラ",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_sources": [
+      "NA-14-honoka-A1-S-1-Ex1",
+      "NA-14-honoka-A1-S-1-Ex2"
+    ]
+  },
+  "na_14_honoka_a1_s_1_ex5.png": {
+    "name": "旧き虚路を歩みゆく",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "相手は次のメインフェイズを失う。\nこのカードを取り除く。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-A1-S-1-Ex2"
+  },
+  "na_14_honoka_a1_s_1_s7.png": {
+    "name": "ひとり目覚めて",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "相オーラ →1 自オーラ\n開花―ダストに応じてこの「ひとり目覚めて」を以下のカードと交換し、それを山札の底に置く。\n5以下…「標をたどり」\n6以上…「影面見向き」",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_1.png": {
+    "name": "精霊式",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "1/1",
+    "effect": "対応不可\n【攻撃後】開花―この「精霊式」を追加札の「守護霊式」と交換してもよい。そうした場合、その「守護霊式」を山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_1_ex1.png": {
+    "name": "守護霊式",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "2/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】ダスト →1 自オーラ\n【攻撃後】開花―この「守護霊式」を追加札の「突撃霊式」と交換してもよい。そうした場合、その「突撃霊式」を山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-N-1"
+  },
+  "na_14_honoka_o_n_1_ex2.png": {
+    "name": "突撃霊式",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "5",
+    "damage": "3/2",
+    "effect": "不可避\n【攻撃後】開花―この「突撃霊式」を追加札の「神霊ヲウカ」と交換してもよい。そうした場合、その「神霊ヲウカ」を山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-N-1-Ex1"
+  },
+  "na_14_honoka_o_n_1_ex2_s7_2.png": {
+    "name": "突撃霊式",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "5",
+    "damage": "3/2",
+    "effect": "対応不可\n【攻撃後】ダスト →1 自ライフ\n【攻撃後】開花―この「突撃霊式」を追加札の「神霊ヲウカ」と交換してもよい。そうした場合、その「神霊ヲウカ」を山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-N-1-Ex1"
+  },
+  "na_14_honoka_o_n_1_ex2_s9_5.png": {
+    "name": "突撃霊式",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "5",
+    "damage": "3/2",
+    "effect": "対応不可（通常札）\n【攻撃後】開花―この「突撃霊式」を追加札の「神霊ヲウカ」と交換してもよい。そうした場合、その「神霊ヲウカ」を山札の底に置いてもよい。交換したならば、\nダスト →1 自ライフ",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-N-1-Ex1"
+  },
+  "na_14_honoka_o_n_1_ex3.png": {
+    "name": "神霊ヲウカ",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "1-4",
+    "damage": "4/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可\n【攻撃後】ダスト →2 自オーラ",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-N-1-Ex2"
+  },
+  "na_14_honoka_o_n_1_s7_2.png": {
+    "name": "精霊式",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-8",
+    "damage": "1/1",
+    "effect": "対応不可\n【攻撃後】開花―この「精霊式」を追加札の「守護霊式」と交換してもよい。そうした場合、その「守護霊式」を山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_2.png": {
+    "name": "桜吹雪",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-5",
+    "damage": "2/1",
+    "effect": "【攻撃後】相手は以下のどちらかを選ぶ。\n・間合 →1 ダスト\n・ダスト →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_2_s5.png": {
+    "name": "桜吹雪",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-5",
+    "damage": "2/1",
+    "effect": "【攻撃後】相手は以下のどちらかを選ぶ。\n・間合 →1 自オーラ\n・相オーラ →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_3.png": {
+    "name": "義旗共振",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "2-9",
+    "damage": "2/2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【攻撃後】カードを１枚引いてもよい。\n【攻撃後】あなたは手札を１枚選び、それを山札の底に置いてもよい。\n【攻撃後】このカードを山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_4.png": {
+    "name": "桜の翅",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "間合 ↔2 ダスト\nこの「桜の翅」を追加札の「再生」と交換する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_4_ex1.png": {
+    "name": "再生",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\nダスト →1 自オーラ\nダスト →1 自フレア\nこの「再生」を追加札の「桜の翅」と交換する。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-N-4"
+  },
+  "na_14_honoka_o_n_5.png": {
+    "name": "桜花のお守り",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\nあなたは手札を１枚選び、それを伏せ札にしてもよい。そうした場合、対応した切札でない《攻撃》を打ち消す。\n開花―この「桜花のお守り」を追加札の「仄かなる輝き」と交換してもよい。そうした場合、その「仄かなる輝き」を山札の底に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_5_ex1.png": {
+    "name": "仄かなる輝き",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-3",
+    "damage": "1/2",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-N-5"
+  },
+  "na_14_honoka_o_n_6.png": {
+    "name": "微光結界",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "4",
+    "effect": "【展開中】相手のターンにあなたの手札と山札にあるカードは伏せ札、捨て札にならない。\n（使用したカードは通常通り捨て札になる）\n【展開中】あなたは畏縮しない。\n【破棄時】あなたは集中力を１得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_6_s4.png": {
+    "name": "指揮",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開中】あなたの終了フェイズに攻撃「適正距離1-5、1/1、対応不可」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_n_7.png": {
+    "name": "追い風",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開中】あなたの《攻撃》は距離拡大（遠１）を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_s_1.png": {
+    "name": "胸に想いを",
+    "type": "行動",
+    "category": "切札",
+    "cost": "5",
+    "effect": "開花―この「胸に想いを」を追加札の「両手に華を」に交換し、未使用に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_s_1_ex1.png": {
+    "name": "両手に華を",
+    "type": "行動/全力",
+    "category": "切札",
+    "cost": "0",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【使用済】開花―あなたの終了フェイズにあなたのオーラにある桜花結晶を２つまでこのカードの上に置いてもよい。その結果、ちょうど５つになったならば、それらの桜花結晶をあなたのフレアへと移動させ、この「両手に華を」を追加札の「そして新たな幕開けを」に交換し、未使用に戻す。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-S-1"
+  },
+  "na_14_honoka_o_s_1_ex1_s5.png": {
+    "name": "両手に華を",
+    "type": "行動/全力",
+    "category": "切札",
+    "cost": "0",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n基本動作《纏い》を１回行う。\n【使用済】あなたの終了フェイズに基本動作《纏い》を１回行う。\n【使用済】開花―あなたが基本動作《纏い》を行うならば、代わりにダストまたはあなたのオーラからこのカードの上に桜花結晶を１つ置いてもよい。その結果、５つになったならば、それらの桜花結晶をあなたのフレアへと移動させ、この「両手に華を」を追加札の「そして新たな幕開けを」に交換し、未使用に戻す。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-S-1"
+  },
+  "na_14_honoka_o_s_1_ex2.png": {
+    "name": "そして新たな幕開けを",
+    "type": "行動",
+    "category": "切札",
+    "cost": "5",
+    "effect": "【使用済】あなたの終了フェイズに攻撃「適正距離0-10、X/X、対応不可 【常時】Xは桜花結晶がちょうど５つある領域の数に等しい」を行う。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-14-honoka-O-S-1-Ex1"
+  },
+  "na_14_honoka_o_s_2.png": {
+    "name": "この旗の名の下に",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-7",
+    "damage": "3/2",
+    "cost": "4",
+    "effect": "【常時】このカードを使用するに際し、あなたの付与札を１つ選んでもよい。この《攻撃》のダメージにより移動する桜花結晶は、ダストやフレアでなく選ばれた付与札に可能ならば動かす。\n（付与札が存在しないなど不可能な場合は通常通りに桜花結晶を動かす）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_s_3.png": {
+    "name": "四季はまた廻り来る",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "あなたの山札を全て伏せ札にする。伏せ札、捨て札からカードを４枚まで選び、それらを好きな順番で山札の上に置く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_s_3_s4.png": {
+    "name": "四季はまた廻り来る",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\nあなたの伏せ札からカードを１枚選び、山札の底に置いてもよい。\nカードを１枚引いてもよい。\n手札を１枚伏せ札にする。そうした場合、基本動作《纏い》を１回行う。\n【使用済】あなたのカードが追加札から別の領域へと移動した時、このカードを追加札に移してもよい。その後、このカードを未使用で追加札から得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_14_honoka_o_s_4.png": {
+    "name": "満天の花道で",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "5",
+    "cost": "2",
+    "effect": "【展開中】この付与札の上の桜花結晶がダストへと送られるならば、それは代わりにあなたのオーラへと移動する。あなたのオーラが５以上ならば、代わりにあなたのフレアへ移動する。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

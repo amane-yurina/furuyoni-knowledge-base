@@ -1,0 +1,201 @@
+{
+  "na_08_hagane_a1_n_1.png": {
+    "name": "炉火",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "現在の間合が３以上ならば、\n間合 →1 自フレア\n間合 →1 相フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_a1_n_2.png": {
+    "name": "旋回起",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "現在の間合がターン開始時の間合から２以上変化しているならば、カードを１枚引き、あなたは集中力を１得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_a1_s_1.png": {
+    "name": "大錬成マテリアル",
+    "type": "行動",
+    "category": "切札",
+    "cost": "1",
+    "effect": "終端\nこのカードがあなたのカードならば、以下の効果を解決する。\n金床にカードがあるならばダストから金床に桜花結晶を１つ置く。金床にカードがないならば、手札から他のメガミの《攻撃》カードを１枚選び金床に置いてもよい。\nあなたの追加札から「錬成攻撃」を山札の底に１枚置く。\n【再起】このターンにあなたが「錬成攻撃」を使用している。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_a1_s_1_ex1.png": {
+    "name": "錬成攻撃",
+    "type": "不定",
+    "category": "追加札",
+    "effect": "カードタイプが不定のカードは使用できない。\n【常時】このカードは名前、使用者とこの効果を除き金床にあるカードの複製になる。このカードが手札にあるなら相手の効果で選べず、手札か伏せ札にないなら再構成以外で山札や手札に戻らない。このカードは封印されない。金床にある桜花結晶の個数に応じて以下の効果を得る。\n０以上…+1/+0となり、距離拡大（遠1）を得る。\n１以上…+1/+1となり、距離拡大（遠1）を得る。\n２以上…+1/+1となり、距離拡大（遠1）を得て、打ち消されない。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-08-hagane-A1-S-1"
+  },
+  "na_08_hagane_o_n_1.png": {
+    "name": "遠心撃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-6",
+    "damage": "5/3",
+    "effect": "遠心\n【攻撃後】あなたの手札を全て伏せ札にし、このフェイズを終了する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_1_s2.png": {
+    "name": "遠心撃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-6",
+    "damage": "5/3",
+    "effect": "遠心\n【攻撃後】現在のターンがあなたのターンならば、あなたと相手の手札を全て伏せ札にし、あなたの集中力は０になり、現在のフェイズを終了する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_2.png": {
+    "name": "砂風塵",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "0-6",
+    "damage": "1/-",
+    "effect": "【攻撃後】現在の間合がターン開始時の間合から２以上変化しているならば、相手の手札を１枚無作為に選び、それを捨て札にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_3.png": {
+    "name": "大地砕き",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "0-3",
+    "damage": "2/-",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可\n【攻撃後】相手の集中力は０になり、相手を畏縮させる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_4.png": {
+    "name": "超反発",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "現在の間合が４以下ならば、\n相フレア →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_4_s6_2.png": {
+    "name": "超反動",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "現在の間合に応じて以下を行う。\n５以上…間合 →1 自フレア\n４以下…相フレア →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_5.png": {
+    "name": "円舞錬",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "遠心\n相手のフレアが３以上ならば、\n相フレア →2 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_6.png": {
+    "name": "鐘鳴らし",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "遠心　以下から１つを選ぶ。\n・このターンにあなたが次に行う《攻撃》は対応不可を得る。\n・このターンにあなたが次に行う《攻撃》はオーラへのダメージが３以上ならば+0/+1、そうでないならば+2/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_6_s8.png": {
+    "name": "鐘鳴らし",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "遠心\n以下から１つを選ぶ。このターンにあなたが次に行う《攻撃》にそれを与える。\n・+2/+1\n・対応不可と距離拡大（遠１）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_7.png": {
+    "name": "引力場",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "4",
+    "effect": "【展開時】間合 →1 ダスト\n【展開中】達人の間合は１小さくなる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_n_7_s7_2.png": {
+    "name": "引力場",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "全力化：【常時】このカードの持つ矢印（→）で動く桜花結晶は１つ多くなる。\n【展開時】間合 →1 自オーラ\n【展開中】達人の間合は１小さくなる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_s_1.png": {
+    "name": "大天空クラッシュ",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "X/Y",
+    "cost": "5",
+    "effect": "超克\n【常時】Xは現在の間合がターン開始時の間合からどれだけ変化しているかに等しい。YはXの半分（切り上げ）に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_s_1_s5.png": {
+    "name": "大天空クラッシュ",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "X/Y",
+    "cost": "4",
+    "effect": "超克\n【常時】Xは現在の間合がターン開始時の間合からどれだけ変化しているかに等しい。YはXの半分（切り上げ）に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_s_2.png": {
+    "name": "大破鐘メガロベル",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "あなたの他の切札が全て使用済ならば、\nダスト →2 自ライフ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_s_3.png": {
+    "name": "大重力アトラクト",
+    "type": "行動",
+    "category": "切札",
+    "cost": "5",
+    "effect": "間合 →3 自フレア\n【再起】このターンにあなたが遠心を持つカードを使用しており、このカードを使用していない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_s_4.png": {
+    "name": "大山脈リスペクト",
+    "type": "行動",
+    "category": "切札",
+    "cost": "4",
+    "effect": "遠心\nあなたの捨て札にある異なる《全力》でないカードを２枚まで選び、任意の順番で使用する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_s_4_s10.png": {
+    "name": "大山脈リスペクト",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "遠心\n以下を２回まで選ぶ。同じものを複数回選んでもよい。\n・あなたの山札を全て捨て札にする。\n・あなたの捨て札にある《全力》でないカードを選び、使用する。この方法で使用した《付与》でないカードが捨て札になるならば、代わりに伏せ札にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_08_hagane_o_s_4_s9_5.png": {
+    "name": "大山脈リスペクト",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "遠心\nあなたと相手の山札を全て捨て札にする。このターンの終了フェイズに山札を再構成する。\nあなたの捨て札にある異なる《全力》でないカードを２枚まで選び、任意の順番で捨て札から使用する。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

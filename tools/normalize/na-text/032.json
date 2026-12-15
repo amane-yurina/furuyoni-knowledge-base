@@ -1,0 +1,235 @@
+{
+  "na_01_yurina_a1_n_1.png": {
+    "name": "乱打",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2",
+    "damage": "2/1",
+    "effect": "【常時】決死―あなたのライフが３以下ならば、この《攻撃》は+0/+2となり、対応不可を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_a1_n_6.png": {
+    "name": "癇癪玉",
+    "type": "付与/対応",
+    "category": "通常札",
+    "capacity": "1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【破棄時】攻撃「適正距離0-4、1/-、対応不可、【攻撃後】相手を畏縮させる」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_a1_s_2.png": {
+    "name": "不完全浦波嵐",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "3/-",
+    "cost": "5",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】対応した《攻撃》は-3/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_a1_s_2_s5.png": {
+    "name": "不完全浦波嵐",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "3/-",
+    "cost": "5",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n終端\n【攻撃後】対応した《攻撃》は-3/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_a2_n_3.png": {
+    "name": "問答",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-5",
+    "damage": "3/0",
+    "effect": "【攻撃後】相手がライフへのダメージを選んだならば、相手の山札の上から３枚を伏せ札にして、あなたは基本動作を１回行い、相手は同じ基本動作を可能ならば行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_a2_n_7.png": {
+    "name": "阿吽",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開中】各ターンで《攻撃》のダメージまたは基本動作で初めて相手のオーラが変化した時、その《攻撃》や基本動作の解決後にあなたは以下のいずれかを行ってもよい。\n・基本動作《纏い》を行う。その後、基本動作《宿し》を行ってもよい。\n・攻撃「適正距離3-5、2/1」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_a2_s_1.png": {
+    "name": "神座渡",
+    "type": "攻撃/全力",
+    "category": "切札",
+    "range": "0-5",
+    "damage": "X/2",
+    "cost": "X",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可\n【常時】Xはこのカードのコストを支払う際のあなたのフレアに等しい。\n【攻撃後】基本動作《纏い》か《宿し》を合計X回まで行う。あなたの使用済の切札をX枚まで選び、それらを未使用に戻す。このターンの間、手札の上限がX増加する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_1.png": {
+    "name": "斬",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "3/1",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_2.png": {
+    "name": "一閃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3",
+    "damage": "2/2",
+    "effect": "【常時】決死―あなたのライフが３以下ならば、この《攻撃》は+1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_3.png": {
+    "name": "柄打ち",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-2",
+    "damage": "2/1",
+    "effect": "【攻撃後】決死―あなたのライフが３以下ならば、このターンにあなたが次に行う《攻撃》は+1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_4.png": {
+    "name": "居合",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "4/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_4_s2.png": {
+    "name": "居合",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "2-4",
+    "damage": "4/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【常時】現在の間合が２以下ならば、この《攻撃》は-1/-1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_5.png": {
+    "name": "足捌き",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "現在の間合が４以上ならば\n間合 →2 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_5_s2.png": {
+    "name": "足捌き",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "現在の間合が４以上ならば\n間合 →2 ダスト\n現在の間合が１以下ならば\nダスト →2 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_5_s5.png": {
+    "name": "気迫",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "あなたは集中力を１得る。\nこのターンにあなたが次に行う他のメガミによる切札でない《攻撃》は対応不可（通常札）と距離拡大（近１）を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_5_s9_5.png": {
+    "name": "体捌き",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "このターンにあなたが次に行う《攻撃》は距離拡大（遠１）を得る。\nあなたのライフが相手のライフよりも小さいならば、基本動作を２回まで行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_6.png": {
+    "name": "圧気",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "隙\n【破棄時】攻撃「適正距離1-4、3/-」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_n_7.png": {
+    "name": "気炎万丈",
+    "type": "付与/全力",
+    "category": "通常札",
+    "capacity": "4",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】決死―あなたのライフが３以下ならば、あなたの他のメガミによる《攻撃》は+1/+1となるとともに超克を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_s_1.png": {
+    "name": "月影落",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-4",
+    "damage": "4/4",
+    "cost": "7",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_s_2.png": {
+    "name": "浦波嵐",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "2/-",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】対応した《攻撃》は-2/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_s_2_s5.png": {
+    "name": "浦波嵐",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "2/-",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n終端\n【攻撃後】対応した《攻撃》は-2/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_s_3.png": {
+    "name": "浮舟宿",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "ダスト →5 自オーラ\n【再起】決死―あなたのライフが３以下である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_s_3_s2.png": {
+    "name": "浮舟宿",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "ダスト →5 自オーラ\n【即再起】決死―あなたのライフが３以下になる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_01_yurina_o_s_4.png": {
+    "name": "天音揺波の底力",
+    "type": "攻撃/全力",
+    "category": "切札",
+    "range": "1-4",
+    "damage": "5/5",
+    "cost": "5",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【常時】決死―あなたのライフが３以下でないと、このカードは使用できない。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

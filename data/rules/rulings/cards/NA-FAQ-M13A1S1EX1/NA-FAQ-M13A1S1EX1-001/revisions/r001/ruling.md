@@ -1,0 +1,24 @@
+---
+revision: "r001"
+verification: "extracted"
+edition: "shinmaku"
+source: "bakafire.main.jp/furuyoni/na/faq.html"
+anchor: "m13a1s1ex1"
+category: "cards"
+order: 245
+id: "NA-FAQ-M13A1S1EX1-001"
+document_type: "ruling"
+subject: "「望我」"
+position: 465
+answers: 1
+---
+
+# 「望我」
+
+## Q
+
+Q：『ダメージは受けない』とありますが、開始フェイズに山札の再構成は行えますか？
+
+## A
+
+A：行えます。

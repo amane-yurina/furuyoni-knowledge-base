@@ -1,0 +1,10 @@
+{
+  "status": "partial",
+  "versions": {
+    "RE-CORE-9-1-3": "r001"
+  },
+  "evidence": [
+    "updates/2026-11-11/update.json"
+  ],
+  "unknown": "その他の条項の適用開始日・改訂前の本文"
+}

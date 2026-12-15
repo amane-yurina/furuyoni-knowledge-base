@@ -1,0 +1,13 @@
+{
+  "default": "saien/1-2",
+  "seasons": [
+    {
+      "id": "saien/1",
+      "previous": null
+    },
+    {
+      "id": "saien/1-2",
+      "previous": "saien/1"
+    }
+  ]
+}

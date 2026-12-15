@@ -1,0 +1,24 @@
+---
+revision: "r001"
+verification: "extracted"
+edition: "shinmaku"
+source: "bakafire.main.jp/furuyoni/na/faq.html"
+anchor: "m05a1n2"
+category: "cards"
+order: 102
+id: "NA-FAQ-M05A1N2-001"
+document_type: "ruling"
+subject: "「手裏剣」"
+position: 169
+answers: 1
+---
+
+# 「手裏剣」
+
+## Q
+
+Q：手札へ戻す効果と手札上限の調整はどちらが先ですか？
+
+## A
+
+A：手札へ戻す効果が先となります。手札へ戻した結果手札が3枚以上あるなら、2枚になるように伏せ札にする必要があります。

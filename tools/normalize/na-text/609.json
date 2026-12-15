@@ -1,0 +1,146 @@
+{
+  "na_26_innealra_o2_f_1.png": {
+    "name": "とまどい",
+    "type": "運命",
+    "category": "補助",
+    "effect": "相オーラ →1 相フレア\n相手のオーラが５以上ならば、この矢印（→）で動く桜花結晶は１つ多くなる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_f_1_az.png": {
+    "name": "糾えるとまどい",
+    "type": "運命",
+    "category": "補助",
+    "effect": "相オーラ →2 自フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_f_2.png": {
+    "name": "うつろい",
+    "type": "運命",
+    "category": "補助",
+    "effect": "現在の間合に応じて以下を行う。\n５以上…間合 →2 ダスト\n３以下…ダスト →2 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_f_2_az.png": {
+    "name": "糾えるうつろい",
+    "type": "運命",
+    "category": "補助",
+    "effect": "間合 ↔3 ダスト\nあなたはこの効果で本来より少ない個数の桜花結晶を動かしてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_f_3.png": {
+    "name": "ちりまがい",
+    "type": "運命",
+    "category": "補助",
+    "effect": "あなたは畏縮する。\n攻撃「適正距離3-5、2/2」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_f_3_az.png": {
+    "name": "糾えるちりまがい",
+    "type": "運命",
+    "category": "補助",
+    "effect": "攻撃「適正距離2-5、3/2」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_f_4.png": {
+    "name": "あがない",
+    "type": "運命",
+    "category": "補助",
+    "effect": "ダスト →2 自オーラ\nダスト →1 相オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_f_4_az.png": {
+    "name": "糾えるあがない",
+    "type": "運命",
+    "category": "補助",
+    "effect": "ダスト →3 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_n_2.png": {
+    "name": "刃砕き",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "2/1",
+    "effect": "【常時】あなたがこのターン中に共鳴しているならば、この《攻撃》は+0/+1となる。\n【常時】あなたがこのターン中に他のメガミのカードを使用しているならば、この《攻撃》は+0/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_n_3.png": {
+    "name": "鳴槍",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-6",
+    "damage": "2/1",
+    "effect": "【攻撃後】以下から１つを選ぶ。この《攻撃》が対応されたならば、代わりに相手が選ぶ。\n・共鳴する。\n・過去の運命をまだ見ぬ運命へと動かす。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_n_4.png": {
+    "name": "当惑",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "基本動作《纏い》か《後退》を１回まで行う。\n共鳴する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_n_6.png": {
+    "name": "脆き意志",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "4",
+    "effect": "【展開中】基本動作《纏い》以外で相手のオーラへと桜花結晶が移動するならば、それは代わりにこのカードの上へと移動する。\n【展開中】相手が基本動作《纏い》を行った時、その解決後にこのカードの上から桜花結晶を１つダストに送る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_s_1.png": {
+    "name": "スピエル・ウレエル",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "5-10",
+    "damage": "4/4",
+    "cost": "7",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_s_2.png": {
+    "name": "スナハイド・ドウズレド",
+    "type": "付与/対応",
+    "category": "切札",
+    "capacity": "1",
+    "cost": "5",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【展開中】相手の《攻撃》は-1/+0となる。\n【展開中】相手の《攻撃》の解決後に、相手のオーラに１ダメージを与える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_s_3.png": {
+    "name": "シキリス・ホリス",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "1-4",
+    "damage": "1/1",
+    "cost": "1",
+    "effect": "【常時】この《攻撃》のダメージにより移動する桜花結晶はダストやフレアでなく間合に動かす。\n【再起】あなたがこのターン中に２回以上共鳴している。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_26_innealra_o2_s_3_s10_2.png": {
+    "name": "シキリス・ホリス",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "1-3",
+    "damage": "1/1",
+    "cost": "1",
+    "effect": "【常時】この《攻撃》のオーラへのダメージにより移動する桜花結晶はダストでなく間合に動かす。\n【再起】あなたがこのターン中に２回以上共鳴している。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

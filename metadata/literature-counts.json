@@ -1,0 +1,18 @@
+{
+  "intro": 6,
+  "core": 199,
+  "append": 236,
+  "appendix": 52,
+  "RE": {
+    "qs": 490,
+    "as": 490,
+    "labels": 1,
+    "notes": 203
+  },
+  "NA": {
+    "qs": 835,
+    "as": 905,
+    "labels": 0,
+    "notes": 68
+  }
+}

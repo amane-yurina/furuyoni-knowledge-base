@@ -1,0 +1,139 @@
+{
+  "source": "offline/blog.sekiseiro.com/posts/2026110601.html",
+  "changes": [
+    {
+      "type": "revision",
+      "id": "RE-01-yurina-A2-N-2",
+      "previous_id": "RE-01-yurina-A2-N-3",
+      "from": "r001",
+      "to": "r002"
+    },
+    {
+      "type": "revision",
+      "id": "RE-03-himika-O-N-3",
+      "previous_id": "RE-03-himika-O-N-3",
+      "from": "r001",
+      "to": "r002"
+    },
+    {
+      "type": "revision",
+      "id": "RE-05-oboro-O-N-7",
+      "previous_id": "RE-05-oboro-O-N-7",
+      "from": "r001",
+      "to": "r002"
+    },
+    {
+      "type": "revision",
+      "id": "RE-06-yukihi-A1-N-4",
+      "previous_id": "RE-06-yukihi-A1-N-4",
+      "from": "r001",
+      "to": "r002"
+    },
+    {
+      "type": "revision",
+      "id": "RE-08-hagane-O-N-3",
+      "previous_id": "RE-08-hagane-O-N-3",
+      "from": "r001",
+      "to": "r002"
+    },
+    {
+      "type": "revision",
+      "id": "RE-08-hagane-O-N-6",
+      "previous_id": "RE-08-hagane-O-N-6",
+      "from": "r001",
+      "to": "r002"
+    },
+    {
+      "type": "revision",
+      "id": "RE-09-chikage-O-S-2",
+      "previous_id": "RE-09-chikage-O-S-2",
+      "from": "r001",
+      "to": "r002"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-A1-N-2",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-A1-S-1",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-A1-S-1-Ex1",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-A1-S-1-Ex2",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-A1-S-1-Ex3",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-A1-S-1-Ex4",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-N-1",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-N-2",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-N-3",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-N-4",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-N-5",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-N-6",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-N-7",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-S-1",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-S-2",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-S-3",
+      "to": "r001"
+    },
+    {
+      "type": "addition",
+      "id": "RE-13-utsuro-O-S-4",
+      "to": "r001"
+    }
+  ]
+}

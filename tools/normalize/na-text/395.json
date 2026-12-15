@@ -1,0 +1,288 @@
+{
+  "na_16_yatsuha_a1_n_1_ex1.png": {
+    "name": "星辰の鉤爪",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "2/1",
+    "effect": "【攻撃後】\n相フレア →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-O-N-1"
+  },
+  "na_16_yatsuha_a1_n_2_ex1.png": {
+    "name": "深淵の大口",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "2/1",
+    "effect": "対応不可\n【常時】この《攻撃》は+X/+Xとなる。Xは鏡映数に等しい。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-O-N-2"
+  },
+  "na_16_yatsuha_a1_n_3_ex1.png": {
+    "name": "本当の怪物",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "1-3",
+    "damage": "4/1",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【攻撃後】相手がライフへのダメージを選んだならば、\n相ライフ →1 自ライフ",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-O-N-3"
+  },
+  "na_16_yatsuha_a1_n_4_ex1.png": {
+    "name": "幻影連携",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "以下から１つを選ぶ。\n・このターン中、現在の間合は１増加し、達人の間合は１大きくなる。\n・このターン中、現在の間合は１減少し、達人の間合は１小さくなる。\nその後、攻撃「適正距離3-5、2/1」を行う。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-O-N-4"
+  },
+  "na_16_yatsuha_a1_n_5_ex1.png": {
+    "name": "決意",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n以下のどちらかまたは両方を行う。\n・自オーラ ↔1 自フレア\n・対応した切札でない《攻撃》のオーラへのダメージがX以下ならば、その《攻撃》を打ち消す。Xは鏡映数に１を足した値に等しい。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-O-N-5"
+  },
+  "na_16_yatsuha_a1_n_6_ex1.png": {
+    "name": "盟約",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n以下から１つを選ぶ。\n・相オーラ ↔1 自フレア\n・相フレア ↔1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-O-N-6"
+  },
+  "na_16_yatsuha_a1_n_7_ex1.png": {
+    "name": "徒寄花",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【破棄時】完全態にした枚数に応じて以下を行う。\n３以下…あなたの捨て札または手札にあるヤツハのカード１枚を公開し、完全態にしてもよい。\n４以上…このカードを山札の底に置き、\n相ライフ →2 ゲーム外",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-O-N-7"
+  },
+  "na_16_yatsuha_a1_s_4.png": {
+    "name": "八葉鏡の徒桜",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "0-7",
+    "damage": "1/0",
+    "cost": "2",
+    "effect": "【使用済】あなたが山札を再構成するならば、その直前にあなたの捨て札または手札にあるヤツハのカード１枚を公開し、完全態にしてもよい。\n（例えば手札の「星の爪」を公開したなら追加札の「星辰の鉤爪」と交換され、手札に加わる）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_a1_s_4_s7_2.png": {
+    "name": "八葉鏡の徒桜",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "0-8",
+    "damage": "1/0",
+    "cost": "1",
+    "effect": "終端　対応不可\n【攻撃後/使用済】攻撃後とあなたが山札を再構成する直前に、あなたの捨て札または手札にあるヤツハのカード１枚を公開し、完全態にしてもよい。\n（例えば手札の「星の爪」を公開したなら追加札の「星辰の鉤爪」と交換され、手札に加わる）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_a1_s_4_s8.png": {
+    "name": "八葉鏡の徒桜",
+    "type": "行動",
+    "category": "切札",
+    "cost": "1",
+    "effect": "終端　間合制限（0-7）\n【使用時/使用済】使用時とあなたが山札を再構成する直前に、あなたの捨て札または手札にあるヤツハのカード１枚を公開し、完全態にしてもよい。そうした場合、あなたは畏縮する。\n（「星の爪」なら「星辰の鉤爪」が同じ領域に加わる）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_aa1_n_7.png": {
+    "name": "見知らぬ世界",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "1",
+    "effect": "【常時】このカードがあなたがこのゲームで初めて使用するカードならば、使用するに際し、ゲーム外から桜花結晶を納めてもよい。\n【破棄時】あなたは基本動作《前進》を２回行う。その後、このカードを取り除き、追加札から「色づく世界」を未使用で得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_aa1_n_7_ex1.png": {
+    "name": "色づく世界",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "桜降る代の旅路に任意の始点から出発する。\n【使用済】各ターンの開始フェイズの開始時に所在地の効果を解決し、桜花結晶を次の位置へと時計回りに動かす。始点の効果を２回目に解決するならば、代わりに家路の効果を解決する。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-AA1-N-7"
+  },
+  "na_16_yatsuha_aa1_n_7_ex2.png": {
+    "name": "彼女にとっての桜降る代",
+    "type": "行動",
+    "category": "切札",
+    "cost": "0",
+    "effect": "思い出からカードを１枚選び、それを手札に戻す。\n【使用済】あなたがカードを引くならば、代わりに思い出のカードを選んで手札に戻してもよい。\n【使用済】あなたが山札の再構成によりダメージを受けるならば、代わりに思い出のカードを１枚選んで公開し、それを取り除いてもよい。\n（思い出から戻るカードは公開し完全態とできる）",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-16-yatsuha-AA1-N-7-Ex1"
+  },
+  "na_16_yatsuha_aa1_s_4.png": {
+    "name": "彼女にとっての自我と決意",
+    "type": "行動",
+    "category": "切札",
+    "cost": "4",
+    "effect": "捨て札、伏せ札、手札のいずれかからヤツハのカードを１枚公開し、そのカードを完全態にしてもよい。その後、そのカードを山札の上に置いてもよい。\n【使用済】あなたはある《攻撃》に対応を行う代わりにこのカードを取り除き、手札から他のメガミのカード１枚を捨て札にしてもよい。そうした場合、その《攻撃》を打ち消す。\n（対応不可を持つ《攻撃》にも行える）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_aa1_t_1.png": {
+    "name": "旅路",
+    "type": "補助",
+    "category": "補助",
+    "effect": "あなたは集中力を１得る。\nあなたか相手の付与札を１つ選ぶ。その付与札から桜花結晶を１つダストに送るか、その付与札に桜花結晶をダストから１つ置く。\n捨て札か伏せ札からカードを１枚選ぶ。それを山札の底に置く。\nカードを１枚引く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_aa1_t_2.png": {
+    "name": "桜降る代の旅路",
+    "type": "補助",
+    "category": "補助",
+    "effect": "桜降る代の旅路に出発するならば、旅路の面を表として、任意の辺を下に向けて用意する。これにより下に向けた箇所が始点となる。その後、ダストから桜花結晶１つを始点に置く。\n家路\n手札からカードを１枚まで選ぶ。選ばれたカード以外のあなたの通常札全てを思い出に仕舞い、この上の桜花結晶をダストに送り、追加札から「彼女にとっての桜降る代」を未使用で得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_1.png": {
+    "name": "星の爪",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "3/2",
+    "effect": "【攻撃後】\n自オーラ →1 相フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_1_s5.png": {
+    "name": "星の爪",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "3/2",
+    "effect": "対応不可（通常札）\n【攻撃後】\n自オーラ →1 相フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_2.png": {
+    "name": "昏い咢",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4",
+    "damage": "3/1",
+    "effect": "不可避\n【常時】この《攻撃》は+0/+Xとなる。Xは鏡映数に等しい。\n【攻撃後】あなたは畏縮する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_2_s5.png": {
+    "name": "昏い咢",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4",
+    "damage": "3/1",
+    "effect": "対応不可（通常札）\n【常時】この《攻撃》は+0/+Xとなる。Xは鏡映数に等しい。\n【攻撃後】あなたは畏縮する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_3.png": {
+    "name": "鏡の悪魔",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "5/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【攻撃後】\n自ライフ →1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_4.png": {
+    "name": "幻影歩法",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "あなたは集中力を１得る。\n以下から１つを選ぶ。\n・このターン中、現在の間合は１増加し、達人の間合は１大きくなる。\n・このターン中、現在の間合は１減少し、達人の間合は１小さくなる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_5.png": {
+    "name": "意志",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n以下のどちらかまたは両方を行う。\n・自オーラ ↔1 自フレア\n・相オーラ ↔1 相フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_6.png": {
+    "name": "契約",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n相フレア →1 自オーラ\n次の終了フェイズに相手のフレアがあなたのフレア以下ならば、\n自オーラ →1 相フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_n_7.png": {
+    "name": "寄花",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "隙\n【常時】このカードの納は鏡映数だけ小さくなる。\n【破棄時】攻撃「適正距離1-4、0/0、【攻撃後】相オーラ →2 自オーラ」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_s_1.png": {
+    "name": "双葉鏡の祟り神",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "4",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\nあなたのライフが相手のライフよりも小さいならば、対応した《攻撃》の複製である《攻撃》を行う。その《攻撃》は対応した《攻撃》に対応しているものとして扱う。（複製とは適正距離、ダメージ、【攻撃後】効果、超克の有無、使用メガミが同一の攻撃である。適正距離やダメージは全ての効果を適用した後のものを用いる）\n対応した切札でない《攻撃》を打ち消す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_s_2.png": {
+    "name": "四葉鏡のわらべ唄",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "付与札を１つ選び、その上から桜花結晶全てをダストに送る。\nその《付与》カードが捨て札または使用済で切札にあるならば、そのカードを消費を支払わずに使用してもよい。そうした場合、そのカードが《全力》ならばこのカードは終端を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_s_2_s6_2.png": {
+    "name": "四葉鏡のわらべ唄",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "切札でない付与札を１つ選び、その上から桜花結晶全てをダストに送る。\nその《付与》カードがいずれかの捨て札にあるならば、そのカードを使用してもよい。そうした場合、そのカードが《全力》ならばこのカードは終端を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_s_3.png": {
+    "name": "六葉鏡の星の海",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-7",
+    "damage": "3/1",
+    "cost": "5",
+    "effect": "超克　対応不可（通常札）\n【常時】この《攻撃》は+X/+Xとなる。Xは鏡映数に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_16_yatsuha_o_s_4.png": {
+    "name": "八葉鏡の向こう側",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "5",
+    "cost": "2",
+    "effect": "終端\n【展開中】あなたのカードの矢印（→）は両矢印（↔）になる。\n【破棄時】このカードを取り除く。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

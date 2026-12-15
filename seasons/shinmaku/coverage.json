@@ -1,0 +1,448 @@
+[
+  {
+    "season": "2",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2018/08/17",
+        "text": "シーズン２に伴う改訂",
+        "season": "2"
+      }
+    ],
+    "filename_only": [
+      "NA-01-yurina-O-N-4@r002",
+      "NA-01-yurina-O-N-5@r002",
+      "NA-01-yurina-O-S-3@r002",
+      "NA-02-saine-O-S-1@r002",
+      "NA-02-saine-O-S-2@r002",
+      "NA-02-saine-O-S-3@r002",
+      "NA-02-saine-O-S-4@r002",
+      "NA-04-tokoyo-O-N-1@r002",
+      "NA-04-tokoyo-O-N-7@r002",
+      "NA-04-tokoyo-O-S-3@r002",
+      "NA-05-oboro-O-N-2@r002",
+      "NA-07-shinra-O-S-2@r002",
+      "NA-08-hagane-O-N-1@r002",
+      "NA-10-kururu-O-S-2@r002",
+      "NA-11-thallya-O-TF-1@r002",
+      "NA-12-raira-O-N-1@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "3",
+    "history": [],
+    "filename_only": [
+      "NA-02-saine-O-N-3@r002",
+      "NA-02-saine-O-N-6@r002",
+      "NA-04-tokoyo-A1-N-5@r001",
+      "NA-04-tokoyo-A1-S-2@r002",
+      "NA-05-oboro-O-N-4@r002",
+      "NA-05-oboro-O-S-2@r002",
+      "NA-05-oboro-O-S-4@r002",
+      "NA-07-shinra-O-N-6@r002",
+      "NA-11-thallya-O-S-3@r002",
+      "NA-11-thallya-O-S-4@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "4",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2019/06/07",
+        "text": "シーズン４に伴う改訂",
+        "season": "4"
+      }
+    ],
+    "filename_only": [
+      "NA-03-himika-O-N-2@r002",
+      "NA-12-raira-O-S-3@r002",
+      "NA-13-utsuro-A1-S-1@r002",
+      "NA-14-honoka-O-N-6@r002",
+      "NA-14-honoka-O-S-3@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "5",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2019/12/06",
+        "text": "シーズン５に伴う改訂",
+        "season": "5"
+      }
+    ],
+    "filename_only": [
+      "NA-00-hajimari-B-N-9@r002",
+      "NA-00-hajimari-B-S-4@r002",
+      "NA-01-yurina-A1-S-2@r002",
+      "NA-01-yurina-O-N-5@r003",
+      "NA-01-yurina-O-S-2@r002",
+      "NA-02-saine-O-N-5@r002",
+      "NA-03-himika-O-N-6@r002",
+      "NA-05-oboro-A1-N-3@r002",
+      "NA-05-oboro-A1-S-4-Ex1@r002",
+      "NA-08-hagane-O-S-1@r002",
+      "NA-09-chikage-O-N-3@r002",
+      "NA-10-kururu-O-S-3@r002",
+      "NA-12-raira-O-S-4@r002",
+      "NA-13-utsuro-O-S-4@r002",
+      "NA-14-honoka-O-N-2@r002",
+      "NA-14-honoka-O-S-1-Ex1@r002",
+      "NA-16-yatsuha-O-N-1@r002",
+      "NA-16-yatsuha-O-N-2@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "6",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2020/09/23",
+        "text": "シーズン６に伴う改訂と賞品の取り扱いに関する明文化",
+        "season": "6"
+      }
+    ],
+    "filename_only": [
+      "NA-07-shinra-O-S-1@r002",
+      "NA-11-thallya-A1-TF-3@r002",
+      "NA-12-raira-A1-N-2@r002",
+      "NA-12-raira-A1-ST@r002",
+      "NA-15-korunu-O-N-7@r002",
+      "NA-15-korunu-O-S-4@r002",
+      "NA-18-mizuki-O-N-2@r002",
+      "NA-18-mizuki-O-N-6@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "6-2",
+    "history": [
+      {
+        "source": "commons.txt",
+        "date": "2021/04/22",
+        "text": "シーズン6-2、風花青天に伴う内容の追加、ちびキャラ（ハツミ、ミズキ）追加",
+        "season": "6-2"
+      },
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2021/05/04",
+        "text": "シーズン６－２ならびに巫鏡杯に向けた改定",
+        "season": "6-2"
+      }
+    ],
+    "filename_only": [
+      "NA-02-saine-A1-S-2@r003",
+      "NA-02-saine-A2-S-3@r002",
+      "NA-02-saine-O-N-1@r002",
+      "NA-02-saine-O-N-3@r003",
+      "NA-02-saine-O-N-4@r002",
+      "NA-02-saine-O-S-3@r003",
+      "NA-03-himika-A1-S-2@r002",
+      "NA-04-tokoyo-O-N-7@r003",
+      "NA-08-hagane-O-N-4@r002",
+      "NA-09-chikage-A1-S-4@r002",
+      "NA-14-honoka-A1-S-1-Ex3@r002",
+      "NA-16-yatsuha-O-S-2@r002",
+      "NA-18-mizuki-O-T-3@r002",
+      "NA-20-kanawe-O-N-5@r002",
+      "NA-20-kanawe-O-S-1@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "7",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2021/12/02",
+        "text": "シーズン７に伴う改訂",
+        "season": "7"
+      },
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2022/01/18",
+        "text": "シーズン７大型イベントに向けた改定",
+        "season": "7"
+      }
+    ],
+    "filename_only": [
+      "NA-14-honoka-A1-S-1@r002",
+      "NA-20-kanawe-O-N-7@r002",
+      "NA-20-kanawe-O-S-2@r002",
+      "NA-20-kanawe-O-S-3@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "7-2",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2022/05/06",
+        "text": "シーズン７－２に伴う改訂",
+        "season": "7-2"
+      }
+    ],
+    "filename_only": [
+      "NA-02-saine-A2-N-7@r002",
+      "NA-08-hagane-O-N-7@r002",
+      "NA-10-kururu-O-N-5@r002",
+      "NA-13-utsuro-O-N-1@r002",
+      "NA-14-honoka-O-N-1-Ex2@r002",
+      "NA-14-honoka-O-N-1@r002",
+      "NA-15-korunu-O-N-5@r002",
+      "NA-16-yatsuha-A1-S-4@r002",
+      "NA-17-hatsumi-O-N-5@r002",
+      "NA-18-mizuki-O-S-3@r002",
+      "NA-20-kanawe-O-N-2@r002",
+      "NA-21-kamuwi-O-N-4@r002",
+      "NA-21-kamuwi-O-S-1@r002",
+      "NA-21-kamuwi-O-S-2@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "8",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2022/11/11",
+        "text": "シーズン８に伴う改定",
+        "season": "8"
+      }
+    ],
+    "filename_only": [
+      "NA-06-yukihi-O-S-1@r002",
+      "NA-08-hagane-O-N-6@r002",
+      "NA-16-yatsuha-A1-S-4@r003",
+      "NA-17-hatsumi-O-N-7@r002",
+      "NA-19-megumi-O-S-2@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "8-2",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2023/07/14",
+        "text": "シーズン８－２に伴う改定",
+        "season": "8-2"
+      },
+      {
+        "source": "commons.txt",
+        "date": "2023/07/21",
+        "text": "シーズン8-2に伴う内容の追加、偽証カード裏面の追加",
+        "season": "8-2"
+      }
+    ],
+    "filename_only": [
+      "NA-02-saine-A2-N-2@r002",
+      "NA-05-oboro-O-S-3@r002",
+      "NA-06-yukihi-O-N-2@r002",
+      "NA-07-shinra-A1-N-7@r002",
+      "NA-09-chikage-O-N-4@r002",
+      "NA-10-kururu-A1-S-3@r002",
+      "NA-11-thallya-O-N-4@r002",
+      "NA-12-raira-O-N-2@r002",
+      "NA-13-utsuro-A1-S-1@r003",
+      "NA-20-kanawe-O-S-1@r003",
+      "NA-21-kamuwi-O-N-2@r002",
+      "NA-21-kamuwi-O-S-4@r002",
+      "NA-22-renri-O-N-6@r002",
+      "NA-23-akina-O-N-7@r002",
+      "NA-23-akina-O-S-4@r002",
+      "NA-24-shisui-O-N-7@r002",
+      "NA-24-shisui-O-S-1@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "9",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2023/12/22",
+        "text": "シーズン９に伴う改定",
+        "season": "9"
+      }
+    ],
+    "filename_only": [
+      "NA-06-yukihi-O-S-1@r003",
+      "NA-07-shinra-A1-N-7@r003",
+      "NA-23-akina-O-N-7@r003",
+      "NA-23-akina-O-S-4@r003",
+      "NA-24-shisui-O-N-6@r002",
+      "NA-24-shisui-O-S-2@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "9-2",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2024/06/29",
+        "text": "シーズン９－２に伴う改定",
+        "season": "9-2"
+      },
+      {
+        "source": "commons.txt",
+        "date": "2024/07/07",
+        "text": "シーズン9-2に伴う内容の追加、はじまりの決闘最新版カード画像が抜けていたので追加",
+        "season": "9-2"
+      },
+      {
+        "source": "commons.txt",
+        "date": "2025/06/06",
+        "text": "シーズン9-2ハガネタロット、はじまりの決闘メガミの欠片、メガミからの言葉カードの追加",
+        "season": "9-2"
+      }
+    ],
+    "filename_only": [],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "9-5",
+    "history": [],
+    "filename_only": [
+      "NA-01-yurina-O-N-5@r004",
+      "NA-06-yukihi-O-N-5@r002",
+      "NA-08-hagane-O-S-4@r002",
+      "NA-11-thallya-O-N-2@r002",
+      "NA-11-thallya-O-S-3@r003",
+      "NA-12-raira-O-N-6@r002",
+      "NA-14-honoka-O-N-1-Ex2@r003",
+      "NA-22-renri-A1-N-6@r002",
+      "NA-23-akina-O-N-2@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "10",
+    "history": [
+      {
+        "source": "NA-tournament-1@r001",
+        "date": "2025/03/31",
+        "text": "シーズン１０、起源戦更新に伴う改定",
+        "season": "10"
+      }
+    ],
+    "filename_only": [
+      "NA-07-shinra-O-N-2@r002",
+      "NA-08-hagane-O-S-4@r003",
+      "NA-12-raira-O-N-6@r003",
+      "NA-23-akina-O-N-2@r003",
+      "NA-23-akina-O-N-5@r002",
+      "NA-23-akina-O-N-6@r002",
+      "NA-24-shisui-O-N-4@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  },
+  {
+    "season": "10-2",
+    "history": [
+      {
+        "source": "commons.txt",
+        "date": "2026/02/17",
+        "text": "シーズン10-2に伴う内容の追加",
+        "season": "10-2"
+      }
+    ],
+    "filename_only": [
+      "NA-03-himika-O-N-6@r003",
+      "NA-17-hatsumi-O-S-1@r002",
+      "NA-18-mizuki-O-S-3@r003",
+      "NA-20-kanawe-O-N-2@r003",
+      "NA-21-kamuwi-O-S-1@r003",
+      "NA-22-renri-O-N-6@r003",
+      "NA-23-akina-O-N-2@r004",
+      "NA-26-innealra-O2-S-3@r002",
+      "NA-26-O3-F-1@r002",
+      "NA-26-innealra-O3-N-6@r002",
+      "NA-26-innealra-O3-S-3@r002",
+      "NA-26-innealra-O-N-1@r002"
+    ],
+    "effective_from": null,
+    "effective_until": null,
+    "cards": null,
+    "rules": null,
+    "rulings": null,
+    "restrictions": null
+  }
+]

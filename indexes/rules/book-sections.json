@@ -1,0 +1,806 @@
+{
+  "RE-BOOK-page-01@r001": {
+    "page": 1,
+    "printed_page": null,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-01.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-01.jpg",
+    "headings": []
+  },
+  "RE-BOOK-page-02@r001": {
+    "page": 2,
+    "printed_page": 1,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-02.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-02.jpg",
+    "headings": [
+      "§1　物語と概要",
+      "ゲームの概要",
+      "双掌繚乱",
+      "眼前構築",
+      "桜花決闘",
+      "初めて遊ぶ場合"
+    ]
+  },
+  "RE-BOOK-page-03@r001": {
+    "page": 3,
+    "printed_page": 2,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-03.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-03.jpg",
+    "headings": [
+      "§2 「はじまりの決闘」ゲームガイド",
+      "桜降る代へようこそ",
+      "桜降る代と桜花決闘"
+    ]
+  },
+  "RE-BOOK-page-04@r001": {
+    "page": 4,
+    "printed_page": 3,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-04.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-04.jpg",
+    "headings": [
+      "ウツロの欠片とホノカの欠片",
+      "ゲームのルールについて"
+    ]
+  },
+  "RE-BOOK-page-05@r001": {
+    "page": 5,
+    "printed_page": 4,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-05.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-05.jpg",
+    "headings": [
+      "第１のゲーム",
+      "メガミ　ウツロの欠片",
+      "メガミ　ホノカの欠片"
+    ]
+  },
+  "RE-BOOK-page-06@r001": {
+    "page": 6,
+    "printed_page": 5,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-06.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-06.jpg",
+    "headings": [
+      "第１のゲーム 準備完了図",
+      "第２のゲーム"
+    ]
+  },
+  "RE-BOOK-page-07@r001": {
+    "page": 7,
+    "printed_page": 6,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-07.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-07.jpg",
+    "headings": [
+      "第３のゲーム",
+      "ウツロの欠片が持つ新しいカード",
+      "ホノカの欠片が持つ新しいカード",
+      "「はじまりの決闘」を終えて"
+    ]
+  },
+  "RE-BOOK-page-08@r001": {
+    "page": 8,
+    "printed_page": 7,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-08.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-08.jpg",
+    "headings": [
+      "§3　内容物紹介",
+      "はじまりの決闘 カードセット（28枚）",
+      "メガミタロット（14枚）",
+      "集中力カード（2枚）",
+      "カード（82枚）"
+    ]
+  },
+  "RE-BOOK-page-09@r001": {
+    "page": 9,
+    "printed_page": 8,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-09.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-09.jpg",
+    "headings": [
+      "カードの見方"
+    ]
+  },
+  "RE-BOOK-page-10@r001": {
+    "page": 10,
+    "printed_page": 9,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-10.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-10.jpg",
+    "headings": [
+      "ボード（2枚）",
+      "①ライフ",
+      "②間合",
+      "③オーラ",
+      "④フレア",
+      "⑤ダスト",
+      "桜花結晶（40個）"
+    ]
+  },
+  "RE-BOOK-page-11@r001": {
+    "page": 11,
+    "printed_page": 10,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-11.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-11.jpg",
+    "headings": [
+      "畏縮トークン（2枚）",
+      "ボードクローザー（2枚）",
+      "カードフォルダ（5個）",
+      "ルールブック（1冊）",
+      "達人セットの内容物"
+    ]
+  },
+  "RE-BOOK-page-12@r001": {
+    "page": 12,
+    "printed_page": 11,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-12.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-12.jpg",
+    "headings": [
+      "§4　ゲームの準備と眼前構築",
+      "本作に慣れていない方が参加する場合",
+      "盤面の準備",
+      "双掌繚乱",
+      "眼前構築",
+      "決闘の準備"
+    ]
+  },
+  "RE-BOOK-page-13@r001": {
+    "page": 13,
+    "printed_page": 12,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-13.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-13.jpg",
+    "headings": [
+      "準備完了時の図"
+    ]
+  },
+  "RE-BOOK-page-14@r001": {
+    "page": 14,
+    "printed_page": 13,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-14.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-14.jpg",
+    "headings": [
+      "§5　桜花決闘の進め方",
+      "開始フェイズ",
+      "集中力の獲得",
+      "付与札から桜花結晶を取り除く",
+      "山札の再構成（任意）",
+      "カードを引く",
+      "メインフェイズ",
+      "標準行動",
+      "全力行動",
+      "終了フェイズ"
+    ]
+  },
+  "RE-BOOK-page-15@r001": {
+    "page": 15,
+    "printed_page": 14,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-15.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-15.jpg",
+    "headings": [
+      "開始フェイズのスキップ",
+      "付与札の破棄",
+      "焦燥",
+      "カードの使い方"
+    ]
+  },
+  "RE-BOOK-page-16@r001": {
+    "page": 16,
+    "printed_page": 15,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-16.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-16.jpg",
+    "headings": [
+      "基本動作と達人の間合"
+    ]
+  },
+  "RE-BOOK-page-17@r001": {
+    "page": 17,
+    "printed_page": 16,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-17.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-17.jpg",
+    "headings": [
+      "カードの置き方",
+      "①山札",
+      "②捨て札",
+      "③伏せ札",
+      "④付与札",
+      "⑤手札",
+      "⑥切札"
+    ]
+  },
+  "RE-BOOK-page-18@r001": {
+    "page": 18,
+    "printed_page": 17,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-18.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-18.jpg",
+    "headings": [
+      "攻撃カードの解決",
+      "カードの効果による攻撃"
+    ]
+  },
+  "RE-BOOK-page-19@r001": {
+    "page": 19,
+    "printed_page": 18,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-19.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-19.jpg",
+    "headings": [
+      "ダメージの選択",
+      "ダメージの解決",
+      "攻撃の例"
+    ]
+  },
+  "RE-BOOK-page-20@r001": {
+    "page": 20,
+    "printed_page": 19,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-20.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-20.jpg",
+    "headings": [
+      "行動カードの解決",
+      "付与カードの解決",
+      "付与の例",
+      "§6　キーワード効果と基本原則",
+      "畏縮",
+      "打ち消す",
+      "取り除く"
+    ]
+  },
+  "RE-BOOK-page-21@r001": {
+    "page": 21,
+    "printed_page": 20,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-21.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-21.jpg",
+    "headings": [
+      "+X/+Y",
+      "距離拡大／距離縮小（近／遠 X）",
+      "対応不可",
+      "隙",
+      "再起／即再起",
+      "超克",
+      "不可避",
+      "終端",
+      "全力化",
+      "X増減させる",
+      "基本原則"
+    ]
+  },
+  "RE-BOOK-page-22@r001": {
+    "page": 22,
+    "printed_page": 21,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-22.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-22.jpg",
+    "headings": [
+      "§7　サンプルデッキ",
+      "メガミ　ユリナ／サイネ",
+      "メガミ　ユリナ／ヒミカ",
+      "メガミ　ユリナ／トコヨ",
+      "メガミ　ユリナ／オボロ",
+      "メガミ　サイネ／ヒミカ",
+      "メガミ　サイネ／トコヨ"
+    ]
+  },
+  "RE-BOOK-page-23@r001": {
+    "page": 23,
+    "printed_page": 22,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-23.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-23.jpg",
+    "headings": [
+      "メガミ　サイネ／オボロ",
+      "メガミ　ヒミカ／トコヨ",
+      "メガミ　ヒミカ／オボロ",
+      "メガミ　トコヨ／オボロ",
+      "§8　メガミごとのルール",
+      "アナザー版のメガミ",
+      "『第一章』ユリナ",
+      "『調停者』ユリナ"
+    ]
+  },
+  "RE-BOOK-page-24@r001": {
+    "page": 24,
+    "printed_page": 23,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-24.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-24.jpg",
+    "headings": [
+      "『第二章』サイネ",
+      "『徒神』サイネ",
+      "『原初』ヒミカ",
+      "『旅芸人』トコヨ",
+      "『徒神』トコヨ",
+      "『第三章』オボロ",
+      "『消失』オボロ",
+      "『社交界』ユキヒ",
+      "『教主』シンラ",
+      "『鍛冶師』ハガネ",
+      "『第四章』チカゲ",
+      "『探索者』クルル",
+      "『徒神』クルル",
+      "『帰還』サリヤ",
+      "『祈祷師』ライラ",
+      "『徒神』コルヌ",
+      "『仮想樹』メグミ"
+    ]
+  },
+  "RE-BOOK-page-25@r001": {
+    "page": 25,
+    "printed_page": 24,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-25.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-25.jpg",
+    "headings": [
+      "オボロ",
+      "設置",
+      "『消失』オボロの追加ルール",
+      "パーツを組み立てる／解体する",
+      "デジ設置",
+      "ユキヒ"
+    ]
+  },
+  "RE-BOOK-page-26@r001": {
+    "page": 26,
+    "printed_page": 25,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-26.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-26.jpg",
+    "headings": [
+      "シンラ",
+      "ハガネ",
+      "遠心",
+      "『鍛冶師』ハガネの追加ルール"
+    ]
+  },
+  "RE-BOOK-page-27@r001": {
+    "page": 27,
+    "printed_page": 26,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-27.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-27.jpg",
+    "headings": [
+      "チカゲ",
+      "クルル",
+      "『探索者』クルルの追加ルール",
+      "世紀の大発見"
+    ]
+  },
+  "RE-BOOK-page-28@r001": {
+    "page": 28,
+    "printed_page": 27,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-28.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-28.jpg",
+    "headings": [
+      "サリヤ",
+      "燃焼済にする／回復する",
+      "燃焼",
+      "騎動を行う",
+      "TransForm する",
+      "『帰還』サリヤの追加ルール"
+    ]
+  },
+  "RE-BOOK-page-29@r001": {
+    "page": 29,
+    "printed_page": 28,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-29.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-29.jpg",
+    "headings": [
+      "ライラ",
+      "『祈祷師』ライラの追加ルール",
+      "嵐の力",
+      "コルヌ"
+    ]
+  },
+  "RE-BOOK-page-30@r001": {
+    "page": 30,
+    "printed_page": 29,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-30.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-30.jpg",
+    "headings": [
+      "メグミ",
+      "生育 X",
+      "『仮想樹』メグミの追加ルール",
+      "仮想樹と桜降る代を接ぐ"
+    ]
+  },
+  "RE-BOOK-page-31@r001": {
+    "page": 31,
+    "printed_page": 30,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-31.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-31.jpg",
+    "headings": [
+      "§9　さらなるご案内",
+      "カードリストのご案内",
+      "ルールで分からないところがあったら",
+      "再演シリーズの予定"
+    ]
+  },
+  "RE-BOOK-page-32@r001": {
+    "page": 32,
+    "printed_page": null,
+    "edition": "saien",
+    "path": "data/rules/basic/saien-rulebook/revisions/r001/page-32.md",
+    "image": "data/rules/basic/saien-rulebook/revisions/r001/page-32.jpg",
+    "headings": []
+  },
+  "NA-BOOK-page-01@r001": {
+    "page": 1,
+    "printed_page": null,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-01.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-01.jpg",
+    "headings": []
+  },
+  "NA-BOOK-page-02@r001": {
+    "page": 2,
+    "printed_page": 1,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-02.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-02.jpg",
+    "headings": [
+      "§1　物語と概要",
+      "ゲームの概要",
+      "双掌繚乱",
+      "眼前構築",
+      "桜花決闘",
+      "初めて遊ぶ場合"
+    ]
+  },
+  "NA-BOOK-page-03@r001": {
+    "page": 3,
+    "printed_page": 2,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-03.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-03.jpg",
+    "headings": [
+      "§2 「はじまりの決闘」ゲームガイド",
+      "桜降る代へようこそ",
+      "桜降る代と桜花決闘"
+    ]
+  },
+  "NA-BOOK-page-04@r001": {
+    "page": 4,
+    "printed_page": 3,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-04.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-04.jpg",
+    "headings": [
+      "ウツロの欠片とホノカの欠片",
+      "ゲームのルールについて"
+    ]
+  },
+  "NA-BOOK-page-05@r001": {
+    "page": 5,
+    "printed_page": 4,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-05.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-05.jpg",
+    "headings": [
+      "第１のゲーム",
+      "メガミ　ウツロの欠片",
+      "メガミ　ホノカの欠片"
+    ]
+  },
+  "NA-BOOK-page-06@r001": {
+    "page": 6,
+    "printed_page": 5,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-06.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-06.jpg",
+    "headings": [
+      "第１のゲーム 準備完了図",
+      "第２のゲーム"
+    ]
+  },
+  "NA-BOOK-page-07@r001": {
+    "page": 7,
+    "printed_page": 6,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-07.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-07.jpg",
+    "headings": [
+      "第３のゲーム",
+      "ウツロの欠片が持つ新しいカード",
+      "ホノカの欠片が持つ新しいカード",
+      "「はじまりの決闘」を終えて"
+    ]
+  },
+  "NA-BOOK-page-08@r001": {
+    "page": 8,
+    "printed_page": 7,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-08.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-08.jpg",
+    "headings": [
+      "§3　内容物紹介",
+      "はじまりの決闘 カードセット（28枚）",
+      "メガミタロット（4枚）",
+      "集中力カード（2枚）",
+      "カード（44枚）"
+    ]
+  },
+  "NA-BOOK-page-09@r001": {
+    "page": 9,
+    "printed_page": 8,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-09.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-09.jpg",
+    "headings": [
+      "カードの見方"
+    ]
+  },
+  "NA-BOOK-page-10@r001": {
+    "page": 10,
+    "printed_page": 9,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-10.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-10.jpg",
+    "headings": [
+      "ボード（2枚）",
+      "①ライフ",
+      "②間合",
+      "③オーラ",
+      "④フレア",
+      "⑤ダスト",
+      "桜花結晶（40個）"
+    ]
+  },
+  "NA-BOOK-page-11@r001": {
+    "page": 11,
+    "printed_page": 10,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-11.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-11.jpg",
+    "headings": [
+      "畏縮トークン（2枚）",
+      "ボードクローザー（2枚）",
+      "間合トークン（2枚）",
+      "マシンボード（1枚）",
+      "計略ボード（1枚） 計略トークン（2種各2枚）",
+      "風雷ボード（1枚） 風雷トークン（2種各2枚）",
+      "カードリスト（1枚）",
+      "ルールブック（1冊）"
+    ]
+  },
+  "NA-BOOK-page-12@r001": {
+    "page": 12,
+    "printed_page": 11,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-12.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-12.jpg",
+    "headings": [
+      "§4　ゲームの準備と眼前構築",
+      "本作に慣れていない方が参加する場合",
+      "盤面の準備",
+      "双掌繚乱",
+      "眼前構築",
+      "決闘の準備"
+    ]
+  },
+  "NA-BOOK-page-13@r001": {
+    "page": 13,
+    "printed_page": 12,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-13.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-13.jpg",
+    "headings": [
+      "準備完了時の図"
+    ]
+  },
+  "NA-BOOK-page-14@r001": {
+    "page": 14,
+    "printed_page": 13,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-14.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-14.jpg",
+    "headings": [
+      "§5　桜花決闘の進め方",
+      "開始フェイズ",
+      "集中力の獲得",
+      "付与札から桜花結晶を取り除く",
+      "山札の再構成（任意）",
+      "カードを引く",
+      "メインフェイズ",
+      "標準行動",
+      "全力行動",
+      "終了フェイズ"
+    ]
+  },
+  "NA-BOOK-page-15@r001": {
+    "page": 15,
+    "printed_page": 14,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-15.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-15.jpg",
+    "headings": [
+      "開始フェイズのスキップ",
+      "付与札の破棄",
+      "焦燥",
+      "カードの使い方"
+    ]
+  },
+  "NA-BOOK-page-16@r001": {
+    "page": 16,
+    "printed_page": 15,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-16.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-16.jpg",
+    "headings": [
+      "基本動作と達人の間合"
+    ]
+  },
+  "NA-BOOK-page-17@r001": {
+    "page": 17,
+    "printed_page": 16,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-17.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-17.jpg",
+    "headings": [
+      "カードの置き方",
+      "①山札",
+      "②捨て札",
+      "③伏せ札",
+      "④付与札",
+      "⑤手札",
+      "⑥切札"
+    ]
+  },
+  "NA-BOOK-page-18@r001": {
+    "page": 18,
+    "printed_page": 17,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-18.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-18.jpg",
+    "headings": [
+      "攻撃カードの解決",
+      "カードの効果による攻撃"
+    ]
+  },
+  "NA-BOOK-page-19@r001": {
+    "page": 19,
+    "printed_page": 18,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-19.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-19.jpg",
+    "headings": [
+      "ダメージの選択",
+      "ダメージの解決",
+      "攻撃の例"
+    ]
+  },
+  "NA-BOOK-page-20@r001": {
+    "page": 20,
+    "printed_page": 19,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-20.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-20.jpg",
+    "headings": [
+      "行動カードの解決",
+      "付与カードの解決",
+      "付与の例"
+    ]
+  },
+  "NA-BOOK-page-21@r001": {
+    "page": 21,
+    "printed_page": 20,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-21.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-21.jpg",
+    "headings": [
+      "§6　キーワード効果と基本原則",
+      "+X/+Y",
+      "打ち消す",
+      "取り除く",
+      "対応不可",
+      "隙",
+      "再起／即再起",
+      "畏縮",
+      "超克",
+      "終端",
+      "不可避",
+      "基本原則"
+    ]
+  },
+  "NA-BOOK-page-22@r001": {
+    "page": 22,
+    "printed_page": 21,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-22.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-22.jpg",
+    "headings": [
+      "§7　サンプルデッキ",
+      "メガミ　ユリナ／サイネ",
+      "メガミ　ユリナ／ヒミカ",
+      "メガミ　ユリナ／トコヨ",
+      "メガミ　サイネ／ヒミカ",
+      "メガミ　サイネ／トコヨ",
+      "メガミ　ヒミカ／トコヨ"
+    ]
+  },
+  "NA-BOOK-page-23@r001": {
+    "page": 23,
+    "printed_page": 22,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-23.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-23.jpg",
+    "headings": [
+      "§8　達人セットに向けて",
+      "オボロ",
+      "設置",
+      "ユキヒ"
+    ]
+  },
+  "NA-BOOK-page-24@r001": {
+    "page": 24,
+    "printed_page": 23,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-24.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-24.jpg",
+    "headings": [
+      "シンラ",
+      "ハガネ",
+      "遠心",
+      "チカゲ"
+    ]
+  },
+  "NA-BOOK-page-25@r001": {
+    "page": 25,
+    "printed_page": 24,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-25.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-25.jpg",
+    "headings": [
+      "クルル"
+    ]
+  },
+  "NA-BOOK-page-26@r001": {
+    "page": 26,
+    "printed_page": 25,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-26.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-26.jpg",
+    "headings": [
+      "サリヤ",
+      "燃焼済にする／回復する",
+      "燃焼",
+      "騎動を行う",
+      "TransForm する"
+    ]
+  },
+  "NA-BOOK-page-27@r001": {
+    "page": 27,
+    "printed_page": 26,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-27.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-27.jpg",
+    "headings": [
+      "ライラ",
+      "さらなる拡張へ",
+      "ルールに分からないところがあったら"
+    ]
+  },
+  "NA-BOOK-page-28@r001": {
+    "page": 28,
+    "printed_page": null,
+    "edition": "shinmaku",
+    "path": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-28.md",
+    "image": "data/rules/basic/shinmaku-rulebook/revisions/r001/page-28.jpg",
+    "headings": []
+  }
+}

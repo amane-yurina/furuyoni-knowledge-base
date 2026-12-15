@@ -1,0 +1,178 @@
+{
+  "na_06_yukihi_a1_n_2.png": {
+    "name": "ちからぞえ/おどしつけ",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "閉3-5・開1-2",
+    "damage": "閉2/1・開1/2",
+    "effect": "閉　【常時】あなたの付与札に合計４つ以上の桜花結晶があるならば、この《攻撃》は+0/+1となる。\n開　【常時】あなたの付与札に合計４つ以上の桜花結晶があるならば、この《攻撃》は+1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_a1_n_4.png": {
+    "name": "よこいと/たていと",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "閉2-8・開0-4",
+    "damage": "閉1/1・開0/0",
+    "effect": "閉　【攻撃後】このターンにあなたが次に行う他のメガミによる《攻撃》は距離拡大（遠１）と距離拡大（近１）を得る。このカードを山札の底に置く。\n開　【攻撃後】このターン中にあなたが他のカードを使用していないならば、あなたの捨て札にある他のメガミの《全力》でないカード１枚を使用する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_a1_s_2.png": {
+    "name": "ひらりおり",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "1",
+    "cost": "4",
+    "effect": "閉　【展開中】あなたが他のメガミの通常札をあなたの各ターンに初めて使用した時、その解決後にあなたは集中力を１得て、ダストからこのカードの上に桜花結晶を３つ置いてもよい。\n開　【展開中】あなたの開始フェイズの開始時に攻撃「適正距離0-5、2/2」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_1.png": {
+    "name": "しこみばり/ふくみばり",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "閉4-6・開0-2",
+    "damage": "閉3/1・開1/2",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_2.png": {
+    "name": "しこみび/ねこだまし",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "閉5-6・開0-2",
+    "damage": "閉1/1・開1/2",
+    "effect": "閉　【攻撃後】このカードを手札に戻し、傘の開閉を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_2_s8_2.png": {
+    "name": "しこみび/ねこだまし",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "閉4-6・開0-1",
+    "damage": "閉1/1・開1/1",
+    "effect": "閉　【攻撃後】傘の開閉を行ってもよい。\n開　【攻撃後】傘の開閉を行ってもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_3.png": {
+    "name": "ふりはらい/たぐりよせ",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "閉2-5・開0-2",
+    "damage": "閉1/1・開1/1",
+    "effect": "閉　【攻撃後】間合 ↔1 ダスト\n開　【攻撃後】間合 →2 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_4.png": {
+    "name": "ふりまわし/つきさし",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "閉4-6・開0-2",
+    "damage": "閉5/-・開-/2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_5.png": {
+    "name": "かさまわし",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "（このカードは使用しても効果はない）\n【常時】あなたが傘の開閉を行った時、このカードを手札から公開してもよい。そうした場合、\nダスト →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_5_s9_5.png": {
+    "name": "かさまわし",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "傘の開閉を行う。その後、\nダスト →1 自オーラ\n【常時】あなたが傘の開閉を行った時、このカードを手札から公開してもよい。そうした場合、ダスト →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_6.png": {
+    "name": "ひきあし/もぐりこみ",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n閉　ダスト →1 間合\n開　間合 →1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_n_7.png": {
+    "name": "えんむすび",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "【展開時】間合 →1 ダスト\n【破棄時】ダスト →1 間合\n【常時】あなたの傘が開いているならば、このカードの矢印（→）は逆になる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_s_1.png": {
+    "name": "はらりゆき",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "閉3-5・開0-1",
+    "damage": "閉3/1・開0/0",
+    "cost": "2",
+    "effect": "【即再起】あなたが傘の開閉を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_s_1_s8.png": {
+    "name": "はらりゆき",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "閉3-6・開0-2",
+    "damage": "閉3/1・開0/0",
+    "cost": "2",
+    "effect": "閉　【攻撃後】あなたは集中力を１得る。\n【即再起】あなたが傘の開閉を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_s_1_s9.png": {
+    "name": "はらりゆき",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "閉4-5・開0-2",
+    "damage": "閉3/1・開0/0",
+    "cost": "2",
+    "effect": "閉　【攻撃後】あなたは集中力を１得る。\n【即再起】あなたが傘の開閉を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_s_2.png": {
+    "name": "ゆらりび",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "閉4-6・開0",
+    "damage": "閉0/0・開4/5",
+    "cost": "5",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_s_3.png": {
+    "name": "どろりうら",
+    "type": "付与/全力",
+    "category": "切札",
+    "capacity": "7",
+    "cost": "3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】あなたのユキヒの《攻撃》は傘を開いた状態と傘を閉じた状態両方の適正距離を持つ。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_06_yukihi_o_s_4.png": {
+    "name": "くるりみ",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n傘の開閉を行う。\nダスト →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

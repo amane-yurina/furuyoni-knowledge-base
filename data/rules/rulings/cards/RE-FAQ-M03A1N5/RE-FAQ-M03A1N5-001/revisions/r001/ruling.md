@@ -1,0 +1,24 @@
+---
+revision: "r001"
+verification: "extracted"
+edition: "saien"
+source: "furuyoni.sekiseiro.com/re/rules/faq.html"
+anchor: "m03a1n5"
+category: "cards"
+order: 72
+id: "RE-FAQ-M03A1N5-001"
+document_type: "ruling"
+subject: "「殺意」"
+position: 125
+answers: 1
+---
+
+# 「殺意」
+
+## Q
+
+Q：毒が手札にある場合、効果はありますか？
+
+## A
+
+A：手札にカードがあるため、使用しても特に効果はありません。

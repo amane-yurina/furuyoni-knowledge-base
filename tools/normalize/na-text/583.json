@@ -1,0 +1,108 @@
+{
+  "na_25_misora_o_n_1.png": {
+    "name": "弓流し",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-7",
+    "damage": "2/1",
+    "effect": "【常時】照準が合っているならば、この《攻撃》のオーラへのダメージは「-」になる。\n【攻撃後】現在の間合と照準が等しいならば、\nダスト →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_n_2.png": {
+    "name": "狙い蹴り",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-4",
+    "damage": "2/1",
+    "effect": "【攻撃後】あなたの照準を１増加させるか、１減少させてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_n_3.png": {
+    "name": "風孔",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-5",
+    "damage": "1/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】現在の間合と照準を比べて以下のいずれかを行う。\n・現在の間合＞照準…間合 →1 ダスト\n・現在の間合＝照準…ダスト →1 自オーラ\n・現在の間合＜照準…ダスト →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_n_4.png": {
+    "name": "甲矢乙矢",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "5-15",
+    "damage": "5/1",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n追尾\n【攻撃後】相手は手札から《攻撃》カード１枚を捨て札にする。それが行えない場合、相手は手札を公開し、相手の山札の上から３枚を伏せ札にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_n_5.png": {
+    "name": "精密化",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "集中力を１得る。\nこのターンにあなたが次に行う他のメガミの通常札によるオーラへのダメージが「-」でない《攻撃》は、照準が合っているならば+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_n_6.png": {
+    "name": "追尾撃",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "眼前構築で選んでいない他のメガミのカードまたは伏せ札のカードから、《全力》でない《攻撃》の通常札１枚を選び、それに追尾を与えて使用する。ゲーム外から使用したそのカードが領域を移動するならば、代わりに裏向きで取り除く。\n（眼前構築で選んでいない状態に戻る）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_n_7.png": {
+    "name": "空の翼",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "終端　間合制限（0-3）\n【展開時】相オーラ →2 間合\n【破棄時】このターン中、現在の間合は１増加し、達人の間合は１大きくなる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_s_1.png": {
+    "name": "ミハテヌハテ",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "X",
+    "damage": "-/1",
+    "cost": "2",
+    "effect": "追尾　対応不可\n【常時】Xは３にこのカードの上の桜花結晶の数の２倍を加えた値に等しい。\n【攻撃後】Xが７以上ならば、相手の山札を全て伏せ札にする。\n【使用済】あなたの終了フェイズにこのカードの上にダストから１つ桜花結晶を置き、このカードを未使用に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_s_2.png": {
+    "name": "ツクモノクモ",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "1",
+    "cost": "1",
+    "effect": "【展開中】照準があるならば、現在の間合は照準に等しくなる。\n【展開中】あなたは基本動作《前進》と《離脱》を行えない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_s_3.png": {
+    "name": "カカゲルカゲ",
+    "type": "付与/対応",
+    "category": "切札",
+    "capacity": "3",
+    "cost": "2",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【展開時】対応した通常札による《攻撃》の適正距離があなたの照準を含むならば、対応した《攻撃》を打ち消し、そのカードをこのカードの下に封印する。\n【破棄時】このカードに封印されたカードを相手の捨て札に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_25_misora_o_s_4.png": {
+    "name": "ミソラノソラ",
+    "type": "付与/全力",
+    "category": "切札",
+    "capacity": "2",
+    "cost": "5",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】現在の間合は５増加する。\n【破棄時】相ライフ →1 間合\n相オーラ →1 間合\n相フレア →1 間合\n【使用済】このカードは使用できない。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

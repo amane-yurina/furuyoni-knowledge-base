@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "document_type",
+    "edition",
+    "revision",
+    "source",
+    "verification",
+    "image"
+  ],
+  "allOf": [
+    {
+      "if": {"properties": {"verification": {"const": "verified"}}},
+      "then": {"required": ["name", "category", "type", "printed_id", "id_basis", "effect_empty"]}
+    },
+    {
+      "if": {"required": ["type"], "properties": {"type": {"pattern": "^攻撃"}}},
+      "then": {"required": ["range", "damage"]}
+    },
+    {
+      "if": {"required": ["type"], "properties": {"type": {"pattern": "^付与"}}},
+      "then": {"required": ["capacity"]}
+    },
+    {
+      "if": {"required": ["category"], "properties": {"category": {"const": "切札"}}},
+      "then": {"required": ["cost"]}
+    }
+  ],
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "category": {"type": "string", "minLength": 1},
+    "type": {"type": "string", "minLength": 1},
+    "printed_id": {"type": ["string", "null"]},
+    "id_basis": {"type": "string"},
+    "effect_empty": {"type": "boolean"},
+    "range": {"type": "string"},
+    "damage": {"type": "string"},
+    "capacity": {"type": "string"},
+    "cost": {"type": "string"},
+    "additional_for": {"type": "string"},
+    "id": {
+      "type": "string"
+    },
+    "document_type": {
+      "type": "string",
+      "const": "card"
+    },
+    "edition": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "verification": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "extracted",
+        "verified",
+        "uncertain",
+        "missing"
+      ]
+    },
+    "image": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "na_19_megumi_o_n_1.png": {
+    "name": "空閃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-8",
+    "damage": "2/1",
+    "effect": "【常時】あなたの土壌の種結晶が全て萌芽しているならば、この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_n_2.png": {
+    "name": "打擲",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "2/1",
+    "effect": "【常時】あなたの付与札に種結晶があるならば、この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_n_3.png": {
+    "name": "殻打ち",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-5",
+    "damage": "2/1",
+    "effect": "【攻撃後】このターンにあなたが次に使用する他のメガミの《付与》カードは生育２を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_n_4.png": {
+    "name": "棹穿ち",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-4",
+    "damage": "1/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】この《攻撃》のダメージにより移動する桜花結晶は、ダストやフレアでなく間合に移動する。\n【攻撃後】あなたが付与札を出しているならば、このターンに相手が行う次の基本動作は効果を解決しない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_n_5.png": {
+    "name": "葦",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "1",
+    "effect": "生育１\n【展開時】ダスト →1 間合\n【展開中】現在の間合はX増加し、達人の間合はX大きくなる。Xはこの付与札の上の種結晶の個数に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_n_6.png": {
+    "name": "鳳仙花",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "1",
+    "effect": "生育２　隙\n【展開中】相手のメインフェイズの開始時に攻撃「適正距離3-5、2/1」を行う。あなたのメインフェイズの開始時に攻撃「適正距離1-3、2/1」を行う。\n【破棄時】相手を畏縮させる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_n_7.png": {
+    "name": "野茨",
+    "type": "付与/全力",
+    "category": "通常札",
+    "capacity": "0",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n生育２\n【展開時/展開中】展開時とあなたの終了フェイズに基本動作を１回行ってもよい。\n【展開中】相手が各ターンに初めて間合にある桜花結晶を動かした時、ダスト →1 間合\n【展開中】相手のターンにこの付与札の上の桜花結晶は移動しない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_s_1.png": {
+    "name": "因果律の根",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-7",
+    "damage": "1/1",
+    "cost": "1",
+    "effect": "【攻撃後】あなたの土壌の種結晶を１つ萌芽させる。\n【再起】あなたの土壌に萌芽した種結晶がない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_s_2.png": {
+    "name": "可能性の枝",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "0/1",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】Xはあなたの付与札にある種結晶の個数の合計に等しい。\n【常時】この《攻撃》は+X/+0となる。\n【攻撃後】対応した《攻撃》は-X/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_s_2_s8.png": {
+    "name": "可能性の枝",
+    "type": "付与/対応",
+    "category": "切札",
+    "capacity": "2",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n生育１\n【常時】Xは《付与》カードの上にあるあなたの種結晶の個数の合計に等しい。\n【展開時】対応した《攻撃》は-X/+0となる。\n【展開中】相手の開始フェイズの開始時に攻撃「1-5、0/1、【常時】この攻撃は+X/+0となる」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_s_3.png": {
+    "name": "結末の果実",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "2",
+    "cost": "4",
+    "effect": "【展開中】この付与札の上の桜花結晶はメインフェイズに移動しない。開始フェイズの処理であなたの他の付与札から桜花結晶がダストへと送られるならば、それは代わりにこの付与札へと移動する。\n【展開中】この付与札の上の種結晶が5個になったターンの終了フェイズに、攻撃「適正距離5、5/5、不可避、【常時】この《攻撃》は打ち消されない」を行い、このカードの上の桜花結晶を全てダストに送る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_19_megumi_o_s_4.png": {
+    "name": "瀧河希の掌",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "0",
+    "cost": "3",
+    "effect": "生育５\n【展開中】各ターンにあなたが初めて行うオーラへのダメージが３以下の《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

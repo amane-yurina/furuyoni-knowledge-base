@@ -1,0 +1,152 @@
+{
+  "na_24_shisui_o_n_1.png": {
+    "name": "鋸斬り",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "3/1",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_2.png": {
+    "name": "刻み刃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "〔裂傷化〕1/1",
+    "effect": "【攻撃後】攻撃「適正距離2-3、〔裂傷化〕1/2、【常時】相手のオーラに置かれたあなたの裂傷トークンの個数が相手のオーラ以上ならば、相手はオーラへのダメージを選べない」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_3.png": {
+    "name": "反乱撃",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-4",
+    "damage": "1/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】あなたがこのターン中にダメージを受けているならば、この《攻撃》は+1/+1となる。\n【攻撃後】あなたがこのターン中にダメージを２回以上受けているならば、基本動作《纏い》を１回行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_4.png": {
+    "name": "徹底抗戦",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "1-7",
+    "damage": "〔裂傷化〕2/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可\n【攻撃後】相手を畏縮させ、あなたのオーラかフレアかライフに裂傷を１与える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_4_s10.png": {
+    "name": "徹底抗戦",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "2-5",
+    "damage": "〔裂傷化〕2/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【攻撃後】相手を畏縮させ、あなたのオーラかフレアかライフに裂傷を１与える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_5.png": {
+    "name": "茨道",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "間合 →2 ダスト\nあなたのオーラかフレアに裂傷を１与える。現在の間合が０ならば、代わりにライフに裂傷を１与える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_6.png": {
+    "name": "金屑纏い",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "基本動作《纏い》を２回行う。その後、以下から１つを選ぶ。\n・あなたと相手のオーラに裂傷を１与える。\n・あなたと相手のフレアに裂傷を１与える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_6_s9.png": {
+    "name": "金屑纏い",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "間合制限（0-4）\n基本動作《纏い》を２回行う。あなたはあなたのオーラかフレアを選ぶ。相手は相手のオーラかフレアを選ぶ。選ばれた領域に裂傷を１ずつ与える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_7.png": {
+    "name": "黒き鎧",
+    "type": "付与/対応",
+    "category": "通常札",
+    "capacity": "0",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【展開時】このカードの上に桜花結晶をX個ダストから置く。Xはあなたがこのターン中にダメージを受けた回数の２倍に等しい。Xが４以上ならばもう１つ置く。\n【展開中】相手の《攻撃》は+0/-1となり、その解決後にこの付与札の上の桜花結晶を２つダストに送る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_n_7_s8_2.png": {
+    "name": "黒き絆",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n以下から異なるX個までを選ぶ。Xはあなたがこのターンにダメージを受けた回数に等しい。\n・対応した《攻撃》を+0/-1する。\n・相手を畏縮させる。\n・相手は相手のオーラかフレアかライフから１つ選ぶ。あなたはそこに裂傷を１与える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_s_1.png": {
+    "name": "ハドマギリ",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】このカードが対応している《攻撃》があるならばその《攻撃》の解決後にこのカードの効果を解決する。\n任意の数の領域を選び、それらに置かれたあなたの裂傷トークンを任意の順でダメージ化する。その後、攻撃「適正距離1-4、2/1、対応不可（通常札）、【常時】この《攻撃》は+0/+Xとなる。Xはあなたがこのターン中にダメージを受けた回数の半分（切り上げ）に等しい」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_s_1_s8_2.png": {
+    "name": "ハドマギリ",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】このカードが対応している《攻撃》があるならばその《攻撃》の解決後にこのカードの効果を解決する。\n開始フェイズと同様の手順であなたの裂傷トークンを全てダメージ化する。その後、攻撃「適正距離1-4、2/1、対応不可（通常札）、【常時】この《攻撃》は+0/+Xとなる。Xはあなたがこのターン中にダメージを受けた回数の半分（切り捨て）に等しい」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_s_2.png": {
+    "name": "ウバラザキ",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "1-4",
+    "damage": "〔裂傷化〕2/1",
+    "cost": "〔裂傷化〕2",
+    "effect": "【攻撃後】相手がライフへのダメージを選んだならば、このターンにあなたが次に行うオーラへのダメージが２以下の《攻撃》のダメージは裂傷化する。\n【再起】あなたのオーラとフレアの合計が６以下である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_s_2_s9.png": {
+    "name": "ウバラザキ",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3",
+    "damage": "〔裂傷化〕2/1",
+    "cost": "〔裂傷化〕2",
+    "effect": "【攻撃後】相手がライフへのダメージを選んだならば、このターンにあなたが次に行うオーラへのダメージが２以下の《攻撃》のダメージは裂傷化する。\n【再起】あなたのオーラとフレアの合計が６以下である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_s_3.png": {
+    "name": "アブダグイ",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "2",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n対応した《攻撃》のダメージを打ち消す。そうした場合、あなたは〔裂傷化〕X/Yの裂傷を受ける。X/Yは打ち消したダメージの値に等しい。\n【即再起】あなたがこのターンに３回目のダメージを受ける。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_24_shisui_o_s_4.png": {
+    "name": "桑畑志水の死に所",
+    "type": "付与/全力",
+    "category": "切札",
+    "capacity": "2",
+    "cost": "〔裂傷化〕2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開時】このカードの上に桜花結晶をX個相手のフレアから置く。相手のフレアがあなたのフレアより大きいならば、Xはその差に等しい。そうでないならばXは０である。\n【展開中】あなたは敗北しない。\n【展開中】あなたのライフが０ならば、相手は集中力を支払えない。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

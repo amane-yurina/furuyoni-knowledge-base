@@ -1,0 +1,24 @@
+---
+revision: "r001"
+verification: "extracted"
+edition: "shinmaku"
+source: "bakafire.main.jp/furuyoni/na/faq.html"
+anchor: "m09n3"
+category: "cards"
+order: 158
+id: "NA-FAQ-M09N3-001"
+document_type: "ruling"
+subject: "「遁術」"
+position: 270
+answers: 1
+---
+
+# 「遁術」
+
+## Q
+
+Q：相手が対応として「遁術」を使用した後、私は「見切り」などのカードで間合を近づけることはできますか？
+
+## A
+
+A：はい、可能です。禁止されるのは基本動作による前進だけとなります。

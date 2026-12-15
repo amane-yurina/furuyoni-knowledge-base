@@ -1,0 +1,203 @@
+{
+  "na_22_kiriko_o_s_4.png": {
+    "name": "御剱桐子の巫女神楽",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "2-3",
+    "damage": "3/2",
+    "cost": "3",
+    "effect": "【使用済】あなたが剣舞により基本動作《纏い》を行うならば、代わりに基本動作《宿し》を行ってもよい。\n【使用済】あなたがこのターンに３回目の剣舞を行った時、このカードを使用してもよい。（消費は支払う）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_a1_n_2.png": {
+    "name": "欺瞞の霧",
+    "type": "不定/不定",
+    "category": "通常札",
+    "effect": "カードタイプが不定のカードは使用できない。\n【常時】このカードを、相手が眼前構築で選びうる他のメガミの《付与》でない通常札として通常の方法で使用を宣言してもよい。そうした場合、相手は相手の手札、伏せ札、捨て札からそのカードを公開できる。公開されたならば、このカードは使用されずに捨て札となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_a1_n_6.png": {
+    "name": "神授",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "この「神授」を山札の上に置き、その後に遺物にある通常札１枚と交換する。\n【常時】山札を再構成する直前にこの「神授」が捨て札にあるならば、このカードを使用してもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_a1_n_6_ex1.png": {
+    "name": "偽りの武器",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-4",
+    "damage": "1/1",
+    "effect": "偽証設置　偽証　回帰\n【攻撃後】偽火―あなたがこのターンで３枚目に使うカードが《攻撃》カードならば、その《攻撃》は+0/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_a1_n_6_ex2.png": {
+    "name": "刃の本質",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "3/1",
+    "effect": "偽証　回帰\n【常時】このカードを回帰した時、相手の集中力は０になる。\n【常時】奉納―「ロルレロラルロ」の上に桜花結晶があるならば、この《攻撃》は+0/+1となる。\n（このカードはザンカのカードとして扱う）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_a1_n_6_ex3.png": {
+    "name": "最初の桜鈴",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "偽証　回帰\n基本動作を１回行う。このカードが反証されていないならば、さらにもう１回行う。\n光輝―ダストが５以下ならば伏せ札からカードを１枚選び、山札の一番下に置く。\n【常時】このカードが回帰した時（カードの使用より先に）\nダスト →1 自ライフ\n（このカードはヲウカのカードとして扱う）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_a1_n_6_s9_5.png": {
+    "name": "神授",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "（このカードは使用しても効果はない）\n【常時】山札を再構成する直前にこのカードが捨て札にあるならば、この「神授」を山札の上に置いてもよい。そうした場合、この「神授」を遺物にある通常札１枚と交換する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_a1_s_1.png": {
+    "name": "ロルレロラルロ",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "0",
+    "cost": "0",
+    "effect": "【使用済】あなたの終了フェイズに納３として、そのうちの１つをライフから納める形でこのカードを使用してもよい。\n【展開中】あなたのメインフェイズの開始時にカードを１枚引いてもよい。\n【展開中】相手が焦燥で受けるダメージが2/1になる。\n【展開中】あなたの偽証が反証されなかったならば、そのカードを公開してもよい。それが偽物だったならば、集中力を１得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_1.png": {
+    "name": "嘘突き",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-2",
+    "damage": "2/1",
+    "effect": "偽証\n【常時】この偽証が反証されなかったならば、このカードを公開してもよい。それが偽物だったならば、相手はオーラへのダメージを選べない。\n（公開したならば解決後に捨て札になる）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_2.png": {
+    "name": "都度討ち",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-5",
+    "damage": "2/1",
+    "effect": "偽証\n【常時】あなたの捨て札と付与札に通常札が合計３枚以上あるならば、この《攻撃》は+1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_3.png": {
+    "name": "玄塗り",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "1-5",
+    "damage": "1/2",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n偽証（偽証は対応では行えない）\n【攻撃後】このターン中にダストから桜花結晶が移動しているならば、対応した《攻撃》に以下を行う。\nその《攻撃》はオーラへのダメージが３以上ならば-1/+0、そうでないならば+0/-1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_4.png": {
+    "name": "煽り殺陣",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "相手を畏縮させる。\nこのターン中に相手が反証に失敗しているならば、あなたの捨て札にある偽証を持つカード１枚を選び、手札に戻してもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_5.png": {
+    "name": "雲喰い",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "偽証\nあなたの捨て札と付与札に通常札が合計３枚以上あるならば、相手は手札を１枚伏せ札にする。伏せ札にしようとした上で行えないならば、相手を畏縮させる。\n【常時】この偽証に反証されてこのカードが本物だったならば、相手は焦燥を１回でなく２回受ける。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_6.png": {
+    "name": "魚吊り",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n偽証（偽証は対応では行えない）\n間合 →1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_6_s10_2.png": {
+    "name": "魚吊り",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "偽証\n間合 →1 自フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_6_s8_2.png": {
+    "name": "魚吊り",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n偽証（偽証は対応では行えない）\n間合 →1 自フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_n_7.png": {
+    "name": "惹き騙り",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開時/破棄時】現在の間合が２以上ならば、\n間合 →1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_s_1.png": {
+    "name": "ルルララリ",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "0-10",
+    "damage": "1/2",
+    "cost": "4",
+    "effect": "【常時】この《攻撃》がダメージを与えるに際してこのターン中に相手が反証に失敗しているならば、相手は片方を選ぶのではなく両方のダメージを受ける。\n【使用済】あなたの終了フェイズに相手のオーラに１ダメージを与え、このカードを未使用に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_s_2.png": {
+    "name": "ラナラロミレリラ",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "4",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】このカードは対応でしか使用できない。\n相手の手札を見て、《全力》でない他のメガミのカード１枚を選んでもよい。そうした場合、そのカードを使用するか伏せ札にする。使用されたカードはこのカードが対応している《攻撃》に対応しているものと扱う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_s_3.png": {
+    "name": "オリレテラレル",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "2",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n眼前構築で選んでいないあなたの通常札から偽証を持つ１枚を公開し、それを使用する。その後、それを取り除く。このカードが対応している《攻撃》があるならば、使用されたカードはそれに対応しているものと扱う。\n【再起】あなたの捨て札と付与札に通常札が合計３枚以上ある。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_s_4.png": {
+    "name": "夜山恋離のなれの果て",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "3",
+    "cost": "1",
+    "effect": "終端\n【展開時】追加札から「刻まれし衣」を未使用で得る。\n【展開中】この付与札の上の桜花結晶はあなたの開始フェイズの処理でしか移動しない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_22_renri_o_s_4_ex1.png": {
+    "name": "刻まれし衣",
+    "type": "不定/不定",
+    "category": "切札",
+    "cost": "X",
+    "effect": "カードタイプが不定のカードは使用できない。\n【常時】このカードはあなたの「夜山恋離のなれの果て」の上の桜花結晶の個数に応じて、以下のカードの複製となる。\n３以上…「久遠ノ花」\n２…「完全論破」\n１…「望我」\n０…「御剱桐子の巫女神楽」",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-22-renri-O-S-4"
+  }
+}

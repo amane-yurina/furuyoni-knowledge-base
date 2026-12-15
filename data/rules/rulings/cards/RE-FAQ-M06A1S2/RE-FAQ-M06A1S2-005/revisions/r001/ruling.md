@@ -1,0 +1,24 @@
+---
+revision: "r001"
+verification: "extracted"
+edition: "saien"
+source: "furuyoni.sekiseiro.com/re/rules/faq.html"
+anchor: "m06a1s2"
+category: "cards"
+order: 125
+id: "RE-FAQ-M06A1S2-005"
+document_type: "ruling"
+subject: "「ひらりおり」"
+position: 194
+answers: 1
+---
+
+# 「ひらりおり」
+
+## Q
+
+Q：傘を開いていて、このカードの上の桜花結晶が1つの状態で私のターンを開始しました。【展開中】効果による《攻撃》は行われますか？
+
+## A
+
+A：はい、行われます。

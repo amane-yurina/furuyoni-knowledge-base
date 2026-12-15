@@ -1,0 +1,682 @@
+{
+  "RE-01-yurina-A1-N-1": [
+    "RE-FAQ-M01A1N1-001@r001"
+  ],
+  "RE-01-yurina-A1-N-6": [
+    "RE-FAQ-M01A1N6-001@r001"
+  ],
+  "RE-01-yurina-A2-N-2": [
+    "RE-FAQ-M01A2N2-001@r001",
+    "RE-FAQ-M01A2N2-002@r001",
+    "RE-FAQ-M01A2N2-003@r001"
+  ],
+  "RE-01-yurina-A2-N-7": [
+    "RE-FAQ-M01A2N7-001@r001",
+    "RE-FAQ-M01A2N7-002@r001",
+    "RE-FAQ-M01A2N7-003@r001"
+  ],
+  "RE-01-yurina-A2-S-1": [
+    "RE-FAQ-M01A2S1-001@r001"
+  ],
+  "RE-01-yurina-O-N-2": [
+    "RE-FAQ-M01N2-001@r001"
+  ],
+  "RE-01-yurina-O-N-6": [
+    "RE-FAQ-M01N6-001@r001",
+    "RE-FAQ-M01N6-002@r001",
+    "RE-FAQ-M01N6-003@r001"
+  ],
+  "RE-01-yurina-O-N-7": [
+    "RE-FAQ-M01N7-001@r001",
+    "RE-FAQ-M01N7-002@r001"
+  ],
+  "RE-01-yurina-O-S-2": [
+    "RE-FAQ-M01S2-001@r001"
+  ],
+  "RE-01-yurina-O-S-3": [
+    "RE-FAQ-M01S3-001@r001"
+  ],
+  "RE-02/04-saine/tokoyo-A1-N-1/4": [
+    "RE-FAQ-M02A1N3-001@r001",
+    "RE-FAQ-M02A1N3-002@r001",
+    "RE-FAQ-M02A1N3-003@r001"
+  ],
+  "RE-02-saine-A1-N-6": [
+    "RE-FAQ-M02A1N6-001@r001",
+    "RE-FAQ-M02A1N6-002@r001",
+    "RE-FAQ-M02A1N6-003@r001"
+  ],
+  "RE-02-saine-A1-S-2": [
+    "RE-FAQ-M02A1S2-001@r001",
+    "RE-FAQ-M02A1S2-002@r001",
+    "RE-FAQ-M02A1S2-003@r001"
+  ],
+  "RE-02-saine-A2-N-2": [
+    "RE-FAQ-M02A2N2-001@r001",
+    "RE-FAQ-M02A2N2-002@r001"
+  ],
+  "RE-02-saine-A2-N-7": [
+    "RE-FAQ-M02A2N7-001@r001"
+  ],
+  "RE-02-saine-A2-S-3": [
+    "RE-FAQ-M02A2S3-001@r001",
+    "RE-FAQ-M02A2S3-002@r001",
+    "RE-FAQ-M02A2S3-003@r001"
+  ],
+  "RE-02-saine-O-N-1": [
+    "RE-FAQ-M02N1-001@r001",
+    "RE-FAQ-M02N1-002@r001"
+  ],
+  "RE-02-saine-O-N-4": [
+    "RE-FAQ-M02N4-001@r001"
+  ],
+  "RE-02-saine-O-N-5": [
+    "RE-FAQ-M02N5-001@r001"
+  ],
+  "RE-02-saine-O-N-6": [
+    "RE-FAQ-M02N6-001@r001"
+  ],
+  "RE-02-saine-O-N-7": [
+    "RE-FAQ-M02N7-001@r001"
+  ],
+  "RE-02-saine-O-S-1": [
+    "RE-FAQ-M02S1-001@r001",
+    "RE-FAQ-M02S1-002@r001",
+    "RE-FAQ-M02S1-003@r001",
+    "RE-FAQ-M02S1-004@r001"
+  ],
+  "RE-02-saine-O-S-2": [
+    "RE-FAQ-M02S2-001@r001"
+  ],
+  "RE-02-saine-O-S-4": [
+    "RE-FAQ-M02S4-001@r001",
+    "RE-FAQ-M02S4-002@r001"
+  ],
+  "RE-03-himika-A1-N-5": [
+    "RE-FAQ-M03A1N5-001@r001"
+  ],
+  "RE-03-himika-A1-S-2": [
+    "RE-FAQ-M03A1S2-001@r001"
+  ],
+  "RE-03-himika-O-N-3": [
+    "RE-FAQ-M03N3-001@r001"
+  ],
+  "RE-03-himika-O-N-4": [
+    "RE-FAQ-M03N4-001@r001"
+  ],
+  "RE-03-himika-O-N-6": [
+    "RE-FAQ-M03N6-001@r001",
+    "RE-FAQ-M03N6-002@r001"
+  ],
+  "RE-03-himika-O-N-7": [
+    "RE-FAQ-M03N7-001@r001"
+  ],
+  "RE-04-tokoyo-A1-N-1": [
+    "RE-FAQ-M04A1N1-001@r001"
+  ],
+  "RE-04-tokoyo-A1-S-3": [
+    "RE-FAQ-M04A1S2-001@r001",
+    "RE-FAQ-M04A1S2-002@r001",
+    "RE-FAQ-M04A1S2-003@r001"
+  ],
+  "RE-04-tokoyo-A2-N-3": [
+    "RE-FAQ-M04A2N3-001@r001",
+    "RE-FAQ-M04A2N3-002@r001"
+  ],
+  "RE-04-tokoyo-A2-S-3": [
+    "RE-FAQ-M04A2S3-001@r001",
+    "RE-FAQ-M04A2S3-002@r001",
+    "RE-FAQ-M04A2S3-003@r001",
+    "RE-FAQ-M04A2S3-004@r001",
+    "RE-FAQ-M04A2S3-005@r001"
+  ],
+  "RE-04-tokoyo-O-N-4": [
+    "RE-FAQ-M04N4-001@r001"
+  ],
+  "RE-04-tokoyo-O-N-5": [
+    "RE-FAQ-M04N5-001@r001",
+    "RE-FAQ-M04N5-002@r001",
+    "RE-FAQ-M04N5-003@r001"
+  ],
+  "RE-04-tokoyo-O-N-6": [
+    "RE-FAQ-M04N6-001@r001"
+  ],
+  "RE-04-tokoyo-O-N-7": [
+    "RE-FAQ-M04N7-001@r001"
+  ],
+  "RE-04-tokoyo-O-S-3": [
+    "RE-FAQ-M04S3-001@r001"
+  ],
+  "RE-04-tokoyo-O-S-4": [
+    "RE-FAQ-M04S4-001@r001"
+  ],
+  "RE-05-oboro-A1-N-2": [
+    "RE-FAQ-M05A1N2-001@r001"
+  ],
+  "RE-05-oboro-A1-S-4-Ex1": [
+    "RE-FAQ-M05A1S4EX1-001@r001",
+    "RE-FAQ-M05A1S4EX1-002@r001",
+    "RE-FAQ-M05A1S4EX1-003@r001",
+    "RE-FAQ-M05A1S4EX1-004@r001",
+    "RE-FAQ-M05A1S4EX1-005@r001"
+  ],
+  "RE-05-oboro-A1-S-4": [
+    "RE-FAQ-M05A1S4-001@r001",
+    "RE-FAQ-M05A1S4-002@r001"
+  ],
+  "RE-05-oboro-A2-N-1": [
+    "RE-FAQ-M05A2N1-001@r001"
+  ],
+  "RE-05-oboro-A2-S-3": [
+    "RE-FAQ-M05A2S3-001@r001",
+    "RE-FAQ-M05A2S3-002@r001"
+  ],
+  "RE-05-oboro-O-N-2": [
+    "RE-FAQ-M05N2-001@r001"
+  ],
+  "RE-05-oboro-O-N-4": [
+    "RE-FAQ-M05N4-001@r001"
+  ],
+  "RE-05-oboro-O-N-6": [
+    "RE-FAQ-M05N6-001@r001"
+  ],
+  "RE-05-oboro-O-N-7": [
+    "RE-FAQ-M05N7-001@r001"
+  ],
+  "RE-05-oboro-O-S-1": [
+    "RE-FAQ-M05S1-001@r001",
+    "RE-FAQ-M05S1-002@r001",
+    "RE-FAQ-M05S1-003@r001",
+    "RE-FAQ-M05S1-004@r001",
+    "RE-FAQ-M05S1-005@r001",
+    "RE-FAQ-M05S1-006@r001"
+  ],
+  "RE-05-oboro-O-S-3": [
+    "RE-FAQ-M05S3-001@r001",
+    "RE-FAQ-M05S3-002@r001",
+    "RE-FAQ-M05S3-003@r001"
+  ],
+  "RE-06-yukihi-A1-N-2": [
+    "RE-FAQ-M06A1N2-001@r001"
+  ],
+  "RE-06-yukihi-A1-N-4": [
+    "RE-FAQ-M06A1N4-001@r001"
+  ],
+  "RE-06-yukihi-A1-S-2": [
+    "RE-FAQ-M06A1S2-001@r001",
+    "RE-FAQ-M06A1S2-002@r001",
+    "RE-FAQ-M06A1S2-003@r001",
+    "RE-FAQ-M06A1S2-004@r001",
+    "RE-FAQ-M06A1S2-005@r001"
+  ],
+  "RE-06-yukihi-O-N-4": [
+    "RE-FAQ-M06N4-001@r001"
+  ],
+  "RE-06-yukihi-O-N-5": [
+    "RE-FAQ-M06N5-001@r001",
+    "RE-FAQ-M06N5-002@r001"
+  ],
+  "RE-06-yukihi-O-N-7": [
+    "RE-FAQ-M06N7-001@r001"
+  ],
+  "RE-06-yukihi-O-S-1": [
+    "RE-FAQ-M06S1-001@r001"
+  ],
+  "RE-06-yukihi-O-S-2": [
+    "RE-FAQ-M06S2-001@r001"
+  ],
+  "RE-06-yukihi-O-S-3": [
+    "RE-FAQ-M06S3-001@r001"
+  ],
+  "RE-07-shinra-A1-N-7": [
+    "RE-FAQ-M07A1N7-001@r001",
+    "RE-FAQ-M07A1N7-002@r001",
+    "RE-FAQ-M07A1N7-003@r001"
+  ],
+  "RE-07-shinra-A1-S-3": [
+    "RE-FAQ-M07A1S2-001@r001",
+    "RE-FAQ-M07A1S2-002@r001",
+    "RE-FAQ-M07A1S2-003@r001",
+    "RE-FAQ-M07A1S2-004@r001"
+  ],
+  "RE-07-shinra-O-N-1": [
+    "RE-FAQ-M07N1-001@r001",
+    "RE-FAQ-M07N1-002@r001",
+    "RE-FAQ-M07N1-003@r001"
+  ],
+  "RE-07-shinra-O-N-2": [
+    "RE-FAQ-M07N2-001@r001",
+    "RE-FAQ-M07N2-002@r001"
+  ],
+  "RE-07-shinra-O-N-3": [
+    "RE-FAQ-M07N3-001@r001",
+    "RE-FAQ-M07N3-002@r001",
+    "RE-FAQ-M07N3-003@r001"
+  ],
+  "RE-07-shinra-O-N-4": [
+    "RE-FAQ-M07N4-001@r001",
+    "RE-FAQ-M07N4-002@r001",
+    "RE-FAQ-M07N4-003@r001"
+  ],
+  "RE-07-shinra-O-N-6": [
+    "RE-FAQ-M07N6-001@r001"
+  ],
+  "RE-07-shinra-O-N-7": [
+    "RE-FAQ-M07N7-001@r001",
+    "RE-FAQ-M07N7-002@r001"
+  ],
+  "RE-07-shinra-O-S-1": [
+    "RE-FAQ-M07S1-001@r001",
+    "RE-FAQ-M07S1-002@r001",
+    "RE-FAQ-M07S1-003@r001"
+  ],
+  "RE-07-shinra-O-S-2": [
+    "RE-FAQ-M07S2-001@r001"
+  ],
+  "RE-07-shinra-O-S-3": [
+    "RE-FAQ-M07S3-001@r001",
+    "RE-FAQ-M07S3-002@r001"
+  ],
+  "RE-07-shinra-O-S-4": [
+    "RE-FAQ-M07S4-001@r001",
+    "RE-FAQ-M07S4-002@r001",
+    "RE-FAQ-M07S4-003@r001",
+    "RE-FAQ-M07S4-004@r001"
+  ],
+  "RE-08-hagane-A1-N-7": [
+    "RE-FAQ-M08A1N7-001@r001"
+  ],
+  "RE-08-hagane-A1-S-1-Ex1": [
+    "RE-FAQ-M08A1S1EX1-001@r001",
+    "RE-FAQ-M08A1S1EX1-002@r001",
+    "RE-FAQ-M08A1S1EX1-003@r001",
+    "RE-FAQ-M08A1S1EX1-004@r001",
+    "RE-FAQ-M08A1S1EX1-005@r001",
+    "RE-FAQ-M08A1S1EX1-006@r001",
+    "RE-FAQ-M08A1S1EX1-007@r001",
+    "RE-FAQ-M08A1S1EX1-008@r001",
+    "RE-FAQ-M08A1S1EX1-009@r001",
+    "RE-FAQ-M08A1S1EX1-010@r001"
+  ],
+  "RE-08-hagane-A1-S-1": [
+    "RE-FAQ-M08A1S1-001@r001",
+    "RE-FAQ-M08A1S1-002@r001"
+  ],
+  "RE-08-hagane-O-N-1": [
+    "RE-FAQ-M08N1-001@r001"
+  ],
+  "RE-08-hagane-O-N-2": [
+    "RE-FAQ-M08N2-001@r001"
+  ],
+  "RE-08-hagane-O-N-6": [
+    "RE-FAQ-M08N6-001@r001",
+    "RE-FAQ-M08N6-002@r001"
+  ],
+  "RE-08-hagane-O-S-1": [
+    "RE-FAQ-M08S1-001@r001",
+    "RE-FAQ-M08S1-002@r001",
+    "RE-FAQ-M08S1-003@r001"
+  ],
+  "RE-08-hagane-O-S-2": [
+    "RE-FAQ-M08S2-001@r001",
+    "RE-FAQ-M08S2-002@r001"
+  ],
+  "RE-08-hagane-O-S-4": [
+    "RE-FAQ-M08S4-001@r001",
+    "RE-FAQ-M08S4-002@r001",
+    "RE-FAQ-M08S4-003@r001",
+    "RE-FAQ-M08S4-004@r001"
+  ],
+  "RE-09-chikage-A1-N-5": [
+    "RE-FAQ-M09A1N5-001@r001"
+  ],
+  "RE-09-chikage-A1-S-4": [
+    "RE-FAQ-M09A1S4-001@r001"
+  ],
+  "RE-09-chikage-O-N-2": [
+    "RE-FAQ-M09N2-001@r001",
+    "RE-FAQ-M09N2-002@r001"
+  ],
+  "RE-09-chikage-O-N-3": [
+    "RE-FAQ-M09N3-001@r001"
+  ],
+  "RE-09-chikage-O-N-4": [
+    "RE-FAQ-M09N4-001@r001",
+    "RE-FAQ-M09N4-002@r001"
+  ],
+  "RE-09-chikage-O-N-6": [
+    "RE-FAQ-M09N6-001@r001",
+    "RE-FAQ-M09N6-002@r001"
+  ],
+  "RE-09-chikage-O-N-7": [
+    "RE-FAQ-M09N7-001@r001"
+  ],
+  "RE-09-chikage-O-P-2": [
+    "RE-FAQ-M09P2-001@r001"
+  ],
+  "RE-09-chikage-O-P-3": [
+    "RE-FAQ-M09P3-001@r001",
+    "RE-FAQ-M09P3-002@r001",
+    "RE-FAQ-M09P3-003@r001"
+  ],
+  "RE-09-chikage-O-P-4": [
+    "RE-FAQ-M09P4-001@r001"
+  ],
+  "RE-09-chikage-O-S-2": [
+    "RE-FAQ-M09S2-001@r001",
+    "RE-FAQ-M09S2-002@r001"
+  ],
+  "RE-09-chikage-O-S-4": [
+    "RE-FAQ-M09S4-001@r001",
+    "RE-FAQ-M09S4-002@r001",
+    "RE-FAQ-M09S4-003@r001"
+  ],
+  "RE-10-kururu-A1-N-1": [
+    "RE-FAQ-M10A1N1-001@r001"
+  ],
+  "RE-10-kururu-A1-N-3": [
+    "RE-FAQ-M10A1N3-001@r001",
+    "RE-FAQ-M10A1N3-002@r001"
+  ],
+  "RE-10-kururu-A1-S-3": [
+    "RE-FAQ-M10A1S3-001@r001",
+    "RE-FAQ-M10A1S3-002@r001",
+    "RE-FAQ-M10A1S3-003@r001",
+    "RE-FAQ-M10A1S3-004@r001",
+    "RE-FAQ-M10A1S3-005@r001",
+    "RE-FAQ-M10A1S3-006@r001",
+    "RE-FAQ-M10A1S3-007@r001",
+    "RE-FAQ-M10A1S3-008@r001",
+    "RE-FAQ-M10A1S3-009@r001",
+    "RE-FAQ-M10A1S3-010@r001",
+    "RE-FAQ-M10A1S3-011@r001",
+    "RE-FAQ-M10A1S3-012@r001"
+  ],
+  "RE-10-kururu-A2-N-2": [
+    "RE-FAQ-M10A2N2-001@r001"
+  ],
+  "RE-10-kururu-A2-S-4": [
+    "RE-FAQ-M10A2S4-001@r001",
+    "RE-FAQ-M10A2S4-002@r001",
+    "RE-FAQ-M10A2S4-003@r001"
+  ],
+  "RE-10-kururu-O-N-2": [
+    "RE-FAQ-M10N2-001@r001",
+    "RE-FAQ-M10N2-002@r001"
+  ],
+  "RE-10-kururu-O-N-3": [
+    "RE-FAQ-M10N3-001@r001",
+    "RE-FAQ-M10N3-002@r001"
+  ],
+  "RE-10-kururu-O-N-4": [
+    "RE-FAQ-M10N4-001@r001",
+    "RE-FAQ-M10N4-002@r001"
+  ],
+  "RE-10-kururu-O-N-5": [
+    "RE-FAQ-M10N5-001@r001",
+    "RE-FAQ-M10N5-002@r001",
+    "RE-FAQ-M10N5-003@r001",
+    "RE-FAQ-M10N5-004@r001",
+    "RE-FAQ-M10N5-005@r001",
+    "RE-FAQ-M10N5-006@r001",
+    "RE-FAQ-M10N5-007@r001",
+    "RE-FAQ-M10N5-008@r001",
+    "RE-FAQ-M10N5-009@r001",
+    "RE-FAQ-M10N5-010@r001",
+    "RE-FAQ-M10N5-011@r001"
+  ],
+  "RE-10-kururu-O-N-6": [
+    "RE-FAQ-M10N6-001@r001",
+    "RE-FAQ-M10N6-002@r001",
+    "RE-FAQ-M10N6-003@r001",
+    "RE-FAQ-M10N6-004@r001",
+    "RE-FAQ-M10N6-005@r001",
+    "RE-FAQ-M10N6-006@r001"
+  ],
+  "RE-10-kururu-O-N-7": [
+    "RE-FAQ-M10N7-001@r001",
+    "RE-FAQ-M10N7-002@r001"
+  ],
+  "RE-10-kururu-O-S-1": [
+    "RE-FAQ-M10S1-001@r001",
+    "RE-FAQ-M10S1-002@r001"
+  ],
+  "RE-10-kururu-O-S-2": [
+    "RE-FAQ-M10S2-001@r001",
+    "RE-FAQ-M10S2-002@r001",
+    "RE-FAQ-M10S2-003@r001",
+    "RE-FAQ-M10S2-004@r001",
+    "RE-FAQ-M10S2-005@r001",
+    "RE-FAQ-M10S2-006@r001",
+    "RE-FAQ-M10S2-007@r001",
+    "RE-FAQ-M10S2-008@r001",
+    "RE-FAQ-M10S2-009@r001"
+  ],
+  "RE-10-kururu-O-S-3-Ex1": [
+    "RE-FAQ-M10S3EX1-001@r001",
+    "RE-FAQ-M10S3EX1-002@r001",
+    "RE-FAQ-M10S3EX1-003@r001",
+    "RE-FAQ-M10S3EX1-004@r001"
+  ],
+  "RE-10-kururu-O-S-3": [
+    "RE-FAQ-M10S3-001@r001",
+    "RE-FAQ-M10S3-002@r001",
+    "RE-FAQ-M10S3-003@r001",
+    "RE-FAQ-M10S3-004@r001",
+    "RE-FAQ-M10S3-005@r001",
+    "RE-FAQ-M10S3-006@r001"
+  ],
+  "RE-10-kururu-O-S-4": [
+    "RE-FAQ-M10S4-001@r001",
+    "RE-FAQ-M10S4-002@r001",
+    "RE-FAQ-M10S4-003@r001",
+    "RE-FAQ-M10S4-004@r001",
+    "RE-FAQ-M10S4-005@r001",
+    "RE-FAQ-M10S4-006@r001",
+    "RE-FAQ-M10S4-007@r001",
+    "RE-FAQ-M10S4-008@r001"
+  ],
+  "IMG-11_thallya_a1_tf_1": [
+    "RE-FAQ-M11A1TF1-001@r001",
+    "RE-FAQ-M11A1TF1-002@r001",
+    "RE-FAQ-M11A1TF1-003@r001"
+  ],
+  "IMG-11_thallya_a1_tf_3": [
+    "RE-FAQ-M11A1TF3-001@r001"
+  ],
+  "IMG-11_thallya_a1_tf_4": [
+    "RE-FAQ-M11A1TF4-001@r001",
+    "RE-FAQ-M11A1TF4-002@r001",
+    "RE-FAQ-M11A1TF4-003@r001",
+    "RE-FAQ-M11A1TF4-004@r001",
+    "RE-FAQ-M11A1TF4-005@r001",
+    "RE-FAQ-M11A1TF4-006@r001"
+  ],
+  "IMG-11_thallya_o_tf_1": [
+    "RE-FAQ-M11TF1-001@r001",
+    "RE-FAQ-M11TF1-002@r001",
+    "RE-FAQ-M11TF1-003@r001"
+  ],
+  "IMG-11_thallya_o_tf_2": [
+    "RE-FAQ-M11TF2-001@r001"
+  ],
+  "IMG-11_thallya_o_tf_3": [
+    "RE-FAQ-M11TF3-001@r001"
+  ],
+  "RE-11-thallya-A1-N-5": [
+    "RE-FAQ-M11A1N5-001@r001",
+    "RE-FAQ-M11A1N5-002@r001",
+    "RE-FAQ-M11A1N5-003@r001"
+  ],
+  "RE-11-thallya-A1-S-1": [
+    "RE-FAQ-M11A1S1-001@r001"
+  ],
+  "RE-11-thallya-A1-S-2": [
+    "RE-FAQ-M11A1S2-001@r001"
+  ],
+  "RE-11-thallya-O-N-2": [
+    "RE-FAQ-M11N2-001@r001"
+  ],
+  "RE-11-thallya-O-N-3": [
+    "RE-FAQ-M11N3-001@r001",
+    "RE-FAQ-M11N3-002@r001"
+  ],
+  "RE-11-thallya-O-N-6": [
+    "RE-FAQ-M11N6-001@r001",
+    "RE-FAQ-M11N6-002@r001"
+  ],
+  "RE-11-thallya-O-S-3": [
+    "RE-FAQ-M11S3-001@r001",
+    "RE-FAQ-M11S3-002@r001",
+    "RE-FAQ-M11S3-003@r001",
+    "RE-FAQ-M11S3-004@r001"
+  ],
+  "RE-11-thallya-O-S-4": [
+    "RE-FAQ-M11S4-001@r001",
+    "RE-FAQ-M11S4-002@r001",
+    "RE-FAQ-M11S4-003@r001"
+  ],
+  "RE-12-raira-A1-N-6": [
+    "RE-FAQ-M12A1N6-001@r001"
+  ],
+  "RE-12-raira-A1-S-3": [
+    "RE-FAQ-M12A1S3-001@r001"
+  ],
+  "RE-12-raira-O-N-2": [
+    "RE-FAQ-M12N2-001@r001",
+    "RE-FAQ-M12N2-002@r001"
+  ],
+  "RE-12-raira-O-N-5": [
+    "RE-FAQ-M12N5-001@r001",
+    "RE-FAQ-M12N5-002@r001"
+  ],
+  "RE-12-raira-O-S-4": [
+    "RE-FAQ-M12S4-001@r001",
+    "RE-FAQ-M12S4-002@r001",
+    "RE-FAQ-M12S4-003@r001",
+    "RE-FAQ-M12S4-004@r001"
+  ],
+  "RE-13-utsuro-A1-N-2": [
+    "RE-FAQ-M13A1N2-001@r001",
+    "RE-FAQ-M13A1N2-002@r001"
+  ],
+  "RE-13-utsuro-A1-S-1-Ex1": [
+    "RE-FAQ-M13A1S1EX1-001@r001",
+    "RE-FAQ-M13A1S1EX1-002@r001",
+    "RE-FAQ-M13A1S1EX1-003@r001"
+  ],
+  "RE-13-utsuro-A1-S-1-Ex3": [
+    "RE-FAQ-M13A1S1EX3-001@r001"
+  ],
+  "RE-13-utsuro-A1-S-1": [
+    "RE-FAQ-M13A1S1-001@r001",
+    "RE-FAQ-M13A1S1-002@r001"
+  ],
+  "RE-13-utsuro-O-N-2": [
+    "RE-FAQ-M13N2-001@r001",
+    "RE-FAQ-M13N2-002@r001",
+    "RE-FAQ-M13N2-003@r001"
+  ],
+  "RE-13-utsuro-O-N-3": [
+    "RE-FAQ-M13N3-001@r001",
+    "RE-FAQ-M13N3-002@r001",
+    "RE-FAQ-M13N3-003@r001",
+    "RE-FAQ-M13N3-004@r001"
+  ],
+  "RE-13-utsuro-O-N-4": [
+    "RE-FAQ-M13N4-001@r001",
+    "RE-FAQ-M13N4-002@r001"
+  ],
+  "RE-13-utsuro-O-N-5": [
+    "RE-FAQ-M13N5-001@r001"
+  ],
+  "RE-13-utsuro-O-N-6": [
+    "RE-FAQ-M13N6-001@r001"
+  ],
+  "RE-13-utsuro-O-N-7": [
+    "RE-FAQ-M13N7-001@r001"
+  ],
+  "RE-13-utsuro-O-S-2": [
+    "RE-FAQ-M13S2-001@r001",
+    "RE-FAQ-M13S2-002@r001",
+    "RE-FAQ-M13S2-003@r001",
+    "RE-FAQ-M13S2-004@r001"
+  ],
+  "RE-13-utsuro-O-S-3": [
+    "RE-FAQ-M13S3-001@r001",
+    "RE-FAQ-M13S3-002@r001",
+    "RE-FAQ-M13S3-003@r001",
+    "RE-FAQ-M13S3-004@r001",
+    "RE-FAQ-M13S3-005@r001"
+  ],
+  "RE-13-utsuro-O-S-4": [
+    "RE-FAQ-M13S4-001@r001"
+  ],
+  "RE-15-korunu-A1-S-3": [
+    "RE-FAQ-M15A1S3-001@r001",
+    "RE-FAQ-M15A1S3-002@r001"
+  ],
+  "RE-15-korunu-O-N-2": [
+    "RE-FAQ-M15N2-001@r001",
+    "RE-FAQ-M15N2-002@r001"
+  ],
+  "RE-15-korunu-O-N-5": [
+    "RE-FAQ-M15N5-001@r001",
+    "RE-FAQ-M15N5-002@r001"
+  ],
+  "RE-15-korunu-O-N-6": [
+    "RE-FAQ-M15N6-001@r001"
+  ],
+  "RE-15-korunu-O-N-7": [
+    "RE-FAQ-M15N7-001@r001"
+  ],
+  "RE-15-korunu-O-S-4": [
+    "RE-FAQ-M15S4-001@r001",
+    "RE-FAQ-M15S4-002@r001"
+  ],
+  "RE-19-megumi-A1-S-3": [
+    "RE-FAQ-M19A1S3-001@r001",
+    "RE-FAQ-M19A1S3-002@r001"
+  ],
+  "RE-19-megumi-A1-S-4": [
+    "RE-FAQ-M19A1S4-001@r001",
+    "RE-FAQ-M19A1S4-002@r001",
+    "RE-FAQ-M19A1S4-003@r001",
+    "RE-FAQ-M19A1S4-004@r001",
+    "RE-FAQ-M19A1S4-005@r001"
+  ],
+  "RE-19-megumi-O-N-1": [
+    "RE-FAQ-M19N1-001@r001",
+    "RE-FAQ-M19N1-002@r001"
+  ],
+  "RE-19-megumi-O-N-3": [
+    "RE-FAQ-M19N3-001@r001"
+  ],
+  "RE-19-megumi-O-N-4": [
+    "RE-FAQ-M19N4-001@r001"
+  ],
+  "RE-19-megumi-O-N-6": [
+    "RE-FAQ-M19N6-001@r001"
+  ],
+  "RE-19-megumi-O-N-7": [
+    "RE-FAQ-M19N7-001@r001",
+    "RE-FAQ-M19N7-002@r001"
+  ],
+  "RE-19-megumi-O-S-1": [
+    "RE-FAQ-M19S1-001@r001",
+    "RE-FAQ-M19S1-002@r001"
+  ],
+  "RE-19-megumi-O-S-2": [
+    "RE-FAQ-M19S2-001@r001"
+  ],
+  "RE-19-megumi-O-S-3": [
+    "RE-FAQ-M19S3-001@r001",
+    "RE-FAQ-M19S3-002@r001"
+  ],
+  "RE-19-megumi-O-S-4": [
+    "RE-FAQ-M19S4-001@r001",
+    "RE-FAQ-M19S4-002@r001",
+    "RE-FAQ-M19S4-003@r001",
+    "RE-FAQ-M19S4-004@r001"
+  ]
+}

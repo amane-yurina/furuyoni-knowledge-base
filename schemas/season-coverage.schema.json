@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "effective_from",
+    "cards",
+    "restrictions"
+  ],
+  "properties": {
+    "effective_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "cards": {
+      "type": "object",
+      "additionalProperties": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "required": [
+          "revision",
+          "status"
+        ],
+        "properties": {
+          "revision": {
+            "type": "string",
+            "pattern": "^r[0-9]{3}$"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "partial",
+              "unknown",
+              "unavailable",
+              "confirmed",
+              "provisional"
+            ]
+          }
+        }
+      }
+    },
+    "restrictions": {
+      "type": "string"
+    }
+  }
+}

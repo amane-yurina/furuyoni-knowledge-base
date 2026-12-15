@@ -1,0 +1,43 @@
+{
+  "幽玄の空": {
+    "source": "NA-APPENDIX-2@r001",
+    "printed_id": "NA-04-tokoyo-O-S-1",
+    "matching_names": []
+  },
+  "錬成攻撃": {
+    "source": "NA-APPENDIX-2@r001",
+    "printed_id": null,
+    "matching_names": [
+      "NA-08-hagane-A1-S-1-Ex1@r001"
+    ]
+  },
+  "Roaring": {
+    "source": "NA-APPENDIX-2@r001",
+    "printed_id": null,
+    "matching_names": [
+      "NA-11-thallya-O-N-6@r001"
+    ]
+  },
+  "可能性の枝": {
+    "source": "NA-APPENDIX-2@r001",
+    "printed_id": null,
+    "matching_names": [
+      "NA-19-megumi-O-S-2@r001",
+      "NA-19-megumi-O-S-2@r002"
+    ]
+  },
+  "ミハテヌハテ": {
+    "source": "NA-APPENDIX-2@r001",
+    "printed_id": null,
+    "matching_names": [
+      "NA-25-misora-O-S-1@r001"
+    ]
+  },
+  "星空包み": {
+    "source": "NA-APPENDIX-2@r001",
+    "printed_id": "NA-26-innealra-O3-N-2",
+    "matching_names": [
+      "NA-26-innealra-O3-N-2@r001"
+    ]
+  }
+}

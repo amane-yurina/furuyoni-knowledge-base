@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "document_type",
+    "edition",
+    "revision",
+    "source",
+    "verification",
+    "subject",
+    "anchor"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "document_type": {
+      "type": "string",
+      "const": "ruling"
+    },
+    "edition": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "verification": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "extracted",
+        "verified",
+        "uncertain",
+        "missing"
+      ]
+    },
+    "subject": {
+      "type": "string"
+    },
+    "anchor": {
+      "type": "string"
+    }
+  }
+}

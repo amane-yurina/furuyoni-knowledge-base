@@ -1,0 +1,188 @@
+{
+  "na_18_mizuki_o_n_1.png": {
+    "name": "陣頭",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-2",
+    "damage": "1/1",
+    "effect": "【攻撃後】徴兵を１回行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_n_2.png": {
+    "name": "反攻",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "1/1",
+    "effect": "【常時】あなたが直前のターンに対応しているならば、この《攻撃》は+2/+0となる。\n全力化：【常時】この《攻撃》は+0/+2となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_n_2_s6.png": {
+    "name": "反攻",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "1/1",
+    "effect": "【常時】あなたが直前のターンに対応しているならば、この《攻撃》は+2/+1となる。\n全力化：【常時】この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_n_3.png": {
+    "name": "撃ち落とし",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "1-5",
+    "damage": "1/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】不動―このターン中に現在の間合が変化していないならば、対応した《全力》でも切札でもない《攻撃》を打ち消す。\n（このカードはコダマのカードとして扱う）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_n_4.png": {
+    "name": "号令",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "徴兵を１回行う。\nあなたが直前のターンに対応しているならば、集中力を１得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_n_5.png": {
+    "name": "防壁",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n終端\nこのカードがこのターンであなたが行う最初の対応ならば、対応した切札でも《全力》でもない《攻撃》を打ち消す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_n_6.png": {
+    "name": "制圧前進",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n徴兵を１回行い、相手を畏縮させる。\n現在の間合が３以上ならば\n間合 →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_n_6_s6.png": {
+    "name": "制圧前進",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n以下を３回選ぶ。同じものを複数回選んでもよい。\n・徴兵を１回行う。\n・基本動作《前進》を行う。\n・基本動作《纏い》を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_n_7.png": {
+    "name": "戦場",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開中】不動―あなたがこのターンで初めて切札でない《攻撃》を行った時、このターン中に現在の間合が変化していないならば、その《攻撃》は+1/+1となる。\n（このカードはコダマのカードとして扱う）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_s_1.png": {
+    "name": "天主八龍閣",
+    "type": "付与/対応",
+    "category": "切札",
+    "capacity": "3",
+    "cost": "5",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n終端\n【展開時】対応した《攻撃》を打ち消す。\n【展開中】あなたの他のメガミまたは兵員の《攻撃》は+0/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_s_2.png": {
+    "name": "三重膝丸櫓",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-4",
+    "damage": "3/1",
+    "cost": "2",
+    "effect": "【常時】あなたがこのターン中に攻撃しているならば、このカードは使用できない。\n【即再起】あなたが終端を持つカードを使用する。（解決より前に再起する）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_s_3.png": {
+    "name": "大手楯無門",
+    "type": "行動",
+    "category": "切札",
+    "cost": "4",
+    "effect": "終端\nあなたの手札１枚と追加札の「闘神」を兵舎に徴兵済で置く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_s_3_ex1.png": {
+    "name": "闘神",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-2",
+    "damage": "2/1",
+    "effect": "【常時】不動―このターン中に現在の間合が変化していないならば、この《攻撃》は+0/+1となる。\n【攻撃後】このカードを追加札に戻す。\n（このカードはコダマのカードとして扱う）",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-18-mizuki-O-S-3"
+  },
+  "na_18_mizuki_o_s_3_s10_2.png": {
+    "name": "大手楯無門",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "終端\n手札のカードを１枚まで選び、それと追加札の「闘神」を兵舎に徴兵済で置く。\n【使用済】あなたが兵舎から使用した《攻撃》カードによる《攻撃》は+1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_s_3_s7_2.png": {
+    "name": "大手楯無門",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "終端\n追加札の「闘神」と手札のカード１枚を選び、それらを兵舎に徴兵済で置く。徴兵を１回行う。\n【使用済】あなたが兵舎から使用した《攻撃》カードによる《攻撃》は+1/+0となる。あなたが兵舎から使用した《対応》カードは終端を失う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_s_4.png": {
+    "name": "山城水津城の鬨の声",
+    "type": "付与/全力",
+    "category": "切札",
+    "capacity": "5",
+    "cost": "5",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】元々終端を持つあなたの通常札と兵員は終端を失う。\n【展開中】元々が《全力》であるあなたの通常札は《全力》を失い、終端を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_t_1.png": {
+    "name": "槍兵",
+    "type": "攻撃",
+    "category": "兵員",
+    "range": "3",
+    "damage": "1/1",
+    "effect": "終端\n【常時】あなたが直前のターンに対応しているならば、この《攻撃》は+1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_t_2.png": {
+    "name": "盾兵",
+    "type": "行動/対応",
+    "category": "兵員",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n終端\n対応した《全力》でない《攻撃》は-1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_t_3.png": {
+    "name": "騎兵",
+    "type": "付与",
+    "category": "兵員",
+    "capacity": "2",
+    "effect": "終端　隙\n【破棄時】あなたは集中力を１得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_18_mizuki_o_t_3_s6_2.png": {
+    "name": "騎兵",
+    "type": "付与",
+    "category": "兵員",
+    "capacity": "2",
+    "effect": "終端\n【展開中】相手の《攻撃》は対応不可を失う。\n【破棄時】あなたは集中力を１得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

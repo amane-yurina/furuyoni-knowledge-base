@@ -1,0 +1,242 @@
+{
+  "data/rules/basic/saien-rulebook/revisions/r001/page-01.md": {
+    "sha256": "4b12bd26c34d2e245e689692361b178064d23a6cf0d92e06b464190dba89e8ee",
+    "image_sha256": "9fbafb3998aad6d7d905d6d9b392dbeac14b723922f16becf8309a56fd7137ff"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-02.md": {
+    "sha256": "ac4a7de52b80b14f0e1cf95aa1ff4a6ecacc7bac39c9e9416e59cd40abb91cd3",
+    "image_sha256": "7518a992aaa4ff1998f9658ff10f12c2a587eeb2ed5f6d39c7e0532a3a968353"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-03.md": {
+    "sha256": "fef9959441e497156984dc5041b1dce68e20adf10b0d5f7388878224c0a6338c",
+    "image_sha256": "0cb26ed1263d80dcb66cbb2f8a1e76a1e13a60f9a4d5b128d8f7c1470e819e07"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-04.md": {
+    "sha256": "788fa462d370ddb351f5e51052c970b77901c951861fcf9ccd6bb9ebab0b3168",
+    "image_sha256": "80b7d63185e8ccbfed1946d6d9473c95eed1eb393b80a16c8ee91404c91ad3d6"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-05.md": {
+    "sha256": "2f6b263a643eaa6cabc6829e905e55067b2e508555c699bf64fed8c708534a9e",
+    "image_sha256": "5ec9cfb5733a287e0161e456824ba644d286b550c093e992871e89e982ebe076"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-06.md": {
+    "sha256": "af752291463379e6475e80720af7c69a463f479194e1ff50fd0ed3898f1824d0",
+    "image_sha256": "eff6dffb42512d4dc451525fd976bff8af792a5f24fe56bf8092c533c0fd880a"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-07.md": {
+    "sha256": "d71b776c3ff74ac5e9327365b39ff7e4249aa013df29adc0d6fd41b397530d5a",
+    "image_sha256": "cd2905fc5da71d16935565c987dd8999003d982e038d55f1c147e5950a7233ae"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-08.md": {
+    "sha256": "2640f552e5fa9c633c8a7a55ecf59801f037d537e590752c83699cf1a1906eb2",
+    "image_sha256": "fa12f14d6f369df44c2ae7ab462d0b0f04e726133d9f4588e893a58d5990bc2d"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-09.md": {
+    "sha256": "787c4a77e41ef5623ceec940bfa90b19cbe4da9056375ee1b1641a558763c21a",
+    "image_sha256": "593db3fb8c482303adc4cc84dacb8ad32c555783bbc9cc5de420deba63ee1b60"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-10.md": {
+    "sha256": "87bb575ad3baa014498b469cdd1fcf6832149bd484ccf42de034fda0f0498aeb",
+    "image_sha256": "55252cb658850ac53b1a666ac7e452e0fca8cf6a0f264c0e527ce10896ec5367"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-11.md": {
+    "sha256": "755ccaa6c79a514c3415b3a7675d4aae7293ce5d3d248981180e357188e638ae",
+    "image_sha256": "65d1588a5e642b8e6b25447341abc268e1917b9bb23493ae0cfec91dc8029e8a"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-12.md": {
+    "sha256": "e9efc0f12a52337be967f39000667757a5473656f39889ac74f7c7dc43a1ba34",
+    "image_sha256": "05fea849ccba3cc6b54d7c103c0b2888b696466f9b988a6cab2446f8d638a526"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-13.md": {
+    "sha256": "ccb33f8f970a43c927ce5272cb75238a074d9d5501b2c6ceeadb30884364ccdf",
+    "image_sha256": "2be6e9bae84f8dc7c9b66be5a6180ea353a0ee0fe20b56286c40e23bd0d32fc2"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-14.md": {
+    "sha256": "4c7a0f61ff43969ef18d8f24b663c944f1138b70e5b89bf88e67bf70e962048d",
+    "image_sha256": "e0eebc0291dc762a5d76e3664b29fe682ddb83b6980892465211a61e4f5ab9a1"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-15.md": {
+    "sha256": "328764c4e044464f3984d89e5f5fdfe4a89078e752b35160003db113883b4356",
+    "image_sha256": "1cfacfb8250eeca3ab36b7dab17855051558ac07836e9ffaf0a60470fb32d701"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-16.md": {
+    "sha256": "5cc5e97c663bc046097cd8757cd999e5cdab5d0b061ebd3ed306efa86bea9de7",
+    "image_sha256": "e4a822df6c764f401ff5a8e0e4de2f6b7bdec63b05a5dc14fa1ebcd3e86b8b27"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-17.md": {
+    "sha256": "9615cbb3cefc276303946b9647431f5ee4f986347a01abb75afc090d77b9566e",
+    "image_sha256": "f7c1f15b390a8013d1c5c04cc3c7dd4214c91da5785a90f260537abff06b69d4"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-18.md": {
+    "sha256": "a47a3497a39a038f9fd51568a914660791e3ddc4438be8e711fcf426c6f63131",
+    "image_sha256": "80302f91de7c3667d1b0241712a443256c61deb1b9d4bef9f2241b8c0d7fb40d"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-19.md": {
+    "sha256": "48a29b1ba7f76250c387f60233a21fe91a8f52110123c46d26e7d0ef7dd547cb",
+    "image_sha256": "f6a7c4b8beef78f74e8adaab3cfb73759511cc412300b9abd0f4ede08be99063"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-20.md": {
+    "sha256": "05a843eb8926d991d87fdd5f2d4972bc123b9c01c571a7372c901e508690fad7",
+    "image_sha256": "af9552a8e93557d0d3dddb004aad58dc8c52e35c355286da285f5aaec7936a5f"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-21.md": {
+    "sha256": "3ac8d6209e00f481dfed2a404f159f20eda8e5c6b7dac831399f234279d30f52",
+    "image_sha256": "28fc33615a87373df4db75a58577ea7f7c0f2f31d344714b81dd14b45aa2decf"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-22.md": {
+    "sha256": "15f15cfea34faeaddf703a58833b485490c01c1478aa10bb12db134b6845777c",
+    "image_sha256": "7a3e07c2026f65931002ee0d27022f337cdc19eaeceb02222acdfeb67edf9700"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-23.md": {
+    "sha256": "a5ffaacc25210964ff576fab25bc2baa836f469891c3fdb3bdc52024eeb89493",
+    "image_sha256": "a5bb9079dff3daf2fff25ff32269404abb818edfaa48fbcdc3a42c49583c3aec"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-24.md": {
+    "sha256": "d960ac3f08cfe02cd0c29bbd26ed40c752ae2848fa9c80afba005c5bc1ec4a54",
+    "image_sha256": "9ae2d0793e54f131e1b2a1b9d99147b64945aa6d364bebd96f9c274251c802c7"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-25.md": {
+    "sha256": "ed103622ad5cf7c02a3ecd97951f2ac83a5c9e5595e49a0ca941851f45c64c37",
+    "image_sha256": "f6ca9941a1fba916854e748416af13b4695b1b55a254296761c799e6c1d88557"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-26.md": {
+    "sha256": "9b7258bf0187e331c4d042e51fffd9acade230f7e54d5ba41827268e800b470a",
+    "image_sha256": "be276d6c4c497657285ad510db85038ad350082d408589e4ac93d99e84d43b45"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-27.md": {
+    "sha256": "fd815cddbb2fc7c01b27ef308bde0202044fe770a56e15bdb98269bfbd0d04e3",
+    "image_sha256": "0b74be9e35142bbf34b64ad1f06bef36f6cc36c3e544c013959c46a3d603dd73"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-28.md": {
+    "sha256": "50345f9680aaa2c2df31a9935fd21a48e15561b51a020f60bea30240ff72fb80",
+    "image_sha256": "e5df086b39983c53fe3ecc0901c49914b7493f32d7ed0534dde8c6a9242857c4"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-29.md": {
+    "sha256": "923ec602bc1f83e6923c22e55e8c63cb6f038202ac6ffded3b27397332faba69",
+    "image_sha256": "2269983dda9baa8c56be27f64b5c89fb33008e9703fed292987a85c4c84ee165"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-30.md": {
+    "sha256": "5dcb3d5dda735425fb66ea4aa622f8dfd95278d04cdb3f8f4a830bb01f8e265d",
+    "image_sha256": "d8ec77463cc802990736b4760db9fabd235b44d3e03af362cf4d7e3d39e50ee9"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-31.md": {
+    "sha256": "9802be15713b93b2d3f504bd0770549b625811e414126552755f296ad898291b",
+    "image_sha256": "effd35eec2077f54f90012c2820263ea980609fbcd33d1bea046abff6fcf878b"
+  },
+  "data/rules/basic/saien-rulebook/revisions/r001/page-32.md": {
+    "sha256": "ffd76d0faeb853a4a1afe3bd39d85c2af404ca08cb65771a2c5205f75a5ccf07",
+    "image_sha256": "12c9352083ee79ce68a38409ef4aa6b36036f00a3470861aae46229059ef3088"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-01.md": {
+    "sha256": "10d7d7f7dc3cfa3023b2f57998fcb49dcfcbf272b49e2e07c997e8390ef20173",
+    "image_sha256": "c50beee983982ffd7ac861f6f6f0631d187e763504a4c90c19143630888a64f4"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-02.md": {
+    "sha256": "37619ddb854072e3b9112c7565cbb0bc506ea0d4c9add4f0088442e89f0511f7",
+    "image_sha256": "62a705bd2473dccd61bab2edf8a99e98aff01117aed37def4b3995edd49b865e"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-03.md": {
+    "sha256": "a3f8bfa28887f8cd1d5385d0b4e62840701f3d6d7fbe86c5aa5203c2f19cfdb8",
+    "image_sha256": "a17c3e8bcbc877ba39b906c1aaa16bce7b20f75f608e3a81f9ed902d260c3a4e"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-04.md": {
+    "sha256": "60ea20ed9a30f065c4550506341111cf4c72a0ac5212fec45a1d0a8a414a6ead",
+    "image_sha256": "5e8f8a3896435806442a24c03067c87ae3e4bf6187769374f9fc188693bb5c69"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-05.md": {
+    "sha256": "896af75adeb707d8289ac797f8b53a1d673020244d5cb7aa726b3f711d957889",
+    "image_sha256": "edff02e4f6386f900315bd77bc7dcd1ac388543a21fc98a7ed51bf6ebe4afcf3"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-06.md": {
+    "sha256": "5c5abadfb5822c27734dc3e0885311ec07575276a6e70469337cbf95ebef303c",
+    "image_sha256": "74fe0b8fa9681aded7fc12c076e4646cd8f3a660213308b85b211bcb98e8fb39"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-07.md": {
+    "sha256": "48c9288589a0574629a9fe621b62f01448b9f644819f86d45304e69f5588d782",
+    "image_sha256": "6de4d7e00d5e64531fde0902996bffca1615b4480f8dc27084105d13094b6e6d"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-08.md": {
+    "sha256": "e2692e724cfc270650137a761828e2a406d0faa614caaf21ac942d4531b158c5",
+    "image_sha256": "d87e3192c9a36e9b7806637c28df4d1774707282e9d24c4ef13fb68fe3e317d6"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-09.md": {
+    "sha256": "d9759777bf11a4e0cf58d1df95a5e75c1ff13b994c825420f687bdb0ec8aa80d",
+    "image_sha256": "65c656a49ade53f3cad16c3b127abb4062095ab1308137b1822f80148c2705ac"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-10.md": {
+    "sha256": "23f69cbc2a80f28e423037ec94a09c821532af6788eee202440d95ab98bbec08",
+    "image_sha256": "d867beabee759cd867fcaf2620ae57246b27f8446080aacc2f66ae39594f3e2b"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-11.md": {
+    "sha256": "c9d4d88caa89d9b5021616fee7fd0a792561b936bbef22178199ba92e1a49de2",
+    "image_sha256": "545497e82b1349c64a0bf5a57f79a6f2f00003a4727f1d6248c5f9ce7c2f16fc"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-12.md": {
+    "sha256": "ac41dfa09f927cda0c77c15d1eb0e647e2f945955ed1aacf593f355ec86f62b3",
+    "image_sha256": "17793e016dda99b13cd335c4d8f0a3d2367722018deedf484133a930ed4191c4"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-13.md": {
+    "sha256": "5c71b85d4cad9cefc825bb42c2e032e0fe29467f5661dac5d2917757b5adac61",
+    "image_sha256": "0a0fb95cf498e95d40595d0be87637a7c808a42bc3e2e8a3aa2c2b89c6f33c6a"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-14.md": {
+    "sha256": "df30f87b4bb963ffaeab61678bde3c25a4acf5d4f0c888ad63f08246f7e8cf5c",
+    "image_sha256": "e4ddb44fdbd82b225228043973fbe4e55017b07ce919d8164b74e1753d2d5dd7"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-15.md": {
+    "sha256": "04edd9767a21c9f91340a13af56e348c30e5d6b8305aeea8d084a09ff79055f3",
+    "image_sha256": "d9bf6544f2b0751e184c1b02631a17270b660d5b9e1eeb92c10753598c2a154b"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-16.md": {
+    "sha256": "2bc068654be225387739d04458251ff8e6cbfc639046cdf00e65a0aee29e9ab6",
+    "image_sha256": "bc2513bf34abe6a82a87f441c70d99b4d68641cd8ae6ae2b705365dd4a1f9b5c"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-17.md": {
+    "sha256": "e56b7a5f6937722f5fe151d17c5721e53582a7c13b9172b778ef2226b80fc7a4",
+    "image_sha256": "df57c2df6cc215a6d92d13330467811d9869371a2a7a1f4dd4abbed95796d157"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-18.md": {
+    "sha256": "d6d7ea737d51c2c5f759a7d7db1b9b8507de55f5398574f4d69a3d485ed13142",
+    "image_sha256": "03c46cac7f65d7f6df2f02abb2bfc72cde2a96e8d9bf1d4868a4c5b95028636b"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-19.md": {
+    "sha256": "c569977f0c74ddb8a37e65663441b96e31bea3dc9ac59fbd6cc5ef6d21677e18",
+    "image_sha256": "bbd396dde723f23f8a10113d59c54aa9cc3eb8c8a18944ef0d833bcf15c9e848"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-20.md": {
+    "sha256": "a5ea7e292df12ab055730c72458dfec68316f9b00a3684ba8fa5d0ad4a871dd9",
+    "image_sha256": "f456cb9a42340c0b56e69f82124763dba2ea5d71f92f7ecff11b70a5c0a763f6"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-21.md": {
+    "sha256": "d4410fd36d11235fd828b063df1a2f47b5008f79c6d5df842b9516d3ada84d3a",
+    "image_sha256": "3317719d34c152bb78cea881c388594498cc8749d4ff21f7f728482488fa54bd"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-22.md": {
+    "sha256": "98fa5b886971133eca38caf3ef113cbbbea3ae6032601ebdbf2c6a4e069a0b08",
+    "image_sha256": "6893a78632a27c8e8685df8b44e1f4351932c62bf1268076c0e63fea963e0436"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-23.md": {
+    "sha256": "d534d2d596907465cf45f6eadb3b5d639e1febde6fdd767cf4994ab3141b478e",
+    "image_sha256": "730fbefa678be4e46ac262358c1c25a670bdde9f6271fd12bd51aed5f50af47e"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-24.md": {
+    "sha256": "10b57ed83fe886be1072e5cd48131d6afcf047d9ac774daef278b71f071a9a1f",
+    "image_sha256": "72a19bbef9d6da8542790655c6778e038a6c456b0ae7a88db212bf8a832eb502"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-25.md": {
+    "sha256": "141733d52b34d7b1a7ccc2d06339fde59bcd9d36251bf852adf96382eb174c22",
+    "image_sha256": "dc7e9dd63b988657e3d64cd6bf88f527f984471b56ad2f57abe2a8970fe25819"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-26.md": {
+    "sha256": "593ae1ec71aeefe83d31523b98449780e5509da5989b7bdd927f899ff11cc560",
+    "image_sha256": "9df56ef4caade8c9566cd4ab9e4e954068c105c0645209fdbc31f2bebd5e7ef3"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-27.md": {
+    "sha256": "7ebb78be87cd38e976c75d037e991f2705d4398e7cc9fc04cfae64b00527c5c3",
+    "image_sha256": "1053706782ef14cd81a8432ccead0b8c621be4aa34ed57c4d6a2a82d7d385bac"
+  },
+  "data/rules/basic/shinmaku-rulebook/revisions/r001/page-28.md": {
+    "sha256": "1486d02c72811826cd64f9f2a8d3dc95714212abb5583044e4727a35b6cfc59c",
+    "image_sha256": "cf3631a99ecbe8fefbd30f1a6de232ca1646231e05ae2e5c336a523c926c597a"
+  }
+}

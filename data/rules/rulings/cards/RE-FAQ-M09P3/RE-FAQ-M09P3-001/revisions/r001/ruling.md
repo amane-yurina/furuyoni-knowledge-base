@@ -1,0 +1,24 @@
+---
+revision: "r001"
+verification: "extracted"
+edition: "saien"
+source: "furuyoni.sekiseiro.com/re/rules/faq.html"
+anchor: "m09p3"
+category: "cards"
+order: 174
+id: "RE-FAQ-M09P3-001"
+document_type: "ruling"
+subject: "「弛緩毒」"
+position: 277
+answers: 1
+---
+
+# 「弛緩毒」
+
+## Q
+
+Q：攻撃をした後に「弛緩毒」を使用することはできますか？
+
+## A
+
+A：はい、可能です。

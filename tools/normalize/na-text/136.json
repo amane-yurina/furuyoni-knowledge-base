@@ -1,0 +1,302 @@
+{
+  "na_05_oboro_a1_n_2.png": {
+    "name": "手裏剣",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-5",
+    "damage": "2/1",
+    "effect": "【常時】あなたの終了フェイズに両者の伏せ札が合計５枚以上あるならば、このカードを捨て札から手札に戻してもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a1_n_3.png": {
+    "name": "不意打ち",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "1-4",
+    "damage": "4/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可（通常札）\n【常時】この《攻撃》は-X/+0となる。Xは相手の伏せ札の枚数に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a1_n_3_s5.png": {
+    "name": "不意打ち",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "1-3",
+    "damage": "4/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可（通常札）\n【常時】この《攻撃》は-X/-Xとなる。Xは相手の伏せ札の枚数に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a1_s_4.png": {
+    "name": "神代枝",
+    "type": "行動/全力",
+    "category": "切札",
+    "cost": "0",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\nゲーム外 →1 自オーラ\nゲーム外 →1 自フレア\nこのカードを取り除き、切札「最後の結晶」を追加札から未使用で得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a1_s_4_ex1.png": {
+    "name": "最後の結晶",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "【常時】このカードは通常の方法では使用できない。あなたが初めて敗北するならば、代わりにこのカードを使用してもよい（消費は支払う）。\nダスト →1 自ライフ",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-05-oboro-A1-S-4"
+  },
+  "na_05_oboro_a1_s_4_ex1_s5.png": {
+    "name": "最後の結晶",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "【常時】このカードはこの効果でのみ使用できる。あなたが初めて敗北するならば、代わりにあなたのライフ全てをダストに送り、このカードを使用してもよい（消費は支払う）。手札を１枚伏せ札にし、\nダスト →1 自ライフ",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-05-oboro-A1-S-4"
+  },
+  "na_05_oboro_a2_cp_1.png": {
+    "name": "カスタムパーツA",
+    "type": "カスタムパーツ",
+    "category": "カスタムパーツ",
+    "effect": "壱　対応不可（《付与》）\n弐　対応不可（《攻撃》）\n参　対応不可（《行動》）\n肆　対応不可（通常札）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_cp_2.png": {
+    "name": "カスタムパーツB",
+    "type": "カスタムパーツ",
+    "category": "カスタムパーツ",
+    "effect": "壱　【常時】この《攻撃》は+0/+0となる。\n弐　【常時】この《攻撃》は+0/+1となる。\n参　【常時】この《攻撃》は+1/+0となる。\n肆　【常時】この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_cp_3.png": {
+    "name": "カスタムパーツC",
+    "type": "カスタムパーツ",
+    "category": "カスタムパーツ",
+    "effect": "壱　【攻撃後】ダスト →1 間合\n弐　【攻撃後】ダスト ↔1 間合\n参　【攻撃後】ダスト ↔1 間合\n肆　【攻撃後】ダスト ↔1 間合\nあなたは集中力を１得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_cp_4.png": {
+    "name": "カスタムパーツD",
+    "type": "カスタムパーツ",
+    "category": "カスタムパーツ",
+    "effect": "壱　【攻撃後】捨て札を１枚まで選び、それを伏せ札にする。\n弐　【攻撃後】伏せ札からカードを１枚まで選び、それを山札の底に置く。\n参　【攻撃後】伏せ札からカードを２枚まで選び、それらを好きな順で山札の底に置く。\n肆　【攻撃後】捨て札か伏せ札からカードを２枚まで選び、それらを好きな順で山札の底に置く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_mp_1.png": {
+    "name": "メインパーツX",
+    "type": "攻撃",
+    "category": "メインパーツ",
+    "range": "4-5",
+    "damage": "2/2",
+    "effect": "デジ設置",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_mp_2.png": {
+    "name": "メインパーツY",
+    "type": "攻撃",
+    "category": "メインパーツ",
+    "range": "3,6",
+    "damage": "2/1",
+    "effect": "デジ設置",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_mp_3.png": {
+    "name": "メインパーツZ",
+    "type": "攻撃",
+    "category": "メインパーツ",
+    "range": "0-2",
+    "damage": "1/0",
+    "effect": "デジ設置\n【攻撃後】相手がライフへのダメージを選んだならば、相手を畏縮させる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_n_1.png": {
+    "name": "ホロ苦無",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1,3,5",
+    "damage": "1/1",
+    "effect": "設置\n【攻撃後】パーツを１つ組み立てる。\n【常時】使用されたこのカードが捨て札になるならば、代わりに伏せ札にしてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_s_1.png": {
+    "name": "ギガ介",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-4",
+    "damage": "2/1",
+    "cost": "16",
+    "effect": "【常時】このカードの消費はあなたの伏せ札の枚数と組み立てられたパーツの数の合計だけ少なくなる。\n【攻撃後】攻撃「適正距離3-4、2/1」を３回行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_a2_s_3.png": {
+    "name": "朧文書：電子神渉",
+    "type": "行動/全力",
+    "category": "切札",
+    "cost": "0",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\nパーツを１つ組み立て、基本動作を１回まで行う。\n【使用済】山札を再構成する直前に、組み立てられているパーツが１つ以下になるように解体してもよい。そうした場合、パーツをX個組み立てる。Xは伏せ札の枚数の半分（切り上げ）に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_1.png": {
+    "name": "鋼糸",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "2/2",
+    "effect": "設置",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_2.png": {
+    "name": "影菱",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2",
+    "damage": "2/1",
+    "effect": "設置　対応不可\n【常時】このカードを伏せ札から使用したならば、この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_2_s2.png": {
+    "name": "影菱",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2",
+    "damage": "2/1",
+    "effect": "設置　対応不可\n【攻撃後】このカードを伏せ札から使用したならば、相手の手札を見てその中から１枚を選び、それを伏せ札にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_3.png": {
+    "name": "斬撃乱舞",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "2-4",
+    "damage": "3/2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【常時】相手がこのターン中にオーラへのダメージを受けているならば、この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_4.png": {
+    "name": "忍歩",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "設置\n間合 ↔1 ダスト\nこのカードを伏せ札から使用したならば、伏せ札から設置を持つカードを１枚使用してもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_4_s3.png": {
+    "name": "忍歩",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "設置\nダスト →1 間合\nこのカードを伏せ札から使用したならば、伏せ札から設置を持つカードを１枚使用してもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_5.png": {
+    "name": "誘導",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n設置　以下から１つを選ぶ。\n・間合 →1 相オーラ\n・相オーラ →1 相フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_6.png": {
+    "name": "分身の術",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n伏せ札から《全力》でないカードを１枚選び、そのカードを使用する。その後、そのカードが捨て札にあるならば捨て札からもう１回使用する。《攻撃》カードが使用されたならばそれらの《攻撃》は対応不可を得る（2回ともに対応不可を得る）。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_n_7.png": {
+    "name": "生体活性",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "4",
+    "effect": "隙　設置\n【破棄時】あなたの使用済の切札を１枚選び、それを未使用に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_s_1.png": {
+    "name": "熊介",
+    "type": "攻撃/全力",
+    "category": "切札",
+    "range": "3-4",
+    "damage": "2/2",
+    "cost": "4",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【攻撃後】攻撃「適正距離3-4、2/2」をX回行う。Xはあなたの伏せ札の枚数に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_s_2.png": {
+    "name": "鳶影",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n伏せ札から《全力》でないカードを１枚選び、そのカードを使用してもよい。この際、このカードが対応している《攻撃》があるならば、使用されたカードはそれに対応しているものと扱う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_s_2_s3.png": {
+    "name": "鳶影",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "4",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n伏せ札から《全力》でないカードを１枚選び、そのカードを使用してもよい。この際、このカードが対応している《攻撃》があるならば、使用されたカードはそれに対応しているものと扱う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_s_3.png": {
+    "name": "虚魚",
+    "type": "行動",
+    "category": "切札",
+    "cost": "4",
+    "effect": "【使用済】あなたは１回の再構成に対して、設置を持つカードを任意の枚数、任意の順で使用できる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_s_3_s8_2.png": {
+    "name": "虚魚",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "3",
+    "cost": "2",
+    "effect": "【展開時】あなたは捨て札を好きな枚数だけ伏せ札にする。\n【展開中】あなたが伏せ札から使用するカードの矢印は両矢印（↔）になる。\n【展開中/使用済】山札を再構成する直前に設置を持つ《攻撃》でないカードを追加で１枚伏せ札から使用できる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_s_4.png": {
+    "name": "壬蔓",
+    "type": "行動",
+    "category": "切札",
+    "cost": "0",
+    "effect": "相オーラ →1 自フレア\n【再起】あなたのフレアが０である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_05_oboro_o_s_4_s3.png": {
+    "name": "壬蔓",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-7",
+    "damage": "1/1",
+    "cost": "0",
+    "effect": "【攻撃後】\nダスト →1 自フレア\n【再起】あなたのフレアが０である。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "na_07_shinra_a1_n_2.png": {
+    "name": "真言",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\nこのカードを対応で使用したならば、計略を実行し、次の計略を準備する。\n神算　相手の山札が３枚以上ならば、相手のライフに１ダメージを与える。\n鬼謀　相手の山札が３枚以下ならば、相手のオーラに２ダメージを与える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_a1_n_7.png": {
+    "name": "使徒",
+    "type": "付与/全力",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開時/破棄時】計略を実行し、次の計略を準備する。\n神算　攻撃「適正距離1,3,5、2/2、不可避」を行う。\n鬼謀　攻撃「適正距離0,2,4、2/2、不可避」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_a1_n_7_s8_2.png": {
+    "name": "使徒",
+    "type": "付与/全力",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開時】集中力を１支払い、計略を準備してもよい。\n【展開時/破棄時】計略を実行し、次の計略を準備する。\n神算　攻撃「適正距離0,2,4、2/1、不可避、【攻撃後】相手は手札から１枚と捨て札か伏せ札から１枚を選び、それらを山札の底に任意の順番で置く」を行う。\n鬼謀　攻撃「適正距離1,3,5、2/2、不可避、【攻撃後】相手の山札の上から１枚を捨て札にして、１枚を伏せ札にする」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_a1_n_7_s9.png": {
+    "name": "使徒",
+    "type": "付与/全力",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開時】集中力を１支払い、計略を準備してもよい。\n【展開時/破棄時】計略を実行し、次の計略を準備する。\n神算　攻撃「適正距離1,3,5、2/2、不可避、【攻撃後】相手は相手の手札から１枚を選び、山札の底に置く」を行う。\n鬼謀　攻撃「適正距離0,2,4、2/2、不可避、【攻撃後】相手の山札の上から１枚を捨て札にして、１枚を伏せ札にする」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_a1_s_3.png": {
+    "name": "全知経典",
+    "type": "攻撃/全力",
+    "category": "切札",
+    "range": "0-5",
+    "damage": "2/2",
+    "cost": "4",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可\n【攻撃後】あなたは手札と伏せ札を好きな枚数だけ捨て札にする。その後、捨て札にあるカードから任意の数の計略を、任意の順で実行する。それら全てを解決し終えたら、次の計略を準備する。\n（神算を選んでいたら全て神算で実行する）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_1.png": {
+    "name": "立論",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-7",
+    "damage": "2/-",
+    "effect": "【常時】相手の山札に２枚以上のカードがあるならば、この《攻撃》はダメージを与える代わりに山札の上から２枚を伏せ札にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_2.png": {
+    "name": "反論",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-7",
+    "damage": "1/-",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】対応した切札でなく、オーラへのダメージが３以上である《攻撃》のダメージを打ち消す。\n【攻撃後】相手はカードを１枚引く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_2_s10.png": {
+    "name": "反論",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "2-7",
+    "damage": "1/-",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】対応した切札でなく、オーラへのダメージが「-」でない《攻撃》のダメージを打ち消す。\n【攻撃後】相手はカードを１枚引く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_3.png": {
+    "name": "詭弁",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "3-8",
+    "damage": "-/1",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【攻撃後】計略を実行し、次の計略を準備する。\n神算　相手の山札の上から３枚を伏せ札にする。\n鬼謀　相手の捨て札にあるカードを１枚選び、それを使用してもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_4.png": {
+    "name": "引用",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "相手の手札を見て、《攻撃》カードを１枚選んでもよい。そうした場合、そのカードを使用するか伏せ札にする。その後、そのカードが《全力》を持つならば現在のフェイズを終了する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_5.png": {
+    "name": "煽動",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n計略を実行し、次の計略を準備する。\n神算　ダスト →1 間合\n鬼謀　間合 →1 相オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_6.png": {
+    "name": "壮語",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "【破棄時】計略を実行し、次の計略を準備する。\n神算　あなたの集中力は１増加し、このカードを山札の一番上に置く。\n鬼謀　相手は手札が２枚以上ならば、手札を１枚になるまで捨て札にする。相手の集中力は０になる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_6_s3.png": {
+    "name": "壮語",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "【破棄時】計略を実行し、次の計略を準備する。\n神算　あなたは集中力を１得て、このカードを山札の一番上に置く。\n鬼謀　相手の手札が１枚以下ならば、相手を畏縮させ、相手はカードを３枚引き、相手は手札を２枚捨て札にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_n_7.png": {
+    "name": "論破",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "4",
+    "effect": "【展開時】相手の捨て札にあるカードを１枚選び、このカードの下に封印する。\n【破棄時】このカードに封印されたカードを相手の捨て札に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_s_1.png": {
+    "name": "完全論破",
+    "type": "行動",
+    "category": "切札",
+    "cost": "4",
+    "effect": "相手の捨て札にあるカードを１枚選び、このカードの下に封印する。\n（ゲーム中に戻ることはない）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_s_1_s6.png": {
+    "name": "完全論破",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "相手の捨て札にあるカードを１枚選び、このカードの下に封印する。\n（ゲーム中に戻ることはない）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_s_2.png": {
+    "name": "皆式理解",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "計略を実行し、次の計略を準備する。\n神算　あなたの付与札を１枚選ぶ。その上に桜花結晶をX個までダストから置く。Xは選ばれた付与札の納の値に等しい。\n鬼謀　切札でない相手の付与札を１枚選ぶ。その上の桜花結晶全てをダストに置く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_s_2_s2.png": {
+    "name": "皆式理解",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "計略を実行し、次の計略を準備する。\n神算　あなたの捨て札または使用済の切札から、消費を支払わずに《付与》カード１枚を使用する。そのカードが《全力》ならば現在のフェイズを終了する。\n鬼謀　切札でない相手の付与札を１枚選ぶ。その上の桜花結晶全てをダストに送る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_s_3.png": {
+    "name": "天地反駁",
+    "type": "付与/全力",
+    "category": "切札",
+    "capacity": "5",
+    "cost": "2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】あなたの《攻撃》のオーラへのダメージとライフへのダメージを入れ替える。\n（ダメージの入れ替えは、ダメージの増減より先に適用される）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_07_shinra_o_s_4.png": {
+    "name": "森羅判証",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "6",
+    "cost": "6",
+    "effect": "【展開時】ダスト →2 自ライフ\n【展開中】あなたの他の付与札が破棄された時、相手のライフに１ダメージを与える。\n【破棄時】あなたは敗北する。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

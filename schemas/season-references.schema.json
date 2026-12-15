@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "status",
+    "versions",
+    "unknown"
+  ],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "partial",
+        "unknown",
+        "unavailable",
+        "confirmed",
+        "provisional"
+      ]
+    },
+    "versions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^r[0-9]{3}$"
+      }
+    },
+    "unknown": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "na_11_thallya_a1_n_5.png": {
+    "name": "Quick Change",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開時】あなたの燃焼済の造花結晶を１つ回復する。その後、追加札にあるTransFormカードを１枚選び、このカードの下に封印する（変形時効果は解決されない）。\n【展開中】このカードに封印されたカードの追加基本動作、常時を有効にする。\n【破棄時】このカードに封印されたカードを追加札に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_a1_s_1.png": {
+    "name": "BlackBox NEO",
+    "type": "行動",
+    "category": "切札",
+    "cost": "1",
+    "effect": "終端\nあなたの燃焼済の造花結晶を１つ回復する。その後、あなたが燃焼済の造花結晶を持たないならば、このカードの上にダストから桜花結晶を１つ置く。２つになったらこのカードの上の桜花結晶をダストに送るとともに、あなたのマシンはTransFormする。\n【再起】あなたのマシンにある造花結晶が３個以下である。または、このターンにあなたのマシンがTransFormしている。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_a1_s_2.png": {
+    "name": "OMNIS-Blaster",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-10",
+    "damage": "X/X",
+    "cost": "X",
+    "effect": "【常時】XはあなたのマシンがこのゲームでTransFormした回数に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_a1_tf_1.png": {
+    "name": "Form: KINNARI",
+    "type": "TransForm",
+    "category": "TransForm",
+    "effect": "フォルム：キンナリー\n変形時　相手は山札をすべて伏せ札にする。\n常時：Zeta-Voice\n相手が山札を再構成したとき、その解決後に攻撃「適正距離2,4,6、2/2」を行ってもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_a1_tf_3.png": {
+    "name": "Form: ASURA",
+    "type": "TransForm",
+    "category": "TransForm",
+    "effect": "フォルム：アスラ\n変形時　相手は手札を１枚捨て札にし、相手の山札の上から１枚を捨て札にする。\n追加基本動作：Sigma-Drive\n攻撃「適正距離1,3,5、3/2【攻撃後】あなたは畏縮する。」を行う。この基本動作は１ターンに１回だけ行える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_a1_tf_3_s6.png": {
+    "name": "Form: ASURA",
+    "type": "TransForm",
+    "category": "TransForm",
+    "effect": "フォルム：アスラ\n変形時　相手は伏せ札から１枚を選び、それを捨て札にする。これをもう１回繰り返す。\n追加基本動作：Sigma-Drive\n攻撃「適正距離3,5、3/2、【攻撃後】あなたは畏縮する。」を行う。この基本動作は１ターンに１回だけ行える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_a1_tf_4.png": {
+    "name": "Form: DEVA",
+    "type": "TransForm",
+    "category": "TransForm",
+    "effect": "フォルム：デーヴァ\n変形時　あなたの燃焼済の造花結晶を２つ回復し、基本動作《纏い》を２回行う。\n常時：Phi-Cycle\n相手の捨て札にあるカードの枚数が０でない２の倍数になるたびに、あなたは集中力を１得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_1.png": {
+    "name": "Burning Steam",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-5",
+    "damage": "2/1",
+    "effect": "【攻撃後】騎動を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_2.png": {
+    "name": "Waving Edge",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-3",
+    "damage": "3/1",
+    "effect": "燃焼\n【攻撃後】騎動を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_2_s9_5.png": {
+    "name": "Waving Edge",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-4",
+    "damage": "3/1",
+    "effect": "燃焼\n【攻撃後】基本動作を１回まで行い、騎動を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_3.png": {
+    "name": "Shield Charge",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1",
+    "damage": "3/2",
+    "effect": "燃焼\n【常時】この《攻撃》のダメージにより移動する桜花結晶は、ダストやフレアでなく間合に動かす。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_4.png": {
+    "name": "Steam Cannon",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "2-8",
+    "damage": "3/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n燃焼",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_4_s8_2.png": {
+    "name": "Steam Cannon",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-7",
+    "damage": "1/1",
+    "effect": "燃焼\n全力化：【常時】この《攻撃》は距離拡大（近１）と距離拡大（遠１）を得て、+2/+2となる。\n【攻撃後】全力化していないならば、あなたの燃焼済の造花結晶を２つ回復する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_5.png": {
+    "name": "Stunt",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "相手を畏縮させる。\n自オーラ →2 自フレア",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_6.png": {
+    "name": "Roaring",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "コストとして、あなたのマシンにある造花結晶を２つ燃焼済にしても良い。そうした場合、あなたは集中力を１得て、相手は集中力を１失い、相手を畏縮させる。\nコストとして、集中力を２支払ってもよい。そうした場合、あなたの燃焼済の造花結晶を３つ回復する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_n_7.png": {
+    "name": "Turbo Switch",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n燃焼\n騎動を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_s_1.png": {
+    "name": "Alpha-Edge",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "1,3,5,7",
+    "damage": "1/1",
+    "cost": "1",
+    "effect": "【即再起】あなたが騎動により間合を変化させる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_s_2.png": {
+    "name": "Omega-Burst",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "4",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\nあなたの燃焼済の造花結晶を全て回復する。\n対応した、オーラへのダメージが「-」またはX以下の《攻撃》を打ち消す。Xはこのカードにより回復した造花結晶の個数に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_s_3.png": {
+    "name": "Thallya's Masterpiece",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "【使用済】あなたが騎動を行うたびに\nダスト ↔1 間合\nを行ってもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_s_3_s3.png": {
+    "name": "Thallya's Masterpiece",
+    "type": "行動",
+    "category": "切札",
+    "cost": "1",
+    "effect": "【使用済】あなたのターンに、あなたが基本動作以外の方法で騎動を行い、間合を変化させるたびに\nダスト ↔1 間合\nを行ってもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_s_3_s9_5.png": {
+    "name": "Thallya's Masterpiece",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "3",
+    "cost": "2",
+    "effect": "【展開中】あなたが造花結晶を燃焼させるならば、マシンから燃焼済に移動させるのではなく、燃焼済からマシンに移動させる。\n（燃焼済の造花結晶が不足していたら燃焼できない）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_s_4.png": {
+    "name": "Julia's BlackBox",
+    "type": "行動/全力",
+    "category": "切札",
+    "cost": "0",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\nあなたのマシンに造花結晶がないならば、あなたのマシンはTransFormし、あなたの燃焼済の造花結晶を２つ回復する。そうでない場合、このカードを未使用に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_s_4_s3.png": {
+    "name": "Julia's BlackBox",
+    "type": "行動/全力",
+    "category": "切札",
+    "cost": "2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\nあなたのマシンに造花結晶がないならば、あなたのマシンはTransFormし、あなたの燃焼済の造花結晶を２つ回復する。そうでない場合、このカードを未使用に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_tf_1.png": {
+    "name": "Form: YAKSHA",
+    "type": "TransForm",
+    "category": "TransForm",
+    "effect": "フォルム：ヤクシャ\n変形時　相手は手札を全て伏せ札にし、相手の集中力は０になり、相手を畏縮させる。\n常時　あなたのマシンに造花結晶がないならば、あなたは基本動作を行えない。\n追加基本動作：Beta-Edge\n攻撃「適正距離2,4,6,8、2/1、【攻撃後】騎動を行う」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_tf_1_s2.png": {
+    "name": "Form: YAKSHA",
+    "type": "TransForm",
+    "category": "TransForm",
+    "effect": "フォルム：ヤクシャ\n変形時　相手は次の開始フェイズにカードを１枚しか引けない。相手を畏縮させる。\n常時　あなたのマシンに造花結晶がないならば、あなたは基本動作を行えない。\n追加基本動作：Beta-Edge\n攻撃「適正距離2,4,6,8、2/1、【攻撃後】騎動を行う」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_tf_2.png": {
+    "name": "Form: NAGA",
+    "type": "TransForm",
+    "category": "TransForm",
+    "effect": "フォルム：ナーガ\n変形時　相手のフレアが３以上ならば、フレアが２になるように桜花結晶をダストへと移動させる。\n追加基本動作：Gamma-Ray\n相手の山札の一番上のカードを相手の捨て札に置く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_11_thallya_o_tf_3.png": {
+    "name": "Form: GARUDA",
+    "type": "TransForm",
+    "category": "TransForm",
+    "effect": "フォルム：ガルーダ\n変形時　カードを２枚引く。このターンの間、手札の上限が無くなる。\n追加基本動作：Delta-Wing\n現在の間合が７以下ならば、\nダスト →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

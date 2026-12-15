@@ -1,0 +1,173 @@
+{
+  "na_03_himika_a1_n_2.png": {
+    "name": "火炎流",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-3",
+    "damage": "2/1",
+    "effect": "【常時】連火―このカードがこのターンに使用した３枚目以降のカードならば、この《攻撃》は+0/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_a1_n_5.png": {
+    "name": "殺意",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "あなたの手札が０枚ならば、\n相オーラ →2 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_a1_s_2.png": {
+    "name": "炎天・紅緋弥香",
+    "type": "攻撃/全力",
+    "category": "切札",
+    "range": "0-6",
+    "damage": "X/X",
+    "cost": "7",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可\n【常時】Xは７から現在の間合を引いた値に等しい。\n【攻撃後】あなたは敗北する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_a1_s_2_s6_2.png": {
+    "name": "炎天・紅緋弥香",
+    "type": "攻撃/全力",
+    "category": "切札",
+    "range": "0-7",
+    "damage": "X/X",
+    "cost": "5",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n対応不可\n【常時】Xは８から現在の間合を引いた値に等しい。\n【攻撃後】あなたは敗北する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_1.png": {
+    "name": "シュート",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-10",
+    "damage": "2/1",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_2.png": {
+    "name": "ラピッドファイア",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "7-8",
+    "damage": "2/1",
+    "effect": "【常時】連火―このカードがこのターンに使用した３枚目以降のカードならば、この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_2_s4.png": {
+    "name": "ラピッドファイア",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "6-8",
+    "damage": "2/1",
+    "effect": "【常時】連火―このカードがこのターンに使用した３枚目以降のカードならば、この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_3.png": {
+    "name": "マグナムカノン",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "5-8",
+    "damage": "3/2",
+    "effect": "【攻撃後】\n自ライフ →1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_4.png": {
+    "name": "フルバースト",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "5-9",
+    "damage": "3/1",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【常時】この《攻撃》がダメージを与えるならば、相手は片方を選ぶのではなく両方のダメージを受ける。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_5.png": {
+    "name": "バックステップ",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "カードを１枚引く。\nダスト →1 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_6.png": {
+    "name": "バックドラフト",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "相手を畏縮させる。\n連火―このカードがこのターンに使用した３枚目以降のカードならば、このターンにあなたが次に行う他のメガミによる《攻撃》を+1/+1する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_6_s10_2.png": {
+    "name": "バックドラフト",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "相手を畏縮させる。\n連火―このカードがこのターンに使用した３枚目以降のカードならば、このターンにあなたが次に行う他のメガミによるオーラへのダメージが３以下の《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_6_s5.png": {
+    "name": "バックドラフト",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "相手を畏縮させる。\n連火―このカードがこのターンに使用した３枚目以降のカードならば、このターンにあなたが次に行う他のメガミによるオーラへのダメージが「-」でない《攻撃》を+1/+1する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_n_7.png": {
+    "name": "スモーク",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "【展開中】カードの矢印（→）により間合にある桜花結晶は移動しない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_s_1.png": {
+    "name": "レッドバレット",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "5-10",
+    "damage": "3/1",
+    "cost": "0",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_s_2.png": {
+    "name": "クリムゾンゼロ",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "0-2",
+    "damage": "2/2",
+    "cost": "5",
+    "effect": "【常時】この《攻撃》がダメージを与えるならば、相手は片方を選ぶのではなく両方のダメージを受ける。\n【常時】現在の間合が０ならば、この《攻撃》は対応不可を得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_s_3.png": {
+    "name": "スカーレットイマジン",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "カードを２枚引く。その後、あなたは手札を１枚伏せ札にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_03_himika_o_s_4.png": {
+    "name": "ヴァーミリオンフィールド",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "連火―このカードがこのターンに使用した３枚目以降のカードならば、\nダスト →2 間合\n【再起】あなたの手札が０枚である。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

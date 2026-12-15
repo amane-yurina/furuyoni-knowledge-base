@@ -1,0 +1,24 @@
+---
+revision: "r001"
+verification: "extracted"
+edition: "saien"
+source: "furuyoni.sekiseiro.com/re/rules/faq.html"
+anchor: "m10a1s3"
+category: "cards"
+order: 190
+id: "RE-FAQ-M10A1S3-004"
+document_type: "ruling"
+subject: "「らすとりさーち」"
+position: 345
+answers: 1
+---
+
+# 「らすとりさーち」
+
+## Q
+
+Q：「らすとりさーち」が使用済です。同一ターンに2回山札の再構成を行いました。終了フェイズに「らすとりさーち」は何回使用できますか？
+
+## A
+
+A：2回です。

@@ -1,0 +1,326 @@
+{
+  "na_00_hajimari_a_n_1.png": {
+    "name": "投射",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "5-9",
+    "damage": "3/1",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "1"
+  },
+  "na_00_hajimari_a_n_2.png": {
+    "name": "脇斬り",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "2/2",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "3"
+  },
+  "na_00_hajimari_a_n_3.png": {
+    "name": "牽制",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-3",
+    "damage": "2/1",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "3"
+  },
+  "na_00_hajimari_a_n_4.png": {
+    "name": "背中刺し",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1",
+    "damage": "3/2",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "1"
+  },
+  "na_00_hajimari_a_n_5.png": {
+    "name": "二刀一閃",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "4/2",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "2"
+  },
+  "na_00_hajimari_a_n_6.png": {
+    "name": "歩法",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "集中力を１得る。\n間合 ↔1 ダスト",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "2"
+  },
+  "na_00_hajimari_a_n_7.png": {
+    "name": "潜り",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n間合 →1 ダスト",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "1"
+  },
+  "na_00_hajimari_a_n_8.png": {
+    "name": "患い",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n対応した《攻撃》は-1/+0となる。\n相手を畏縮させる（相手の集中力カードに畏縮トークンを置く。相手は次に集中力を得る際に得られず、代わりに畏縮トークンを取り除く）。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": null
+  },
+  "na_00_hajimari_a_n_9.png": {
+    "name": "陰の罠",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "隙（あなたが再構成以外でライフへと１以上のダメージを受けたら、このカードの破棄時効果は失敗する。この上の桜花結晶は全てダストに送られ、このカードは伏せ札となる）\n【破棄時】攻撃「適正距離2-3、3/2、対応不可」を行う。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": null
+  },
+  "na_00_hajimari_a_s_1.png": {
+    "name": "数多ノ刃",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "1-2",
+    "damage": "4/3",
+    "cost": "5",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_a_s_2.png": {
+    "name": "闇凪ノ声",
+    "type": "行動",
+    "category": "切札",
+    "cost": "4",
+    "effect": "カードを２枚引く。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_a_s_3.png": {
+    "name": "苦ノ外套",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n対応した《攻撃》は-2/+0となる。\n相オーラ →2 ダスト",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_a_s_4.png": {
+    "name": "奪イノ茨",
+    "type": "行動/全力",
+    "category": "切札",
+    "cost": "1",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n相手は手札を全て捨て札にし、集中力が０になる。\n（再起：あなたの終了フェイズに条件を満たしていたら、使用済から未使用に戻る）\n再起　ダストが10以上である。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_b_n_1.png": {
+    "name": "花弁刃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "-/1",
+    "effect": "（相手はオーラへのダメージを選べない）",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "1"
+  },
+  "na_00_hajimari_b_n_2.png": {
+    "name": "桜刀",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "3/1",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "2"
+  },
+  "na_00_hajimari_b_n_3.png": {
+    "name": "瞬霊式",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "5",
+    "damage": "3/2",
+    "effect": "対応不可（この《攻撃》は対応されない）",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "1"
+  },
+  "na_00_hajimari_b_n_4.png": {
+    "name": "返し斬り",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "2/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】このカードを対応で使用したならば、\nダスト →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "2"
+  },
+  "na_00_hajimari_b_n_5.png": {
+    "name": "歩法",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "集中力を１得る。\n間合 ↔1 ダスト",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "1"
+  },
+  "na_00_hajimari_b_n_6.png": {
+    "name": "桜寄せ",
+    "type": "行動/対応",
+    "category": "通常札",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n相オーラ →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "3"
+  },
+  "na_00_hajimari_b_n_7.png": {
+    "name": "光輝収束",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\nダスト →2 自オーラ\nダスト →1 自フレア",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "3"
+  },
+  "na_00_hajimari_b_n_8.png": {
+    "name": "光の刃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-5",
+    "damage": "X/1",
+    "effect": "超克（オーラへのダメージの上限は５である。しかし、超克を持っていればそれを突破し、ダメージの計算でオーラへのダメージを６以上にできる）\n【常時】Xはあなたのフレアに等しい。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": null
+  },
+  "na_00_hajimari_b_n_9.png": {
+    "name": "精霊連携",
+    "type": "付与/全力",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】あなたの《攻撃》は+1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": null
+  },
+  "na_00_hajimari_b_n_9_s5.png": {
+    "name": "精霊連携",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "3",
+    "effect": "終端（あなたはこのターン中はもうカードの使用と基本動作が行えない。あなたのターンならばそのままメインフェイズが終了し、相手のターンならばもう対応できない）\n【展開中】あなたの《攻撃》は+1/+0となる。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": null
+  },
+  "na_00_hajimari_b_s_1.png": {
+    "name": "光満ちる一刀",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-4",
+    "damage": "4/3",
+    "cost": "5",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_b_s_2.png": {
+    "name": "花吹雪の景色",
+    "type": "行動",
+    "category": "切札",
+    "cost": "4",
+    "effect": "相オーラ →2 間合",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_b_s_3.png": {
+    "name": "精霊たちの風",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "3",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n対応した切札でない《攻撃》を打ち消す。\nカードを１枚引く。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_b_s_4.png": {
+    "name": "煌めきの乱舞",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-5",
+    "damage": "2/2",
+    "cost": "2",
+    "effect": "（即再起：条件を満たしたら、直ちに使用済から未使用に戻る）\n即再起　あなたが２以上のライフへのダメージを受ける。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_b_s_4_s5.png": {
+    "name": "煌めきの乱舞",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3",
+    "damage": "2/2",
+    "cost": "2",
+    "effect": "不可避（対応により間合が外されてもこの攻撃は無効化されない）\n（即再起：条件を満たしたら、直ちに使用済から未使用に戻る）\n即再起　あなたが２以上のライフへのダメージを受ける。",
+    "verification": "verified",
+    "review_method": "visual",
+    "corner_mark": "-"
+  },
+  "na_00_hajimari_chara_a.png": {
+    "name": "ウツロの欠片",
+    "type": "補助",
+    "category": "補助",
+    "effect": "先手\nはじまりの決闘",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_00_hajimari_chara_b.png": {
+    "name": "ホノカの欠片",
+    "type": "補助",
+    "category": "補助",
+    "effect": "後手\nはじまりの決闘",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_00_hajimari_message_a.png": {
+    "name": "ウツロからの言葉",
+    "type": "補助",
+    "category": "補助",
+    "effect": "はじまりの決闘\nまず手札を１枚伏せて、基本動作で１回前進。そして投射で、先手を取る……。\n相手が近づいてきたら、こっちも近づく。他の攻撃は、近づかないとだめ。\n間合２以下だと前進は離脱に変化する。だから間合１に入るにはカードを使わないとだめ。どうすればいいか、わかる……？\n山札がなくなったら、開始フェイズに再構成する。手札以外をぜんぶ混ぜて、新しい山札に。ライフに１ダメージ受けるから、やりすぎ注意。\nフレアが溜まってきたら切札を使う。「闇凪ノ声」は手札を２枚残した次のターンに再構成してから撃つといい感じ。\n投射 0 1 2 3 4 **5** **6** **7** **8** **9** 10\n脇斬り 0 1 **2** **3** 4 5 6 7 8 9 10\n牽制 0 **1** **2** **3** 4 5 6 7 8 9 10\n背中刺し 0 **1** 2 3 4 5 6 7 8 9 10\n二刀一閃 0 1 **2** **3** 4 5 6 7 8 9 10\n数多ノ刃 0 **1** **2** 3 4 5 6 7 8 9 10",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_00_hajimari_message_b.png": {
+    "name": "ホノカからの言葉",
+    "type": "補助",
+    "category": "補助",
+    "effect": "はじまりの決闘\nそれなりに近づかないと攻撃できません。前進して、間合５で使える攻撃を狙いましょう！\n２ターン目は手札１枚、集中力０で終わりましょう。３ターン目には全力カード、光輝収束を引けますよ！この形なら全力カードを使っても無駄なしですっ！\n間合２以下だと前進は離脱に変化します。間合４や５まで離れる時は、離脱とカードを組み合わせるとやりやすいですよ！\n山札がなくなったら開始フェイズに再構成です。手札以外は全部混ぜて新しい山札にします。ライフへの１ダメージには注意ですよっ！\nフレアが溜まってきたら切札チャンスですっ！「光満ちる一刀」はできれば間合４で撃ちましょう。手札を溜めてから「花吹雪の景色」を使えば、一気にトドメをさせますよっ！\n花弁刃 0 1 2 3 **4** **5** 6 7 8 9 10\n桜刀 0 1 2 **3** **4** 5 6 7 8 9 10\n瞬霊式 0 1 2 3 4 **5** 6 7 8 9 10\n返し斬り 0 1 2 **3** **4** 5 6 7 8 9 10\n光満ちる一刀 0 1 2 **3** **4** 5 6 7 8 9 10",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

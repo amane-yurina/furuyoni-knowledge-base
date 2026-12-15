@@ -1,0 +1,43 @@
+{
+  "source": "RE-20261106-BAN@r001",
+  "published_on": "2026-11-06",
+  "effective_from": null,
+  "formats": {
+    "完全戦": {
+      "cards": {
+        "status": "confirmed",
+        "items": []
+      },
+      "megami": {
+        "status": "unknown"
+      },
+      "pairs": {
+        "status": "unknown"
+      }
+    },
+    "起源戦": {
+      "cards": {
+        "status": "confirmed",
+        "items": []
+      },
+      "megami": {
+        "status": "unknown"
+      },
+      "pairs": {
+        "status": "unknown"
+      }
+    },
+    "古典戦": {
+      "cards": {
+        "status": "confirmed",
+        "items": []
+      },
+      "megami": {
+        "status": "unknown"
+      },
+      "pairs": {
+        "status": "unknown"
+      }
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "na_21_kamuwi_o_n_1.png": {
+    "name": "紅刃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3",
+    "damage": "3/1",
+    "effect": "〔+1〕【常時】この《攻撃》は+1/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_n_2.png": {
+    "name": "散華刃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "3/1",
+    "effect": "〔+1〕【攻撃後】相手のオーラが４以下ならば、相手のオーラに１ダメージを与える。\n【攻撃後】基本動作《纏い》を１回行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_n_2_s8_2.png": {
+    "name": "散華刃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "3-4",
+    "damage": "2/1",
+    "effect": "〔+1〕【常時】この《攻撃》は+1/+0となる。\n〔+1〕【攻撃後】相手のオーラが４以下ならば、\n相オーラ →1 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_n_3.png": {
+    "name": "四剣乱刃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-4",
+    "damage": "2/1",
+    "effect": "〔+1〕全力化：【攻撃後】攻撃「適正距離2-4、1/1」を３回行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_n_4.png": {
+    "name": "斬り払い",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "1-4",
+    "damage": "1/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n〔+1〕【攻撃後】対応した《攻撃》を打ち消す。その《攻撃》が切札ならば、禁忌ゲージを２上げる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_n_4_s7_2.png": {
+    "name": "斬り払い",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "1-4",
+    "damage": "1/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【常時】このカードは対応でしか使用できない。\n〔+2〕【攻撃後】対応した《攻撃》のダメージを打ち消す。その《攻撃》が《全力》または切札であるなら禁忌ゲージを２上げる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_n_5.png": {
+    "name": "棘縫い",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "現在の間合に応じて以下を行う。\n５以上…間合 →2 ダスト\n２以上４以下…このターンにあなたが次に行う他のメガミによる切札でない《攻撃》は+1/+0となり、対応不可（通常札）を得る。\n１以下…ダスト →2 間合",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_n_6.png": {
+    "name": "血晶乱流",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n以下から異なる２つを選び、上から順に行う。\n・攻撃「適正距離5-9、4/1」を行う。\n・現在の間合が５以上ならば、\n間合 →2 ダスト\n・攻撃「適正距離2-4、2/2」を行う。\n・ダスト →2 自オーラ",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_n_7.png": {
+    "name": "血飛沫",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "〔+1〕【展開時】攻撃「適正距離3、2/2、不可避」を行う。\n隙\n【展開中】相手のオーラへと桜花結晶が移動するならば、それは代わりにダストへと移動する。そうした場合、このカードの上から桜花結晶を１つダストに送る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_s_1.png": {
+    "name": "灯",
+    "type": "行動",
+    "category": "切札",
+    "cost": "4",
+    "effect": "〔+2〕あなたのフレアが２以上ならば、フレアが１になるように桜花結晶をダストに送る。\n追加札から「暁」を未使用で得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_s_1_ex1.png": {
+    "name": "暁",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-7",
+    "damage": "6/4",
+    "cost": "6",
+    "effect": "超克\n【常時】この《攻撃》が通常札に対応されたならば、それを解決する代わりに捨て札に置き、この《攻撃》を-1/+0する。切札に対応されたならば、それを解決する代わりに使用済にし、この《攻撃》を-1/-1する。\n【攻撃後】このカードを取り除く。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-21-kamuwi-O-S-1"
+  },
+  "na_21_kamuwi_o_s_1_s10_2.png": {
+    "name": "灯",
+    "type": "行動",
+    "category": "切札",
+    "cost": "5",
+    "effect": "〔+4〕あなたのフレアにある桜花結晶全てをダストに送る。追加札から「暁」を未使用で得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_s_1_s7_2.png": {
+    "name": "灯",
+    "type": "行動",
+    "category": "切札",
+    "cost": "5",
+    "effect": "〔+3〕あなたのフレアにある桜花結晶全てをダストに送り、あなたのライフに１ダメージを与える。\n追加札から「暁」を未使用で得る。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_s_2.png": {
+    "name": "阡",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "4",
+    "cost": "3",
+    "effect": "〔+1〕【展開時】攻撃「適正距離3-4、3/3、対応不可（通常札）」を行う。\n【常時】このカードの上に桜花結晶が置かれているならば、あなたは勝利できない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_s_2_s7_2.png": {
+    "name": "阡",
+    "type": "付与",
+    "category": "切札",
+    "capacity": "4",
+    "cost": "3",
+    "effect": "〔+2〕【展開時】攻撃「適正距離3-4、3/3、対応不可（通常札）」を行い、あなたのライフに１ダメージを与える。\n【常時】このカードの上に桜花結晶が置かれているならば、あなたは勝利できない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_s_3.png": {
+    "name": "尸",
+    "type": "攻撃/対応",
+    "category": "切札",
+    "range": "0-6",
+    "damage": "0/0",
+    "cost": "1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】このターン中、このカードが対応した《攻撃》を行ったメガミのカードを相手が次に使用するならば、追加コストとして手札からそのメガミのカード１枚を捨て札にしなくてはならない。\n【即再起】あなたの禁忌ゲージが６の倍数になる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_s_4.png": {
+    "name": "理",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "【常時】あなたのライフが６以下でないと、このカードは使用できない。\nダスト →1 自ライフ\n【使用済】相手が《行動》の切札を使用するならば、追加コストとして手札から同一のメガミのカード１枚を捨て札にしなくてはならない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_21_kamuwi_o_s_4_s8_2.png": {
+    "name": "理",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "以下を３回まで選ぶ。同じものを複数回選んでもよい。\n・間合 →1 ダスト\n・あなたのライフが８以下ならば、あなたの禁忌ゲージを１上げる。そうした場合、\n自オーラ →1 自ライフ",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

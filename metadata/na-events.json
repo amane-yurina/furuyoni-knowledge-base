@@ -1,0 +1,68 @@
+{
+  "NA-event_cardlist-1@r001": {
+    "pdf": "data/tournament/NA/event_cardlist/original.pdf",
+    "image": "data/tournament/NA/event_cardlist/page-01.jpg",
+    "sha256": "dbf3d1da2882359cbcc56f6e87944e9817fe5caff176831432efed8e7ce2d55a",
+    "hash": "5c83ede919c319aa3bdec92d47b47eb92d2701c13278c4422261688e9771f1dc"
+  },
+  "NA-event_cardlist-2@r001": {
+    "pdf": "data/tournament/NA/event_cardlist/original.pdf",
+    "image": "data/tournament/NA/event_cardlist/page-02.jpg",
+    "sha256": "733250492d240e971ad87e834a20bdc79b38ea65ac280600bf1e0c5fdb8b4ee5",
+    "hash": "a418a1ae70ef59360073a8d294f5fb4c4920e17ca6bbd0c608b36ee518091921"
+  },
+  "NA-event_cardlist-3@r001": {
+    "pdf": "data/tournament/NA/event_cardlist/original.pdf",
+    "image": "data/tournament/NA/event_cardlist/page-03.jpg",
+    "sha256": "6d8cfdb50a71c3745cf6195d73c4584559f99432e49da9f787c904142009f64f",
+    "hash": "617b120306d002ca587320af124ca7437660c2c96c24abce0556b0ead27789d8"
+  },
+  "NA-event_cardlist-4@r001": {
+    "pdf": "data/tournament/NA/event_cardlist/original.pdf",
+    "image": "data/tournament/NA/event_cardlist/page-04.jpg",
+    "sha256": "fe3da9372d5c91294244e13d81b22b8089635c95243086168a71ec021234bc29",
+    "hash": "90c5db90aca988acd1c42be27f515860ed080bcfb15f444db80a28efacc3e902"
+  },
+  "NA-event_cardlist-5@r001": {
+    "pdf": "data/tournament/NA/event_cardlist/original.pdf",
+    "image": "data/tournament/NA/event_cardlist/page-05.jpg",
+    "sha256": "c66903f3cbe29273460ccb8ff35ff2c0011ee35076a8dd74c11034e3817b6623",
+    "hash": "ff8ef99ea97809a09302cedaab575050a049d337b47d7ecb1d850cec200fd83b"
+  },
+  "NA-event_cardlist-6@r001": {
+    "pdf": "data/tournament/NA/event_cardlist/original.pdf",
+    "image": "data/tournament/NA/event_cardlist/page-06.jpg",
+    "sha256": "d232d95bfac7d8229dfad6d0a6d0f2e1194560e4ff4f74e2721d8e090d9f6118",
+    "hash": "dd9bd08f69b2d486151bda0d234fce6a044224fd15c04d82577e0419ab8d1441"
+  },
+  "NA-event_cardlist-7@r001": {
+    "pdf": "data/tournament/NA/event_cardlist/original.pdf",
+    "image": "data/tournament/NA/event_cardlist/page-07.jpg",
+    "sha256": "5f4c383ced4c1966fa36ed74330c3f4ca1e8c7eac84ab6dfa0e1afb403ae996c",
+    "hash": "79597123dd24a5eafe07f1449135d2215b42f3394a53135e6334131e311cd5bb"
+  },
+  "NA-event_cardlist_origins-1@r001": {
+    "pdf": "data/tournament/NA/event_cardlist_origins/original.pdf",
+    "image": "data/tournament/NA/event_cardlist_origins/page-01.jpg",
+    "sha256": "f74d8fdda3ebe4a25f8dbe6e8ab35e0c59dfab17830d589cc4698f914cf8e224",
+    "hash": "10b43927ce22358106400504d9ee75536fcafcfdd897077f9501aa8ea254423f"
+  },
+  "NA-event_cardlist_origins-2@r001": {
+    "pdf": "data/tournament/NA/event_cardlist_origins/original.pdf",
+    "image": "data/tournament/NA/event_cardlist_origins/page-02.jpg",
+    "sha256": "50c9ecb751835d512bd218f09f768d719a4d49a45e43541672711f33965b38b6",
+    "hash": "2f4511ddb94563bf61018753b4167550f071a5739f4634ccdfd882271de42683"
+  },
+  "NA-event_cardlist_origins-3@r001": {
+    "pdf": "data/tournament/NA/event_cardlist_origins/original.pdf",
+    "image": "data/tournament/NA/event_cardlist_origins/page-03.jpg",
+    "sha256": "dc8ffd28e6384db68678e0532ea358dbe6d36d580a2db0bc29bf2da9fcc8a34f",
+    "hash": "680a434e9e5e3519f829e5e986d0e7345b194b8f880622afa50835e84e756de7"
+  },
+  "NA-event_record-1@r001": {
+    "pdf": "data/tournament/NA/event_record/original.pdf",
+    "image": "data/tournament/NA/event_record/page-01.jpg",
+    "sha256": "2e1ebaeed054025589e3c132114aaa3009f312397b082878ba767bfa969eb0b7",
+    "hash": "f703507f922b222735102eb84e6c52c3c0fca1cb80488722a042f73ffd804791"
+  }
+}

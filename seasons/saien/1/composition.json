@@ -1,0 +1,522 @@
+{
+  "RE-01-yurina-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-5BABBCC4E5CD@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-01-yurina-O-N-1",
+      "RE-01-yurina-O-N-2",
+      "RE-01-yurina-O-N-3",
+      "RE-01-yurina-O-N-4",
+      "RE-01-yurina-O-N-5",
+      "RE-01-yurina-O-N-6",
+      "RE-01-yurina-O-N-7",
+      "RE-01-yurina-O-S-1",
+      "RE-01-yurina-O-S-2",
+      "RE-01-yurina-O-S-3",
+      "RE-01-yurina-O-S-4"
+    ]
+  },
+  "RE-01-yurina-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-6D2544AFA5E2@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-01-yurina-A1-N-1",
+      "RE-01-yurina-A1-N-6",
+      "RE-01-yurina-A1-S-2"
+    ]
+  },
+  "RE-01-yurina-another-2": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-09A8F71BC023@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-01-yurina-A2-N-3",
+      "RE-01-yurina-A2-N-7",
+      "RE-01-yurina-A2-S-1"
+    ]
+  },
+  "RE-02-saine-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-F8DC7F0D1BF8@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-02-saine-O-N-1",
+      "RE-02-saine-O-N-2",
+      "RE-02-saine-O-N-3",
+      "RE-02-saine-O-N-4",
+      "RE-02-saine-O-N-5",
+      "RE-02-saine-O-N-6",
+      "RE-02-saine-O-N-7",
+      "RE-02-saine-O-S-1",
+      "RE-02-saine-O-S-2",
+      "RE-02-saine-O-S-3",
+      "RE-02-saine-O-S-4"
+    ]
+  },
+  "RE-02-saine-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-4D4893F1C331@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-02/04-saine/tokoyo-A1-N-1/4",
+      "RE-02-saine-A1-N-6",
+      "RE-02-saine-A1-S-2"
+    ]
+  },
+  "RE-02-saine-another-2": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-9D9B6A4BE87B@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-02-saine-A2-N-2",
+      "RE-02-saine-A2-N-7",
+      "RE-02-saine-A2-S-3"
+    ]
+  },
+  "RE-03-himika-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-505F64216022@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-03-himika-O-N-1",
+      "RE-03-himika-O-N-2",
+      "RE-03-himika-O-N-3",
+      "RE-03-himika-O-N-4",
+      "RE-03-himika-O-N-5",
+      "RE-03-himika-O-N-6",
+      "RE-03-himika-O-N-7",
+      "RE-03-himika-O-S-1",
+      "RE-03-himika-O-S-2",
+      "RE-03-himika-O-S-3",
+      "RE-03-himika-O-S-4"
+    ]
+  },
+  "RE-03-himika-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-828672DE2AD3@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-03-himika-A1-N-2",
+      "RE-03-himika-A1-N-5",
+      "RE-03-himika-A1-S-2"
+    ]
+  },
+  "RE-04-tokoyo-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-C7F883B37B4E@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-04-tokoyo-O-N-1",
+      "RE-04-tokoyo-O-N-2",
+      "RE-04-tokoyo-O-N-3",
+      "RE-04-tokoyo-O-N-4",
+      "RE-04-tokoyo-O-N-5",
+      "RE-04-tokoyo-O-N-6",
+      "RE-04-tokoyo-O-N-7",
+      "RE-04-tokoyo-O-S-1",
+      "RE-04-tokoyo-O-S-2",
+      "RE-04-tokoyo-O-S-3",
+      "RE-04-tokoyo-O-S-4"
+    ]
+  },
+  "RE-04-tokoyo-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-278C5288D738@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-02/04-saine/tokoyo-A1-N-1/4",
+      "RE-04-tokoyo-A1-N-1",
+      "RE-04-tokoyo-A1-S-3"
+    ]
+  },
+  "RE-04-tokoyo-another-2": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-506BB0E59ECF@r001",
+    "component_rules": [],
+    "assets_only": [
+      "RE-04-tokoyo-A2-N-3",
+      "RE-04-tokoyo-A2-S-2",
+      "RE-04-tokoyo-A2-S-3"
+    ]
+  },
+  "RE-05-oboro-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-4F5FEA3D963A@r001",
+    "component_rules": [
+      "RE-APPEND-3-1@r001"
+    ],
+    "assets_only": [
+      "RE-05-oboro-O-N-1",
+      "RE-05-oboro-O-N-2",
+      "RE-05-oboro-O-N-3",
+      "RE-05-oboro-O-N-4",
+      "RE-05-oboro-O-N-5",
+      "RE-05-oboro-O-N-6",
+      "RE-05-oboro-O-N-7",
+      "RE-05-oboro-O-S-1",
+      "RE-05-oboro-O-S-2",
+      "RE-05-oboro-O-S-3",
+      "RE-05-oboro-O-S-4"
+    ]
+  },
+  "RE-05-oboro-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-C3044C249529@r001",
+    "component_rules": [
+      "RE-APPEND-3-1@r001"
+    ],
+    "assets_only": [
+      "RE-05-oboro-A1-N-2",
+      "RE-05-oboro-A1-N-4",
+      "RE-05-oboro-A1-S-4",
+      "RE-05-oboro-A1-S-4-Ex1"
+    ]
+  },
+  "RE-05-oboro-another-2": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-244B50E9F0E0@r001",
+    "component_rules": [
+      "RE-APPEND-3-1@r001"
+    ],
+    "assets_only": [
+      "RE-05-oboro-A2-CP-1",
+      "RE-05-oboro-A2-CP-2",
+      "RE-05-oboro-A2-CP-3",
+      "RE-05-oboro-A2-CP-4",
+      "RE-05-oboro-A2-MP-1",
+      "RE-05-oboro-A2-MP-2",
+      "RE-05-oboro-A2-MP-3",
+      "RE-05-oboro-A2-N-1",
+      "RE-05-oboro-A2-S-1",
+      "RE-05-oboro-A2-S-3"
+    ]
+  },
+  "RE-06-yukihi-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-EA2A9905C99B@r001",
+    "component_rules": [
+      "RE-APPEND-4-1-1@r001"
+    ],
+    "assets_only": [
+      "RE-06-yukihi-O-N-1",
+      "RE-06-yukihi-O-N-2",
+      "RE-06-yukihi-O-N-3",
+      "RE-06-yukihi-O-N-4",
+      "RE-06-yukihi-O-N-5",
+      "RE-06-yukihi-O-N-6",
+      "RE-06-yukihi-O-N-7",
+      "RE-06-yukihi-O-S-1",
+      "RE-06-yukihi-O-S-2",
+      "RE-06-yukihi-O-S-3",
+      "RE-06-yukihi-O-S-4"
+    ]
+  },
+  "RE-06-yukihi-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-3AFFE6DC4375@r001",
+    "component_rules": [
+      "RE-APPEND-4-1-1@r001"
+    ],
+    "assets_only": [
+      "RE-06-yukihi-A1-N-2",
+      "RE-06-yukihi-A1-N-4",
+      "RE-06-yukihi-A1-S-2"
+    ]
+  },
+  "RE-07-shinra-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-0E87C9ED347A@r001",
+    "component_rules": [
+      "RE-APPEND-5-2@r001"
+    ],
+    "assets_only": [
+      "RE-07-shinra-O-N-1",
+      "RE-07-shinra-O-N-2",
+      "RE-07-shinra-O-N-3",
+      "RE-07-shinra-O-N-4",
+      "RE-07-shinra-O-N-5",
+      "RE-07-shinra-O-N-6",
+      "RE-07-shinra-O-N-7",
+      "RE-07-shinra-O-S-1",
+      "RE-07-shinra-O-S-2",
+      "RE-07-shinra-O-S-3",
+      "RE-07-shinra-O-S-4"
+    ]
+  },
+  "RE-07-shinra-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-F7C514FDB962@r001",
+    "component_rules": [
+      "RE-APPEND-5-2@r001"
+    ],
+    "assets_only": [
+      "RE-07-shinra-A1-N-2",
+      "RE-07-shinra-A1-N-7",
+      "RE-07-shinra-A1-S-3"
+    ]
+  },
+  "RE-08-hagane-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-3933D1E99826@r001",
+    "component_rules": [
+      "RE-APPEND-6-1@r001",
+      "RE-APPEND-6-3-1@r001"
+    ],
+    "assets_only": [
+      "RE-08-hagane-O-N-1",
+      "RE-08-hagane-O-N-2",
+      "RE-08-hagane-O-N-3",
+      "RE-08-hagane-O-N-4",
+      "RE-08-hagane-O-N-5",
+      "RE-08-hagane-O-N-6",
+      "RE-08-hagane-O-N-7",
+      "RE-08-hagane-O-S-1",
+      "RE-08-hagane-O-S-2",
+      "RE-08-hagane-O-S-3",
+      "RE-08-hagane-O-S-4"
+    ]
+  },
+  "RE-08-hagane-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-0C9FD365A77F@r001",
+    "component_rules": [
+      "RE-APPEND-6-1@r001",
+      "RE-APPEND-6-3-1@r001"
+    ],
+    "assets_only": [
+      "RE-08-hagane-A1-N-1",
+      "RE-08-hagane-A1-N-7",
+      "RE-08-hagane-A1-S-1",
+      "RE-08-hagane-A1-S-1-Ex1"
+    ]
+  },
+  "RE-09-chikage-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-C021C74C6AF3@r001",
+    "component_rules": [
+      "RE-APPEND-7-1@r001"
+    ],
+    "assets_only": [
+      "RE-09-chikage-O-N-1",
+      "RE-09-chikage-O-N-2",
+      "RE-09-chikage-O-N-3",
+      "RE-09-chikage-O-N-4",
+      "RE-09-chikage-O-N-5",
+      "RE-09-chikage-O-N-6",
+      "RE-09-chikage-O-N-7",
+      "RE-09-chikage-O-P-1",
+      "RE-09-chikage-O-P-2",
+      "RE-09-chikage-O-P-3",
+      "RE-09-chikage-O-P-4",
+      "RE-09-chikage-O-S-1",
+      "RE-09-chikage-O-S-2",
+      "RE-09-chikage-O-S-3",
+      "RE-09-chikage-O-S-4"
+    ]
+  },
+  "RE-09-chikage-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-D18439610439@r001",
+    "component_rules": [
+      "RE-APPEND-7-1@r001"
+    ],
+    "assets_only": [
+      "RE-09-chikage-A1-N-5",
+      "RE-09-chikage-A1-N-6",
+      "RE-09-chikage-A1-S-4"
+    ]
+  },
+  "RE-10-kururu-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-75B5407A9EC0@r001",
+    "component_rules": [
+      "RE-APPEND-8-1@r001"
+    ],
+    "assets_only": [
+      "RE-10-kururu-O-N-1",
+      "RE-10-kururu-O-N-2",
+      "RE-10-kururu-O-N-3",
+      "RE-10-kururu-O-N-4",
+      "RE-10-kururu-O-N-5",
+      "RE-10-kururu-O-N-6",
+      "RE-10-kururu-O-N-7",
+      "RE-10-kururu-O-S-1",
+      "RE-10-kururu-O-S-2",
+      "RE-10-kururu-O-S-3",
+      "RE-10-kururu-O-S-3-Ex1",
+      "RE-10-kururu-O-S-4"
+    ]
+  },
+  "RE-10-kururu-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-20BEE4EACD3A@r001",
+    "component_rules": [
+      "RE-APPEND-8-1@r001"
+    ],
+    "assets_only": [
+      "RE-10-kururu-A1-N-1",
+      "RE-10-kururu-A1-N-3",
+      "RE-10-kururu-A1-S-3",
+      "RE-10-kururu-A1-S-3-Ex1"
+    ]
+  },
+  "RE-10-kururu-another-2": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-17AAC8000AC2@r001",
+    "component_rules": [
+      "RE-APPEND-8-1@r001"
+    ],
+    "assets_only": [
+      "RE-10-kururu-A2-N-1",
+      "RE-10-kururu-A2-N-2",
+      "RE-10-kururu-A2-S-4"
+    ]
+  },
+  "RE-11-thallya-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-DFE5B7F0D4D8@r001",
+    "component_rules": [
+      "RE-APPEND-9-2@r001",
+      "RE-APPEND-9-3@r001"
+    ],
+    "assets_only": [
+      "RE-11-thallya-O-N-1",
+      "RE-11-thallya-O-N-2",
+      "RE-11-thallya-O-N-3",
+      "RE-11-thallya-O-N-4",
+      "RE-11-thallya-O-N-5",
+      "RE-11-thallya-O-N-6",
+      "RE-11-thallya-O-N-7",
+      "RE-11-thallya-O-S-1",
+      "RE-11-thallya-O-S-2",
+      "RE-11-thallya-O-S-3",
+      "RE-11-thallya-O-S-4",
+      "IMG-11_thallya_o_tf_1",
+      "IMG-11_thallya_o_tf_2",
+      "IMG-11_thallya_o_tf_3"
+    ]
+  },
+  "RE-11-thallya-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-CE1A06E3D80A@r001",
+    "component_rules": [
+      "RE-APPEND-9-2@r001",
+      "RE-APPEND-9-3@r001"
+    ],
+    "assets_only": [
+      "RE-11-thallya-A1-N-5",
+      "RE-11-thallya-A1-S-1",
+      "RE-11-thallya-A1-S-2",
+      "IMG-11_thallya_a1_tf_1",
+      "IMG-11_thallya_a1_tf_3",
+      "IMG-11_thallya_a1_tf_4"
+    ]
+  },
+  "RE-12-raira-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-8D4B90FDDE95@r001",
+    "component_rules": [
+      "RE-APPEND-10-1@r001",
+      "RE-APPEND-10-2-1@r001"
+    ],
+    "assets_only": [
+      "RE-12-raira-O-N-1",
+      "RE-12-raira-O-N-2",
+      "RE-12-raira-O-N-3",
+      "RE-12-raira-O-N-4",
+      "RE-12-raira-O-N-5",
+      "RE-12-raira-O-N-6",
+      "RE-12-raira-O-N-7",
+      "RE-12-raira-O-S-1",
+      "RE-12-raira-O-S-2",
+      "RE-12-raira-O-S-3",
+      "RE-12-raira-O-S-3-Ex1",
+      "RE-12-raira-O-S-3-Ex2",
+      "RE-12-raira-O-S-3-Ex3",
+      "RE-12-raira-O-S-4"
+    ]
+  },
+  "RE-12-raira-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-057A33B512BF@r001",
+    "component_rules": [
+      "RE-APPEND-10-1@r001",
+      "RE-APPEND-10-2-1@r001"
+    ],
+    "assets_only": [
+      "RE-12-raira-A1-N-2",
+      "RE-12-raira-A1-N-6",
+      "RE-12-raira-A1-S-3",
+      "IMG-12_raira_a1_s_a_1"
+    ]
+  },
+  "RE-15-korunu-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-9013AB69E950@r001",
+    "component_rules": [
+      "RE-APPEND-13-1@r001"
+    ],
+    "assets_only": [
+      "RE-15-korunu-O-N-1",
+      "RE-15-korunu-O-N-2",
+      "RE-15-korunu-O-N-3",
+      "RE-15-korunu-O-N-4",
+      "RE-15-korunu-O-N-5",
+      "RE-15-korunu-O-N-6",
+      "RE-15-korunu-O-N-7",
+      "RE-15-korunu-O-S-1",
+      "RE-15-korunu-O-S-2",
+      "RE-15-korunu-O-S-3",
+      "RE-15-korunu-O-S-4"
+    ]
+  },
+  "RE-15-korunu-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-99D11315BC89@r001",
+    "component_rules": [
+      "RE-APPEND-13-1@r001"
+    ],
+    "assets_only": [
+      "RE-15-korunu-A1-N-6",
+      "RE-15-korunu-A1-S-1",
+      "RE-15-korunu-A1-S-3"
+    ]
+  },
+  "RE-19-megumi-origin": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-990D442111CA@r001",
+    "component_rules": [
+      "RE-APPEND-17-1@r001",
+      "RE-APPEND-17-6@r001"
+    ],
+    "assets_only": [
+      "RE-19-megumi-O-N-1",
+      "RE-19-megumi-O-N-2",
+      "RE-19-megumi-O-N-3",
+      "RE-19-megumi-O-N-4",
+      "RE-19-megumi-O-N-5",
+      "RE-19-megumi-O-N-6",
+      "RE-19-megumi-O-N-7",
+      "RE-19-megumi-O-S-1",
+      "RE-19-megumi-O-S-2",
+      "RE-19-megumi-O-S-3",
+      "RE-19-megumi-O-S-4"
+    ]
+  },
+  "RE-19-megumi-another-1": {
+    "status": "unknown",
+    "reference_only": "RE-APPENDIX-88C12EEEBA4F@r001",
+    "component_rules": [
+      "RE-APPEND-17-1@r001",
+      "RE-APPEND-17-6@r001"
+    ],
+    "assets_only": [
+      "RE-19-megumi-A1-N-2",
+      "RE-19-megumi-A1-S-3",
+      "RE-19-megumi-A1-S-4",
+      "IMG-19_megumi_a1_s_a_1"
+    ]
+  }
+}

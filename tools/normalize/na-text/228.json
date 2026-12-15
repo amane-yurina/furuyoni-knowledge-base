@@ -1,0 +1,201 @@
+{
+  "na_09_chikage_a1_n_5.png": {
+    "name": "仕掛け番傘",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4",
+    "damage": "2/1",
+    "effect": "不可避\n【常時】相手の手札が２枚以上あるならば、この《攻撃》は距離拡大（近２）と距離拡大（遠２）を得る。\n（他に何もなければ、適正距離は2-6になる）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_a1_n_6.png": {
+    "name": "奮迅",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "相手の手札が２枚以上あるならば、あなたは集中力を１得る。\n間合 ↔1 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_a1_s_4.png": {
+    "name": "残滓の絆毒",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "0-1",
+    "damage": "4/X",
+    "cost": "5",
+    "effect": "【常時】Xは相手の手札にあるカードの枚数の２倍に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_a1_s_4_s6_2.png": {
+    "name": "残滓の絆毒",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "0-1",
+    "damage": "4/X",
+    "cost": "4",
+    "effect": "対応不可（通常札）\n【常時】Xは相手の手札にあるカードの枚数の２倍に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_1.png": {
+    "name": "飛苦無",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4-5",
+    "damage": "2/2",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_2.png": {
+    "name": "毒針",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "4",
+    "damage": "1/1",
+    "effect": "【攻撃後】毒袋から「麻痺毒」「幻覚毒」「弛緩毒」のいずれか１枚を選び、そのカードを相手の山札の一番上に置く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_3.png": {
+    "name": "遁術",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "1-3",
+    "damage": "1/-",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】自オーラ →2 間合\n【攻撃後】このターン中、全てのプレイヤーは基本動作《前進》を行えない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_3_s5.png": {
+    "name": "遁術",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "1-3",
+    "damage": "1/-",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【攻撃後】自オーラ →1 間合　ダスト →1 間合\n【攻撃後】このターン中、相手は基本動作《前進》を行えない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_4.png": {
+    "name": "首切り",
+    "type": "攻撃/全力",
+    "category": "通常札",
+    "range": "0-3",
+    "damage": "2/3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【攻撃後】相手の手札が２枚以上あるならば、相手は手札を１枚捨て札にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_4_s8_2.png": {
+    "name": "暗器",
+    "type": "攻撃/対応",
+    "category": "通常札",
+    "range": "1-5",
+    "damage": "1/1",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n全力化：【常時】この《攻撃》は+1/+2となる。\n全力化：【攻撃後】相手はあなたの毒袋を見てその中から１枚を選び、それを相手の手札に加える。\n【攻撃後】相手の手札に毒カードがあるならば、基本動作《纏い》を１回行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_5.png": {
+    "name": "毒霧",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "毒袋から「麻痺毒」「幻覚毒」「弛緩毒」のいずれか１枚を選び、そのカードを相手の手札に加える。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_6.png": {
+    "name": "抜き足",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "4",
+    "effect": "隙\n【展開中】現在の間合は２減少する。\n（間合は0未満にならない）",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_n_7.png": {
+    "name": "泥濘",
+    "type": "付与",
+    "category": "通常札",
+    "capacity": "2",
+    "effect": "【展開中】相手は基本動作《後退》と《離脱》を行えない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_p_1.png": {
+    "name": "麻痺毒",
+    "type": "行動",
+    "category": "毒",
+    "effect": "毒（このカードは伏せ札にできない）\n【常時】このターン中にあなたが基本動作を行ったならば、このカードは使用できない。\nこのカードを相手の毒袋に戻す。その後、このフェイズを終了する。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_p_2.png": {
+    "name": "幻覚毒",
+    "type": "行動",
+    "category": "毒",
+    "effect": "毒（このカードは伏せ札にできない）\nこのカードを相手の毒袋に戻す。\n自フレア →2 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_p_3.png": {
+    "name": "弛緩毒",
+    "type": "付与",
+    "category": "毒",
+    "capacity": "3",
+    "effect": "毒（このカードは伏せ札にできない）\n【展開中】あなたは《攻撃》カードを使用できない。\n【破棄時】このカードを相手の毒袋に戻す。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_p_4.png": {
+    "name": "滅灯毒",
+    "type": "行動",
+    "category": "毒",
+    "effect": "毒（このカードは伏せ札にできない）\n自オーラ →3 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_s_1.png": {
+    "name": "滅灯の魂毒",
+    "type": "行動",
+    "category": "切札",
+    "cost": "3",
+    "effect": "毒袋から「滅灯毒」を１枚選び、そのカードを相手の山札の一番上に置く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_s_2.png": {
+    "name": "叛旗の纏毒",
+    "type": "付与/対応",
+    "category": "切札",
+    "capacity": "5",
+    "cost": "2",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【展開中】相手によるオーラへのダメージかライフへのダメージのどちらかが「-」である《攻撃》は打ち消される。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_s_3.png": {
+    "name": "流転の霞毒",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "3-7",
+    "damage": "1/2",
+    "cost": "1",
+    "effect": "【再起】相手の手札が２枚以上ある。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_09_chikage_o_s_4.png": {
+    "name": "闇昏千影の生きる道",
+    "type": "付与/全力",
+    "category": "切札",
+    "capacity": "4",
+    "cost": "5",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】あなたが１以上のライフへのダメージを受けた時、このカードの上の桜花結晶は全てダストに送られ、このカードは未使用に戻る。\n（破棄時効果は失敗する）\n【破棄時】あなたの他の切札が全て使用済ならば、あなたは勝利する。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

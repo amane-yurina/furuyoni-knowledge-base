@@ -1,0 +1,244 @@
+{
+  "na_12_raira_a1_n_2.png": {
+    "name": "暴風",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-4",
+    "damage": "2/1",
+    "effect": "【攻撃後】風神ゲージを１上げる。その後、嵐の力を１回使用してもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_a1_n_2_s6.png": {
+    "name": "暴風",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2-3",
+    "damage": "2/1",
+    "effect": "【攻撃後】嵐の力を１回使用してもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_a1_n_6.png": {
+    "name": "大嵐",
+    "type": "付与/全力",
+    "category": "通常札",
+    "capacity": "0",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開時】以下を３回選ぶ。同じものを複数回選んでもよい。\n・風神ゲージか雷神ゲージを１上げる。\n・このカードの上にダストから桜花結晶を１つ置く。\n【展開中】あなたと相手の終了フェイズに攻撃「適正距離0-4、1/1、対応不可」を行う。\n【展開中】各ターンにおける相手の最初の《攻撃》は+0/-1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_a1_s_3.png": {
+    "name": "陣風祭天儀",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "風神ゲージと雷神ゲージを１ずつ上げ、相手を畏縮させる。\n【使用済】あなたが使用したカードは帯電しない。\n【使用済】あなたのメインフェイズの開始時に、あなたが標準行動を選択したならば、嵐の力を２回まで使用してもよい。ただし、同じ力は選べない。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_a1_st.png": {
+    "name": "嵐",
+    "type": "補助",
+    "category": "補助",
+    "effect": "風１　間合 ↔1 ダスト\n風２　あなたは集中力を１得て、相手は集中力を１失う。\n風３　カードを１枚引く。\n雷１　このターンにあなたが次に行う《攻撃》は+1/+0となる。\n雷２　このターンにあなたが次に行うオーラへのダメージが「-」でない《攻撃》は+0/+1となる。\n雷３　攻撃「適正距離0-4、2/2」を行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_a1_st_s6.png": {
+    "name": "嵐",
+    "type": "補助",
+    "category": "補助",
+    "effect": "風１　間合 ↔1 ダスト\n風２　カードを１枚引き、手札を１枚伏せ札にする。\n風３　あなたは集中力を１得て、相手は集中力を１失う。\n雷１　このターンにあなたが次に行う《攻撃》は+1/+0となる。\n雷２　攻撃「適正距離0-4、1/1」を行う。\n雷３　このターンにあなたが次に行うオーラへのダメージが「-」でない《攻撃》は+0/+1となる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_1.png": {
+    "name": "獣爪",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "0-2",
+    "damage": "2/2",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_1_s2.png": {
+    "name": "獣爪",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-2",
+    "damage": "3/1",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_2.png": {
+    "name": "風雷撃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "2",
+    "damage": "X/2",
+    "effect": "【常時】Xは風神ゲージと雷神ゲージのうち、小さい方の値である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_2_s8_2.png": {
+    "name": "風雷撃",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-2",
+    "damage": "X/2",
+    "effect": "【常時】Xは風神ゲージと雷神ゲージのうち、小さい方の値である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_3.png": {
+    "name": "流転爪",
+    "type": "攻撃",
+    "category": "通常札",
+    "range": "1-2",
+    "damage": "2/1",
+    "effect": "【攻撃後】あなたの捨て札にある《攻撃》カード１枚を選び、山札の一番上に置いてもよい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_4.png": {
+    "name": "風走り",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "現在の間合が３以上ならば、\n間合 →2 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_5.png": {
+    "name": "風雷の知恵",
+    "type": "行動",
+    "category": "通常札",
+    "effect": "風神ゲージと雷神ゲージの合計が４以上ならば、あなたの捨て札にある他のメガミのカード１枚を選び、山札の一番上に置いてもよい。\n風神ゲージか雷神ゲージを１上げる。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_6.png": {
+    "name": "呼び声",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n相手を畏縮させ、以下から１つを選ぶ。\n・風神ゲージと雷神ゲージを１ずつ上げる。\n・手札を全て伏せ札にし、雷神ゲージを２倍にする。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_6_s10.png": {
+    "name": "呼び声",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n以下から１つを選ぶ。\n・相手を畏縮させ、風神ゲージと雷神ゲージを１ずつ上げる。\n・雷神ゲージを２倍にする。\nその後、風神ゲージか雷神ゲージが７以上ならば、相手のオーラに１ダメージを与え、基本動作を２回まで行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_6_s9_5.png": {
+    "name": "呼び声",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n以下から１つを選ぶ。\n・相手を畏縮させ、風神ゲージと雷神ゲージを１ずつ上げる。\n・雷神ゲージを２倍にする。\nその後、風神ゲージか雷神ゲージが７以上ならば、攻撃「適正距離0-10、1/-」を行い、基本動作を２回まで行う。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_n_7.png": {
+    "name": "空駆け",
+    "type": "行動/全力",
+    "category": "通常札",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n間合 ↔3 ダスト",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_s_1.png": {
+    "name": "雷螺風神爪",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "1-2",
+    "damage": "2/2",
+    "cost": "3",
+    "effect": "【常時】あなたの雷神ゲージが４以上ならば、この《攻撃》は+1/+0となる。\n【再起】あなたの風神ゲージが４以上である。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_s_2.png": {
+    "name": "天雷召喚陣",
+    "type": "行動/全力",
+    "category": "切札",
+    "cost": "6",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n攻撃「適正距離0-10、1/1」をX回行う。Xは雷神ゲージの半分（切り上げ）に等しい。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_s_3.png": {
+    "name": "風魔招来孔",
+    "type": "行動",
+    "category": "切札",
+    "cost": "0",
+    "effect": "現在の風神ゲージに応じて、以下の切札を追加札から未使用で得る（条件を満たしたものは全て得る）。その後、このカードを取り除く。\n３以上……風魔旋風\n６以上……風魔纏廻\n１０以上…風魔天狗道",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_s_3_ex1.png": {
+    "name": "風魔旋風",
+    "type": "攻撃",
+    "category": "切札",
+    "range": "1-3",
+    "damage": "1/2",
+    "cost": "1",
+    "effect": "",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-12-raira-O-S-3"
+  },
+  "na_12_raira_o_s_3_ex2.png": {
+    "name": "風魔纏廻",
+    "type": "行動",
+    "category": "切札",
+    "cost": "1",
+    "effect": "あなたの使用済の切札を１枚選び、それを未使用に戻す。\n【使用済】あなたの切札の消費は１少なくなる（0未満にはならない）。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-12-raira-O-S-3"
+  },
+  "na_12_raira_o_s_3_ex3.png": {
+    "name": "風魔天狗道",
+    "type": "行動/対応",
+    "category": "切札",
+    "cost": "4",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n間合 ↔4 ダスト\nあなたはこの効果で本来より少ない個数の桜花結晶を動かしてもよい。\nその後、このカードを取り除く。",
+    "verification": "verified",
+    "review_method": "visual",
+    "additional_for": "NA-12-raira-O-S-3"
+  },
+  "na_12_raira_o_s_3_s4.png": {
+    "name": "風魔招来孔",
+    "type": "行動",
+    "category": "切札",
+    "cost": "2",
+    "effect": "現在の風神ゲージに応じて、以下の切札を追加札から未使用で得る（条件を満たしたものは全て得る）。その後、このカードを取り除く。\n３以上……風魔旋風\n７以上……風魔纏廻\n１２以上…風魔天狗道",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_s_4.png": {
+    "name": "円環輪廻旋",
+    "type": "付与/全力",
+    "category": "切札",
+    "capacity": "5",
+    "cost": "3",
+    "effect": "このカードを使うならば、メインフェイズに他に何もできない。\n【展開中】あなたが《付与》でない通常札を使用した場合、それを捨て札にする代わりに山札の底に置く。",
+    "verification": "verified",
+    "review_method": "visual"
+  },
+  "na_12_raira_o_s_4_s5.png": {
+    "name": "円環輪廻旋",
+    "type": "付与/対応",
+    "category": "切札",
+    "capacity": "3",
+    "cost": "2",
+    "effect": "このカードは相手の攻撃に対して割り込んで使用できる。\n【展開中】相手の《攻撃》の解決後に以下を全て行ってもよい。\n・間合 ↔1 ダスト\n・風神ゲージか雷神ゲージを１上げる。",
+    "verification": "verified",
+    "review_method": "visual"
+  }
+}

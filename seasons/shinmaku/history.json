@@ -1,0 +1,362 @@
+[
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2018/05/31",
+    "text": "新幕レギュレーション制定",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2018/06/09",
+    "text": "制定",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2018/06/16",
+    "text": "公開開始",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2018/08/17",
+    "text": "シーズン２に伴う改訂",
+    "season": "2"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2018/08/17",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2018/08/24",
+    "text": "第壱拡張に伴う内容の追加",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2018/09/13",
+    "text": "ユリナ立ちイラスト、「第二章」サイネSDイラストの調整",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2018/11/30",
+    "text": "第弐拡張に伴う内容の追加",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2018/11/30",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2019/06/07",
+    "text": "シーズン４に伴う改訂",
+    "season": "4"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2019/06/07",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2019/06/21",
+    "text": "第参拡張に伴う内容の追加、利用規約改定",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2019/07/26",
+    "text": "利用規約微調整（othersフォルダの色調変化の許可）",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2019/12/06",
+    "text": "シーズン５に伴う改訂",
+    "season": "5"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2019/12/06",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2020/01/18",
+    "text": "第四拡張に伴う内容の追加",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2020/02/01",
+    "text": "季節戦制定に伴う改訂",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2020/02/19",
+    "text": "兵員カード裏面の追加",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2020/09/23",
+    "text": "第伍拡張に伴う内容の追加",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2020/09/23",
+    "text": "シーズン６に伴う改訂と賞品の取り扱いに関する明文化",
+    "season": "6"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2020/09/28",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2020/12/07",
+    "text": "季節戦更新に伴う改訂",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2021/04/22",
+    "text": "シーズン6-2、風花青天に伴う内容の追加、ちびキャラ（ハツミ、ミズキ）追加",
+    "season": "6-2"
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2021/05/04",
+    "text": "シーズン６－２ならびに巫鏡杯に向けた改定",
+    "season": "6-2"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2021/05/04",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2021/06/07",
+    "text": "起源戦に伴う改訂",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2021/12/02",
+    "text": "シーズン７に伴う改訂",
+    "season": "7"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2021/12/03",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2021/12/04",
+    "text": "第六拡張に伴う内容の追加、ちびキャラ（メグミ、カナヱ）追加",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2022/01/18",
+    "text": "シーズン７大型イベントに向けた改定",
+    "season": "7"
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2022/02/07",
+    "text": "起源戦更新に伴う改訂",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2022/05/06",
+    "text": "シーズン７－２に伴う改訂",
+    "season": "7-2"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2022/05/06",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2022/05/11",
+    "text": "第七拡張、玲瓏に伴う内容の追加、ちびキャラ（カムヰ）追加、潜水カード裏面の追加",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2022/05/16",
+    "text": "微調整",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2022/06/06",
+    "text": "微調整",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2022/08/01",
+    "text": "起源戦更新に伴う改定",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2022/11/11",
+    "text": "シーズン８に伴う改定",
+    "season": "8"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2022/11/14",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2022/11/17",
+    "text": "新劇拡張に伴う内容の追加、ちびキャラ（レンリ、アキナ、シスイ）追加",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2022/11/17",
+    "text": "微調整",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2023/07/11",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2023/07/14",
+    "text": "シーズン８－２に伴う改定",
+    "season": "8-2"
+  },
+  {
+    "source": "commons.txt",
+    "date": "2023/07/21",
+    "text": "シーズン8-2に伴う内容の追加、偽証カード裏面の追加",
+    "season": "8-2"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2023/09/23",
+    "text": "微調整",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2023/12/22",
+    "text": "シーズン９に伴う改定",
+    "season": "9"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2023/12/22",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2023/12/30",
+    "text": "新劇拡張後篇に伴う内容の追加",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2024/03/30",
+    "text": "微調整",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2024/06/24",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2024/06/29",
+    "text": "シーズン９－２に伴う改定",
+    "season": "9-2"
+  },
+  {
+    "source": "commons.txt",
+    "date": "2024/07/07",
+    "text": "シーズン9-2に伴う内容の追加、はじまりの決闘最新版カード画像が抜けていたので追加",
+    "season": "9-2"
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2024/09/02",
+    "text": "起源戦更新に伴う改定",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2025/03/31",
+    "text": "シーズン１０、起源戦更新に伴う改定",
+    "season": "10"
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2025/04/25",
+    "text": "更新",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2025/05/13",
+    "text": "後日譚に伴う内容の追加",
+    "season": null
+  },
+  {
+    "source": "NA-tournament-1@r001",
+    "date": "2025/06/02",
+    "text": "オンライン大会の規定追加に伴う改定（次の改訂まで、改定箇所は赤字で表記）",
+    "season": null
+  },
+  {
+    "source": "NA-comprehensive-1@r001",
+    "date": "2025/06/02",
+    "text": "微調整",
+    "season": null
+  },
+  {
+    "source": "commons.txt",
+    "date": "2025/06/06",
+    "text": "シーズン9-2ハガネタロット、はじまりの決闘メガミの欠片、メガミからの言葉カードの追加",
+    "season": "9-2"
+  },
+  {
+    "source": "commons.txt",
+    "date": "2026/02/17",
+    "text": "シーズン10-2に伴う内容の追加",
+    "season": "10-2"
+  }
+]

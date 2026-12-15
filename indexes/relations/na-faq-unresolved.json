@@ -1,0 +1,51 @@
+{
+  "85": {
+    "subject": "「二重奏：吹弾陽明」",
+    "candidates": [
+      "NA-04-tokoyo-A1-S-2",
+      "NA-04-tokoyo-A1-S-3"
+    ]
+  },
+  "370": {
+    "subject": "「殺陣」",
+    "candidates": [
+      "NA-20-kanawe-O-P-01-WILL",
+      "NA-20-kanawe-O-P-01"
+    ]
+  },
+  "371": {
+    "subject": "「桜飛沫」",
+    "candidates": [
+      "NA-20-kanawe-O-P-02-WILL",
+      "NA-20-kanawe-O-P-02"
+    ]
+  },
+  "372": {
+    "subject": "「鼓動」",
+    "candidates": [
+      "NA-20-kanawe-O-P-03-WILL",
+      "NA-20-kanawe-O-P-03"
+    ]
+  },
+  "373": {
+    "subject": "「明転」",
+    "candidates": [
+      "NA-20-kanawe-O-P-04-WILL",
+      "NA-20-kanawe-O-P-04"
+    ]
+  },
+  "374": {
+    "subject": "「粒立て」",
+    "candidates": [
+      "NA-20-kanawe-O-P-05-WILL",
+      "NA-20-kanawe-O-P-05"
+    ]
+  },
+  "375": {
+    "subject": "「位置取り」",
+    "candidates": [
+      "NA-20-kanawe-O-P-06-WILL",
+      "NA-20-kanawe-O-P-06"
+    ]
+  }
+}
